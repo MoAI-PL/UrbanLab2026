@@ -13,7 +13,7 @@
 | **Kanały i miejsca** | Terenowe PIT STOP-y na boiskach, w zakładach pracy, na uczelniach i turniejach e-sportowych; QR w ligach amatorskich. |
 | **Partnerzy** | Proponowani: Wydział Zdrowia i Profilaktyki (właściciel), NGO z otwartego konkursu (operator), kluby i ligi amatorskie, uczelnie, pracodawcy, e-sport, poradnie, Klaster Lubelska Medycyna. |
 | **Plan realizacji 2027** | I kw.: budowa, treści, DPIA · II kw.: start i PIT STOP-y · III kw.: Mechanik z AI po testach · IV kw.: ocena i decyzja. Pilotaż: 10–12 wyjazdów. |
-| **Budżet pilotażu** | *(U12: jednorazowo + rocznie, koszt na użytkownika)* |
+| **Budżet pilotażu** | Szacunek (rząd wielkości, założenia zespołu): jednorazowo 111 000 zł, rocznie 48 870 zł. Pilotaż 2027 ok. 159 870 zł, ok. 80 zł na użytkownika (przy założonych 2 000). Kolejne lata ok. 48 870 zł rocznie. Szczegóły: `docs/BUDZET.md`. |
 | **Wskaźniki i przewidywany efekt** | *(U13: 4–5 wskaźników zbieranych anonimowo, w tym powroty po 1 i 3 mies.; cel na pilotaż)* |
 | **Innowacyjność** | Nie kampania, tylko „przegląd techniczny” w telefonie + asystent, który zamienia wynik w konkretny krok w Lublinie i przypomnienie. |
 | **Trwałość** | *(U14: aplikacja 24/7, roczny koszt utrzymania, kto aktualizuje mapę, PIT STOP-y w corocznym programie)* |
