@@ -241,11 +241,11 @@ MASTER_PROMPT.md
 KARTA_PROJEKTU.md
 prezentacja/index.html, prezentacja/assets/, prezentacja/prezentacja.pdf
 makieta/               # 5 ekranów HTML + assets/
-makieta/index.html     # aplikacja webowa (responsywna), makieta/panel.html, makieta/dane/{miejsca,mechanik}.js
+makieta/index.html     # aplikacja webowa (responsywna), makieta/panel.html, makieta/dane/{moduly,miejsca,mechanik}.js
 docs/ZADANIA.md, ZALOZENIA.md, ZRODLA.md, ROZMOWY.md, PERSONA.md, MODULY.md, MECHANIK.md, PLAN.md, BUDZET.md, PITCH.md
 ```
 
-**Dane makiety offline:** dane miejsc i rozmów Mechanika trzymamy w plikach `.js` (`window.MIEJSCA = [...]`, `window.MECHANIK = {...}`), dołączanych przez `<script src>`. Pliki `.json` nie działają po dwukliku (przeglądarka blokuje ich wczytanie z dysku), a sala może nie mieć internetu.
+**Dane makiety offline:** treści modułów, dane miejsc i rozmowy Mechanika trzymamy w plikach `.js` (`window.MODULY = {...}`, `window.MIEJSCA = [...]`, `window.MECHANIK = {...}`), dołączanych przez `<script src>`. Pliki `.json` nie działają po dwukliku (przeglądarka blokuje ich wczytanie z dysku), a sala może nie mieć internetu.
 
 **Styl prezentacji (zmiany tylko po wspólnej decyzji):** 16:9 (1920×1080, skalowane), tło `#0F1720` (asfalt), akcent `#FF5A1F` (pomarańcz pit stopu), drugi akcent `#2BB673` (zielony „gotowe”), tekst `#F5F5F5`. Czcionka systemowa (`system-ui, "Segoe UI", Roboto, sans-serif`), żadnych CDN. Nagłówek min. 56 px, tekst min. 28 px, maks. 25 słów na slajd poza liczbami.
 
