@@ -22,14 +22,21 @@ Temat: **edukacja zdrowotna młodych mężczyzn**. Obszary: profilaktyka uzależ
 ## Jak pracujemy
 
 1. Otwórz agenta AI w tym repo i wklej cały [`MASTER_PROMPT.md`](MASTER_PROMPT.md). Pod spodem dopisz: **„Biorę zadanie Uxx”**.
-2. Weź zadanie w [`docs/ZADANIA.md`](docs/ZADANIA.md): wpisz swój nick i status „w toku”, potem **od razu** zrób commit i push.
-3. Pracuj na gałęzi `uNN-krotka-nazwa`, na koniec otwórz PR do `main`.
-4. **Commity robią tylko osoby.** Autor = Twoje imię i e-mail z konta GitHub. Żadnych kont botów ani dopisków `Co-Authored-By` z AI.
+2. Weź zadanie w [`docs/ZADANIA.md`](docs/ZADANIA.md): wpisz swój nick i status „w toku”, potem **od razu** zrób commit i push. To jedyna zmiana, która idzie prosto na `main`.
+3. **Każde zadanie robisz na osobnej gałęzi** `uNN-krotka-nazwa` (np. `u03-zrodla`):
+   ```
+   git switch main
+   git pull
+   git switch -c u03-zrodla
+   ```
+   Commitujesz i pushujesz na tę gałąź, nie na `main`.
+4. **Merge do `main` dopiero, gdy mamy pewność, że działa.** Otwierasz PR do `main`, w tablicy ustawiasz „do przeglądu”. Merge robimy dopiero wtedy, gdy: „działa” = otwiera się dwuklikiem offline, nic innego się nie zepsuło (prezentacja i makieta dalej działają), kryterium gotowości z tablicy spełnione, a druga osoba z zespołu to sprawdziła.
+5. **Commity robią tylko osoby.** Autor = Twoje imię i e-mail z konta GitHub. Żadnych kont botów ani dopisków `Co-Authored-By` z AI.
    ```
    git config user.name
    git config user.email
    ```
-5. Każda liczba ma źródło w [`docs/ZRODLA.md`](docs/ZRODLA.md). Czego nie da się sprawdzić, oznaczasz `[DO SPRAWDZENIA]`. Każda niejasność trafia do [`docs/ZALOZENIA.md`](docs/ZALOZENIA.md).
+6. Każda liczba ma źródło w [`docs/ZRODLA.md`](docs/ZRODLA.md). Czego nie da się sprawdzić, oznaczasz `[DO SPRAWDZENIA]`. Każda niejasność trafia do [`docs/ZALOZENIA.md`](docs/ZALOZENIA.md).
 
 **Synchronizacja co 2 h** (11:00, 13:00, 15:00, 17:00), po 5 min.
 

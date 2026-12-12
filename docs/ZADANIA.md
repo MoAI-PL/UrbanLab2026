@@ -1,11 +1,11 @@
 # Tablica zadań – PIT STOP Lublin
 
-Status: wolne / w toku / do przeglądu / gotowe. Biorąc zadanie: wpisz nick + „w toku” i od razu commit + push.
+Status: wolne / w toku / do przeglądu / gotowe. Biorąc zadanie: wpisz nick + „w toku” i od razu commit + push (to jedyna zmiana prosto na `main`).
 Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadanie kończy się commitem osoby, która je zrobiła.
 
 **Bez podziału na role:** każdy bierze to, co może zrobić. Decyzje (kierunek, nazwa, zmiany stylu) podejmujemy wspólnie.
 **Kolejność brania:** 1) dowolne wolne ★, którego zależności są gotowe → 2) P0 → 3) P1 → 4) P2.
-**Gałąź:** `uNN-krotka-nazwa` (np. `u03-zrodla`), na koniec PR do `main`. **Zasada 10 minut:** czekasz dłużej? Pracuj na atrapie albo weź inne zadanie.
+**Gałąź:** każde zadanie na **osobnej gałęzi** `uNN-krotka-nazwa` (np. `u03-zrodla`), na koniec PR do `main`. **Merge do `main` dopiero, gdy mamy pewność, że działa:** „działa” = otwiera się dwuklikiem offline, nic innego się nie zepsuło (prezentacja i makieta dalej działają), kryterium gotowości z tablicy spełnione, a druga osoba z zespołu to sprawdziła. Do tego czasu status „do przeglądu”, po merge'u „gotowe”. **Zasada 10 minut:** czekasz dłużej? Pracuj na atrapie albo weź inne zadanie.
 
 | ID | Zadanie | Zależy od | Status | Kto (nick GitHub) | Gałąź | Notatka przekazania |
 |---|---|---|---|---|---|---|

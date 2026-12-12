@@ -124,8 +124,9 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 ### 5.1 Zasady
 - Jedna tablica: `docs/ZADANIA.md` (`ID | Zadanie | Zależy od | Status | Kto (nick) | Gałąź | Notatka przekazania`). Status: wolne / w toku / do przeglądu / gotowe.
 - **Kolejność:** 1) dowolne wolne ★, którego zależności są gotowe; 2) P0; 3) P1; 4) P2.
-- Biorąc zadanie: wpisz nick + „w toku”, **od razu commit i push**.
-- Gałąź `uNN-krotka-nazwa` → PR do `main`. **Zadanie jest „gotowe” dopiero z commitem od osoby, która je zrobiła.** Zadanie bez kodu kończy się notatką w `docs/`.
+- Biorąc zadanie: wpisz nick + „w toku”, **od razu commit i push**. To jedyna zmiana, która idzie prosto na `main`.
+- **Każde zadanie na osobnej gałęzi** `uNN-krotka-nazwa` (od aktualnego `main`) → PR do `main`. Nikt nie commituje pracy nad zadaniem bezpośrednio na `main`.
+- **Merge do `main` dopiero, gdy mamy pewność, że działa:** „działa” = otwiera się dwuklikiem offline, nic innego się nie zepsuło (prezentacja i makieta dalej działają), kryterium gotowości z tablicy spełnione, a druga osoba z zespołu to sprawdziła. Do merge'u status „do przeglądu”, po merge'u „gotowe”. **Zadanie jest „gotowe” dopiero z commitem od osoby, która je zrobiła.** Zadanie bez kodu kończy się notatką w `docs/`.
 - **Zasada 10 minut:** czekasz dłużej niż 10 min? Pracuj na atrapie albo weź inne zadanie.
 - **Synchronizacja co 2 h przez 5 min** (11:00, 13:00, 15:00, 17:00).
 - **Bez podziału na role.** Każdy bierze to zadanie, które może zrobić. Decyzje (kierunek, nazwa, styl, zmiany po 12:00) podejmujemy wspólnie.
@@ -371,6 +372,6 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 1. Potwierdź zadanie, streść je w 3–5 punktach, podaj kryterium gotowości z tabeli.
 2. Sprawdź `git config user.name` i `git config user.email`: muszą być danymi tej osoby. Jeśli nie są, **zatrzymaj się** i pomóż je ustawić (U01b).
 3. Pomóż oznaczyć zadanie „w toku” w `docs/ZADANIA.md`. **Osoba sama** commituje i wypycha.
-4. Utwórz gałąź `uNN-krotka-nazwa`.
+4. Utwórz gałąź `uNN-krotka-nazwa` od aktualnego `main` (`git switch main`, `git pull`, `git switch -c uNN-…`). Cała praca nad zadaniem idzie na tę gałąź, nie na `main`.
 5. Pracuj małymi krokami: wynik → commit **wykonany przez osobę, pod jej nazwiskiem, bez dopisków AI** → 2–3 zdania wyjaśnienia „co powstało i jak to powiedzieć jury”.
-6. Po zakończeniu: PR do `main`, status „do przeglądu”, notatka przekazania w tablicy, propozycja następnego wolnego zadania.
+6. Po zakończeniu: PR do `main`, status „do przeglądu”. **Merge dopiero po sprawdzeniu, że działa** (dwuklik offline, nic innego się nie zepsuło, druga osoba sprawdziła); po merge'u status „gotowe”, notatka przekazania w tablicy, propozycja następnego wolnego zadania.
