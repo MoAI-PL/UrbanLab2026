@@ -107,6 +107,8 @@ Kandydaci znalezieni na oficjalnych stronach 12.12.2026. **Do ręcznego sprawdze
 | M9 | | | | | | | | |
 | M10 | | | | | | | | |
 
+**Mapa i położenie miejsc:** mapa Lublina w aplikacji z danych OpenStreetMap (© autorzy OpenStreetMap, licencja ODbL, https://www.openstreetmap.org/copyright), pobranych 12.12.2026 przez Overpass API; współrzędne M1–M3, M5–M8 z adresów przez Nominatim (https://nominatim.openstreetmap.org) tego samego dnia. Generator: `narzedzia/mapa_osm.py`.
+
 ### Telefony kryzysowe (sprawdzić na stronach oficjalnych przed wpisaniem do makiety)
 
 | Numer | Co | Kiedy | Źródło | Status |
