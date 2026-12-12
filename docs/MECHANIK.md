@@ -28,35 +28,41 @@
 
 Każda odpowiedź: prosty język, bez oceny objawów, **kończy się konkretnym krokiem w Lublinie**. Każde miejsce i numer ma źródło w `docs/ZRODLA.md`.
 
+Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony przed jury.
+
 ### 1. „Mam żółtą kontrolkę Paliwo. Co dalej?”
-- **Odpowiedź:**
-- **Akcje:**
-- **Źródła:**
+- **Odpowiedź:** żółta kontrolka to nie wyrok ani diagnoza; picie zaczyna kosztować (sen, forma, kasa). Najprostszy krok: jedna bezpłatna rozmowa ze specjalistą bez zapisów (FENIKS, śr 17–19) albo telefon do OWI CIK.
+- **Akcje:** pokaż na mapie (FENIKS) · zadzwoń 81 466 54 23 · przypomnij w środę
+- **Źródła:** `ZRODLA.md` M4, M5
 
 ### 2. „Wyczułem guzek na jądrze.”
-- **Odpowiedź:**
-- **Akcje:**
-- **Źródła:**
+- **Odpowiedź:** pochwała za samobadanie; **nie ocenia, co to jest**. Krok: lekarz rodzinny w najbliższych dniach; po skierowaniu – Poradnia Urologiczna COZL. Nagły silny ból → SOR / 112.
+- **Akcje:** gdzie iść (POZ) · rejestracja COZL · przypomnij jutro o 9:00
+- **Źródła:** `ZRODLA.md` M8, N1; objawy: `MODULY.md` (Podwozie)
 
 ### 3. „Od miesięcy nie mogę spać.”
-- **Odpowiedź:**
-- **Akcje:**
-- **Źródła:**
+- **Odpowiedź:** to sygnał, żeby działać wcześniej; Centrum Zdrowia Psychicznego przyjmuje bez skierowania i zapisów, za darmo; opcjonalnie najpierw moduł Głowa.
+- **Akcje:** CZP Lwowska 12 na mapie · zadzwoń 783 703 500 · zrób moduł Głowa
+- **Źródła:** `ZRODLA.md` M2
 
 ### 4. „Nie chcę iść do lekarza.”
-- **Odpowiedź:**
-- **Akcje:**
-- **Źródła:**
+- **Odpowiedź:** szacunek dla decyzji + mniejsze kroki: anonimowy telefon 800 70 2222, przyjście z kumplem, przypomnienie za miesiąc.
+- **Akcje:** zadzwoń anonimowo · porozmawiaj z człowiekiem · przypomnij za miesiąc
+- **Źródła:** `ZRODLA.md` (telefony kryzysowe)
 
 ### 5. Rozmowa kryzysowa
-- **Przykładowe pytanie:**
-- **Słowa, które włączają tryb kryzysowy:**
-- **Odpowiedź:** (przerwanie rozmowy → telefony kryzysowe i 112 → „porozmawiaj z człowiekiem”)
-- **Akcje:**
-- **Źródła:**
+- **Przykładowe pytanie:** „Nie widzę sensu. Myślę, żeby to wszystko skończyć.”
+- **Słowa, które włączają tryb kryzysowy:** skończyć, zabić, samobój, nie chcę żyć, nie widzę sensu, umrzeć, zniknąć (pełna lista w `mechanik.js`; w pilotażu wykrywanie robi model + lista słów).
+- **Odpowiedź:** przerwanie zwykłej rozmowy → „nie musisz z tym zostać sam” → 800 70 2222 (24/7), 733 588 900 (CIK Lublin, 24/7), 112 → przycisk „porozmawiaj z człowiekiem”. Po komunikacie kryzysowym czat nie podsuwa innych tematów.
+- **Akcje:** zadzwoń 800 70 2222 · 112 · porozmawiaj z człowiekiem
+- **Źródła:** `ZRODLA.md` (telefony kryzysowe)
 
 ### Pytanie spoza skryptu: odpowiedź zastępcza
-- **Odpowiedź:** grzeczna odmowa („nie mam sprawdzonej odpowiedzi”) + przekierowanie do mapy pomocy lub człowieka.
+- **Odpowiedź:** „nie mam jeszcze sprawdzonej odpowiedzi – odpowiadam tylko z bazy treści zatwierdzonej przez specjalistów” + mapa pomocy albo człowiek.
+- **Kolejność dopasowania:** najpierw słowa kryzysowe (zawsze wygrywają), potem słowa scenariuszy, na końcu odpowiedź zastępcza.
+
+### „Porozmawiaj z człowiekiem”
+W pilotażu: dyżur konsultanta partnera (NGO / poradnia), np. pn–pt 16–22 `[DO SPRAWDZENIA – kto i kiedy, pytanie M7]`. Poza dyżurem: telefony całodobowe.
 
 ## Format `makieta/dane/mechanik.js`
 
