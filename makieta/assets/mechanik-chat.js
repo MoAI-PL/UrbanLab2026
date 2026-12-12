@@ -6,7 +6,6 @@
   var history = [];          // { kto: "me"|"bot", tekst|akapity, akcje, kryzys }
   var crisis = false;
   var busy = false;
-  var lastAuto = null;
   var api, root;
 
   function norm(s) { return String(s).toLowerCase(); }
@@ -161,12 +160,16 @@
     });
     scrollDown();
 
-    if (arg && arg !== lastAuto) {
-      var r = MECH.rozmowy.filter(function (x) { return x.id === arg; })[0];
-      lastAuto = arg;
-      if (r) setTimeout(function () { ask(r.pytanie); }, 450);
+    var r = arg ? MECH.rozmowy.filter(function (x) { return x.id === arg; })[0] : null;
+    if (r) {
+      /* pytanie z wyniku zadajemy raz; odświeżenie strony nie zada go ponownie */
+      try { window.history.replaceState(null, "", "#mechanik"); } catch (e) { /* file:// w starszych przeglądarkach */ }
+      setTimeout(function () { ask(r.pytanie); }, 450);
     } else if (!busy) input.focus({ preventScroll: true });
   }
 
-  window.MechanikView = { render: render };
+  /* „Nowy przegląd” czyści też rozmowę, żeby demo można było powtórzyć od zera */
+  function reset() { history = []; crisis = false; busy = false; }
+
+  window.MechanikView = { render: render, reset: reset };
 })();
