@@ -33,4 +33,4 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U17 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
 | ★U18 | Kontrola końcowa: Pages, offline, PDF, autorzy commitów | U15, U16 | wolne | | | |
 | U19 (P1) | Mini-ankieta na miejscu (n=10) | U06 | wolne | | | |
-| U20 (P2) | Ekran „Jak działa Mechanik i co z Twoimi danymi” | U09b | w toku | bartektymochowicz-collab | main | |
+| U20 (P2) | Ekran „Jak działa Mechanik i co z Twoimi danymi” | U09b | gotowe | bartektymochowicz-collab | main | Ekran `makieta/index.html#dane` (3 karty z ikonami), link pod czatem Mechanika. |

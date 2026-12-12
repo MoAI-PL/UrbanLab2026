@@ -38,6 +38,7 @@
     check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
     calendar: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
     restart: '<svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4 4.5v4h4"/></svg>',
+    lock: '<svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>',
     chat: '<svg viewBox="0 0 24 24"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 17h-8l-5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 5 5z"/></svg>'
   };
 
@@ -78,7 +79,7 @@
     closeSheet();
     var h = decodeURIComponent(location.hash.replace(/^#/, "")) || "deska";
     var parts = h.split("/"), name = parts[0], arg = parts[1] || null;
-    var nav = name === "modul" || name === "wynik" ? "deska" : name;
+    var nav = name === "modul" || name === "wynik" ? "deska" : name === "dane" ? "mechanik" : name;
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       var on = a.getAttribute("data-nav") === nav;
       a.classList.toggle("on", on);
@@ -90,6 +91,7 @@
     else if (name === "mapa") renderMapa(parts.slice(1));
     else if (name === "przypomnienia") renderPrzyp(arg);
     else if (name === "mechanik") renderMechanik(arg);
+    else if (name === "dane") renderDane();
     else renderDeska();
     window.scrollTo(0, 0);
     view.focus({ preventScroll: true });
@@ -425,6 +427,22 @@
     view.innerHTML = '<header class="head"><div><h1 class="h1">Mechanik</h1><p class="lead">Czat z asystentem AI – w budowie (zadanie U09b).</p></div></header>' +
       '<div class="placeholder"><p class="muted">Tu pojawi się czat. Rozmowy są już przygotowane w <code>dane/mechanik.js</code>.</p><div class="chips">' +
       MECH.rozmowy.map(function (r) { return '<span class="chip">' + esc(r.pytanie) + "</span>"; }).join("") + "</div></div>";
+  }
+
+  /* ================= 7. JAK DZIAŁA MECHANIK I CO Z DANYMI (U20) ================= */
+  function renderDane() {
+    var cards = [
+      [ICO.wrench, "Mechanik wskazuje drogę, nie leczy.", "Pokazuje, gdzie w Lublinie zrobić następny krok, a w kryzysie przerywa rozmowę i daje telefony. Dziś to prototyp ze scenariuszami."],
+      [ICO.lock, "Twoje wyniki zostają w tej przeglądarce.", "Bez konta i nazwiska; w pilotażu Miasto ma widzieć tylko anonimowe liczniki."],
+      [ICO.bell, "Przypomnienia tylko za Twoją zgodą.", "Potrzebują kontaktu albo powiadomień w przeglądarce, nigdy wyników ani informacji o zdrowiu."]
+    ].map(function (c) {
+      return '<section class="side-box info-card"><span class="info-ico" aria-hidden="true">' + c[0] + '</span><h2 class="h2">' + c[1] + "</h2><p>" + c[2] + "</p></section>";
+    }).join("");
+
+    view.innerHTML =
+      '<header class="head"><div><h1 class="h1">Jak działa Mechanik</h1><p class="lead">I co dzieje się z Twoimi danymi.</p></div></header>' +
+      '<div class="info-grid">' + cards + "</div>" +
+      '<div class="row" style="margin-top:24px"><a class="btn primary big" href="#mechanik">Wróć do Mechanika</a><button type="button" class="btn" data-reset>Wyczyść moje dane</button></div>';
   }
 
   /* ---------- arkusz: zadzwoń / człowiek ---------- */

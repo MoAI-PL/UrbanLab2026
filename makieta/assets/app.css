@@ -391,3 +391,9 @@ svg{flex:none}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* U20: jak działa Mechanik i co z danymi */
+.info-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.info-card h2{margin-top:16px}
+.info-ico{display:inline-flex;width:56px;height:56px;border-radius:14px;align-items:center;justify-content:center;background:var(--rail);color:var(--orange)}
+.info-ico svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
