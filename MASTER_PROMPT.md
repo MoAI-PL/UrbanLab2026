@@ -212,8 +212,9 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 
 ## 6. Kontrakt projektu (pracujemy pod to od pierwszej minuty)
 
-- **Nazwa robocza:** PIT STOP Lublin (warianty do decyzji w U06: „Przegląd 18+”, „Serwis Faceta”)
-- **Jedno zdanie:** patrz 4.4.
+- **Nazwa (U06):** PIT STOP Lublin. Odrzucone: „Przegląd 18+” (brzmi jak treści dla dorosłych), „Serwis Faceta” (mniej czytelne hasło).
+- **Kierunek (U06, 12.12):** aplikacja webowa „przegląd techniczny” + asystent Mechanik + terenowe PIT STOP-y. Do potwierdzenia z mentorem.
+- **Jedno zdanie:** PIT STOP Lublin to darmowa aplikacja webowa dla mężczyzn 18–30 lat, która w 10 minut robi „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Docieramy z nią tam, gdzie oni są: na boisko, do pracy i na e-sport.
 - **Persona:** Kuba, 23 lata, magazyn na zmiany, liga amatorska, gry online (4.2).
 - **Ścieżka:** QR na boisku → aplikacja bez konta → przegląd 3 kontrolek → Mechanik + mapa Lublina → zrobił krok + przypomnienie (4.5).
 
