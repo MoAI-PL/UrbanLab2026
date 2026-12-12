@@ -16,7 +16,7 @@ Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzje podejmujemy
 | O7 | Kto zasiada w jury? | | |
 | O8 | Czy na sali prezentacji będzie internet i jaki sprzęt (HDMI, klikacz)? | | |
 
-## 2. Pytania do mentora (U06 i dalej)
+## 2. Pytania otwarte (dawniej do mentora; rozmowa wykreślona z U06)
 
 | # | Pytanie | Odpowiedź | Kto / kiedy |
 |---|---|---|---|
@@ -28,6 +28,9 @@ Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzje podejmujemy
 | M6 | Czy przed wdrożeniem wymagana jest ocena skutków dla ochrony danych (DPIA)? Kto ją robi? | | |
 | M7 | Kto mógłby pełnić dyżur „porozmawiaj z człowiekiem” (NGO, poradnia, CIK)? | | |
 | M8 | Czy anonimowy identyfikator w przeglądarce (do liczenia powrotów, bez konta) jest w porządku z RODO? Co musi zawierać informacja dla użytkownika? | | |
+| M9 | Gminny program profilaktyki uzależnień kończy się w 2026. Kiedy powstaje nowy i czy pilotaż można w nim zapisać? | | |
+| M10 | Jaka kwota to dla Wydziału „mały budżet” pilotażu? | | |
+| M11 | Czy Miasto ma już działanie skierowane wprost do mężczyzn 18–30 (nie znaleźliśmy)? | | |
 
 ## 3. Założenia robocze
 
@@ -52,8 +55,23 @@ Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
 | Kiedy | Decyzja | Kto | Uzasadnienie |
 |---|---|---|---|
 | 12.12 | U05 (rozmowy) wycofane. Persona, cytaty i dane bez źródła są przykładowe i podpisane „przykład ilustracyjny” / „dane przykładowe”. Liczby o rzeczywistości tylko ze źródeł | zespół | brak czasu na rozmowy; uczciwiej niż udawać badanie |
-| | Kierunek zamrożony (U06): | zespół | |
-| | Nazwa projektu: | zespół | |
+| 12.12 | Kierunek zamrożony (U06): aplikacja webowa PIT STOP + Mechanik + terenowe PIT STOP-y. | bartektymochowicz-collab | porównanie niżej; makieta (U09) już na tym stoi |
+| 12.12 | Nazwa projektu: PIT STOP Lublin | bartektymochowicz-collab | pasuje do „przeglądu technicznego”, używa jej makieta i dokumenty |
+
+### Porównanie 3 kierunków (U06)
+
+Ocena robocza asystenta AI, nie dane; zespół może ją zmienić. Skala: + słabo, ++ średnio, +++ mocno.
+
+| Kryterium jury | A. Aplikacja + Mechanik + teren | B. Same terenowe PIT STOP-y | C. Kampania w social media |
+|---|---|---|---|
+| Realność | ++ | +++ | +++ |
+| Innowacyjność | +++ | ++ | + |
+| Wpływ na zachowanie | +++ | ++ | + |
+| Dostępność | +++ | ++ | ++ |
+| Mierzalność | +++ | ++ | + |
+| Trwałość | ++ | + | + |
+
+**Wybór: A.** Słabe strony A, na które musimy mieć odpowiedź: właściciel i koszt utrzymania (M3, M4), bezpieczeństwo AI (U14), dotarcie (U11).
 
 ## 5. Kontrola końcowa (U18)
 

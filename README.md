@@ -2,7 +2,7 @@
 
 > **PIT STOP Lublin to darmowa aplikacja webowa dla mężczyzn 18–30 lat, która w 10 minut robi „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Docieramy z nią tam, gdzie oni są: na boisko, do pracy i na e-sport.**
 >
-> *Zdanie robocze z `MASTER_PROMPT.md` 4.4. Ostateczna wersja po zamrożeniu kierunku (U06, do 10:30).*
+> *Kierunek i zdanie przyjęte w U06 (12.12).*
 
 Projekt na ideathon **Urban Lab Challenge 2026** (Urban Lab Lublin, 12–14.12.2026).
 Temat: **edukacja zdrowotna młodych mężczyzn**. Obszary: profilaktyka uzależnień, zdrowie psychiczne, profilaktyka nowotworów.
