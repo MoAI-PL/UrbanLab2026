@@ -410,7 +410,7 @@
         (needContact ? '<div class="field"><label for="kontakt">' + (S.kanal === "sms" ? "Numer telefonu" : "Adres e-mail") + '</label><input id="kontakt" autocomplete="off" value="' + esc(S.kontakt) + '" placeholder="' + (S.kanal === "sms" ? "np. 600 000 000 (fikcyjny na pokaz)" : "np. kuba@example.com (fikcyjny na pokaz)") + '"><small>Tylko do przypomnień. Bez imienia i nazwiska.</small></div>' : "") +
         '<div class="sms-preview"><b>Tak wygląda przypomnienie</b>PIT STOP: czas na przegląd. Szczegóły w aplikacji.</div>' +
         '<button type="button" class="consent" role="checkbox" aria-checked="' + S.zgoda + '" data-zgoda><span class="box">' + ICO.check.replace("<svg", '<svg aria-hidden="true"') + "</span>" +
-        "<span><b>Zgadzam się na przypomnienia.</b> Zapisujemy tylko kontakt i termin – żadnych wyników ani informacji o zdrowiu. Treść nie mówi, czego dotyczy. Zgodę wycofasz jednym kliknięciem. Administrator: Miasto Lublin (do potwierdzenia w DPIA).</span></button>" +
+        "<span><b>Zgadzam się na przypomnienia.</b> W pilotażu na serwer trafi tylko kontakt i termin, bez wyników; to, czego dotyczy przypomnienie, zostaje w przeglądarce. Treść wiadomości też tego nie zdradza. Zgodę wycofasz jednym kliknięciem. Administrator: Miasto Lublin (do potwierdzenia w DPIA).</span></button>" +
         '<button type="button" class="btn primary big" data-save' + (ok ? "" : " disabled") + ">Zapisz przypomnienia</button>" +
         (on.length ? "" : '<p class="muted" style="font-size:.9rem">Włącz co najmniej jedno przypomnienie po lewej.</p>') +
         "</section>";
@@ -432,9 +432,9 @@
   /* ================= 7. JAK DZIAŁA MECHANIK I CO Z DANYMI (U20) ================= */
   function renderDane() {
     var cards = [
-      [ICO.wrench, "Mechanik wskazuje drogę, nie leczy.", "Pokazuje, gdzie w Lublinie zrobić następny krok, a w kryzysie przerywa rozmowę i daje telefony. Dziś to prototyp ze scenariuszami."],
-      [ICO.lock, "Twoje wyniki zostają w tej przeglądarce.", "Bez konta i nazwiska; w pilotażu Miasto ma widzieć tylko anonimowe liczniki."],
-      [ICO.bell, "Przypomnienia tylko za Twoją zgodą.", "Potrzebują kontaktu albo powiadomień w przeglądarce, nigdy wyników ani informacji o zdrowiu."]
+      [ICO.wrench, "Wskazuje drogę, nie leczy", "Dziś to prototyp ze scenariuszami, a w pilotażu Twoje pytania przeczyta model AI (być może zewnętrznego dostawcy) i odpowie tylko z zatwierdzonej bazy treści."],
+      [ICO.lock, "Wyniki zostają u Ciebie", "Bez konta i nazwiska; do liczenia powrotów przeglądarka dostanie w pilotażu losowy numer, który skasujesz razem z danymi."],
+      [ICO.bell, "Przypomnienia za zgodą", "Na serwer ma trafić tylko kontakt i termin, a to, czego dotyczy przypomnienie, zostaje w przeglądarce."]
     ].map(function (c) {
       return '<section class="side-box info-card"><span class="info-ico" aria-hidden="true">' + c[0] + '</span><h2 class="h2">' + c[1] + "</h2><p>" + c[2] + "</p></section>";
     }).join("");
@@ -442,6 +442,8 @@
     view.innerHTML =
       '<header class="head"><div><h1 class="h1">Jak działa Mechanik</h1><p class="lead">I co dzieje się z Twoimi danymi.</p></div></header>' +
       '<div class="info-grid">' + cards + "</div>" +
+      '<p class="muted" style="margin-top:24px">Czat może nie rozpoznać kryzysu. Nie czekaj na odpowiedź, zadzwoń:</p>' +
+      '<div class="row" style="margin-top:12px"><a class="btn call" href="tel:800702222" data-call="800 70 2222" data-label="Centrum Wsparcia, całą dobę">' + ICO.phone + '800 70 2222</a><a class="btn danger" href="tel:112" data-call="112" data-label="Numer alarmowy">' + ICO.phone + "112</a></div>" +
       '<div class="row" style="margin-top:24px"><a class="btn primary big" href="#mechanik">Wróć do Mechanika</a><button type="button" class="btn" data-reset>Wyczyść moje dane</button></div>';
   }
 
@@ -479,7 +481,12 @@
     if (t.hasAttribute("data-human")) { openHuman(); return; }
     if (t.hasAttribute("data-close")) { closeSheet(); return; }
     if (t.hasAttribute("data-callback")) { closeSheet(); toast("Prośba wysłana (prototyp). Konsultant oddzwoni w godzinach dyżuru."); return; }
-    if (t.hasAttribute("data-reset")) { try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
+    if (t.hasAttribute("data-reset") && !t.dataset.sure) {
+      var label = t.textContent; t.dataset.sure = "1"; t.textContent = "Na pewno? Kliknij jeszcze raz";
+      setTimeout(function () { delete t.dataset.sure; t.textContent = label; }, 4000);
+      return;
+    }
+    if (t.hasAttribute("data-reset")) { delete t.dataset.sure; if (t.closest(".rail")) t.textContent = "Wyczyść moje dane"; try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
     if (t.hasAttribute("data-restart")) { prevCount = count(); S.wyniki = {}; save(); quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Kontrolki wyzerowane. Książka serwisowa zostaje."); go("deska"); return; }
     if (t.hasAttribute("data-again")) { quiz = null; go("modul/" + t.getAttribute("data-again")); return; }
     if (t.hasAttribute("data-ans")) { answer(+t.getAttribute("data-ans")); return; }

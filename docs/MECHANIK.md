@@ -10,6 +10,8 @@
 3. **Wykrywa sygnały kryzysu** (myśli samobójcze, przemoc, zagrożenie życia). Wtedy przerywa rozmowę, pokazuje telefony kryzysowe i 112 oraz przycisk „porozmawiaj z człowiekiem”.
 4. **Ludzka strona:** w godzinach pracy dyżurny konsultant z partnera (NGO, poradnia) `[DO SPRAWDZENIA – kto]`.
 5. **Dane:** bez konta i bez nazwiska. Rozmowy nie są zapisywane z danymi osobowymi. Wyniki testów zostają w przeglądarce użytkownika. Przed wdrożeniem DPIA `[DO SPRAWDZENIA u mentora]`.
+   - Przypomnienia w pilotażu: na serwer trafia tylko kontakt i termin, rodzaj przypomnienia zostaje w przeglądarce (rodzaj może zdradzać zdrowie).
+   - Wykrywanie kryzysu w prototypie to lista fraz i **nie wyłapie wszystkiego**. Przed pilotażem: testy ze specjalistą i wykrywanie inne niż same frazy.
 6. **Stała informacja w czacie:** „Jestem asystentem AI, nie lekarzem” + telefony kryzysowe.
 
 **Na pokazie** Mechanik jest skryptowany. Jeśli jury zapyta, mówimy wprost: „to prototyp ze scenariuszami; w pilotażu podłączamy model językowy ograniczony do zatwierdzonej bazy treści”.

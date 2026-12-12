@@ -8,16 +8,19 @@
   var busy = false;
   var api, root;
 
-  function norm(s) { return String(s).toLowerCase(); }
+  /* małe litery, bez polskich znaków i interpunkcji: „Chcę się zabić!” = „chce sie zabic” */
+  function norm(s) {
+    return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ł/g, "l").replace(/[^a-z0-9]+/g, " ").trim();
+  }
 
   function match(text) {
     var t = norm(text);
     var kryzys = MECH.rozmowy.filter(function (r) { return r.kryzys; });
-    for (var i = 0; i < kryzys.length; i++) if (kryzys[i].slowa.some(function (w) { return t.indexOf(w) >= 0; })) return kryzys[i];
+    for (var i = 0; i < kryzys.length; i++) if (kryzys[i].slowa.some(function (w) { return t.indexOf(norm(w)) >= 0; })) return kryzys[i];
     var best = null, bestN = 0;
     MECH.rozmowy.forEach(function (r) {
       if (r.kryzys) return;
-      var n = r.slowa.filter(function (w) { return t.indexOf(w) >= 0; }).length;
+      var n = r.slowa.filter(function (w) { return t.indexOf(norm(w)) >= 0; }).length;
       if (n > bestN) { best = r; bestN = n; }
     });
     return best || { id: "zastepcza", odpowiedz: MECH.zastepcza.odpowiedz, akcje: MECH.zastepcza.akcje };
