@@ -118,7 +118,7 @@
       '<line class="needle" id="needle" x1="150" y1="150" x2="150" y2="62" style="transform:rotate(' + ang + 'deg)"/>' +
       '<circle class="hub" cx="150" cy="150" r="10"/>' +
       '<text class="dial-val" x="150" y="118">' + value + "/3</text>" +
-      '<text class="dial-lbl" x="150" y="188">SPRAWDZONE</text></svg>';
+      '<text class="dial-lbl" x="150" y="188">sprawdzone</text></svg>';
   }
   function setDial(value) {
     var n = document.getElementById("needle"), a = document.getElementById("arcFill");
@@ -160,7 +160,7 @@
         '<div class="cluster-top">' +
           '<div class="cluster-side"><span class="label">Czas przeglądu</span><span class="big">10<small>min</small></span><span class="muted">3 moduły po 2–3 minuty</span></div>' +
           dial(startFrom) +
-          '<div class="cluster-side right"><span class="label">Konto</span><span class="big">Brak</span><span class="muted">bez nazwiska · wyniki tylko tutaj</span></div>' +
+          '<div class="cluster-side right"><span class="label">Dane osobowe</span><span class="big">Zero</span><span class="muted">bez konta i nazwiska · wyniki tylko tutaj</span></div>' +
         "</div>" +
         '<div class="lamps">' + ORDER.map(lamp).join("") + "</div>" +
       "</section>" +

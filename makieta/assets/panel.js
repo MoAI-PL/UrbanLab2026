@@ -140,7 +140,8 @@
 
   /* ---------- 3. lejek ---------- */
   function renderFunnel() {
-    var shades = ["#6aabf1", "#338ced", "#2370cd"], max = D.lejek[0].n;
+    /* szare etapy, akcent tylko na kroku, który się liczy */
+    var shades = ["#3A5168", "#4A6075", "#FF5A1F"], max = D.lejek[0].n;
     document.getElementById("funnel").innerHTML = '<ol class="funnel">' + D.lejek.map(function (s, i) {
       var prev = i ? D.lejek[i - 1].n : null;
       return '<li><div class="f-lbl"><span>' + esc(s.etap) + "</span>" + (prev ? '<span class="muted num">' + Math.round(s.n / prev * 100) + "% poprzedniego etapu</span>" : "") + "</div>" +
