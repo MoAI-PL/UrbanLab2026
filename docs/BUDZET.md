@@ -42,7 +42,7 @@ Pilotaż liczymy ostrożnie jako pełny rok kosztów B (w rzeczywistości start 
 |---|---|
 | Pilotaż 2027 (A + B) | **159 870** |
 | Kolejne lata (tylko B) | **48 870** rocznie |
-| Zakładana liczba użytkowników w pilotażu (użytkownik = min. 1 ukończony moduł) | 2 000 (**założenie robocze**, do zastąpienia liczbą z U13) |
+| Zakładana liczba użytkowników w pilotażu (użytkownik = min. 1 ukończony moduł) | 2 000 (cel pilotażu z U13: `docs/WSKAZNIKI.md`, W1, `[ZAŁOŻENIE]`) |
 | **Koszt na 1 użytkownika w pilotażu** | **ok. 80 zł** (159 870 / 2 000) |
 | **Koszt na 1 użytkownika w kolejnych latach** | **ok. 24 zł** (48 870 / 2 000, przy takiej samej liczbie użytkowników) |
 
