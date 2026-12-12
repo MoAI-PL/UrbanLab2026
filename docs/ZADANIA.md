@@ -13,7 +13,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U01b | Tożsamość w gicie + pierwszy commit (wpisanie się do tablicy przy pierwszym zadaniu) | U01 | wolne | | | |
 | ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | w toku | Kamson2077 | | Zrobione: szkielet `KARTA_PROJEKTU.md`. Zostało: `prezentacja/index.html` (10 slajdów) |
 | ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | wolne | | | |
-| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |
+| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | w toku | Bianka | u04-co-robi-lublin | sekcja 2 w docs/ZRODLA.md gotowa, czeka na przegląd |
 | ★U05 | 5 rozmów z mężczyznami 18–30 | — | wolne | | | |
 | ★U06 | Kierunek zamrożony, jedno zdanie, nazwa, mentor (do 10:30) | U03–U05 | wolne | | | |
 | ★U07 | Persona + ścieżka 5 kroków + bariery | U05, U06 | wolne | | | |
