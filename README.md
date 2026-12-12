@@ -52,7 +52,7 @@ docs/
   ZADANIA.md           # tablica zadań
   ZALOZENIA.md         # pytania do organizatorów i mentora, założenia, decyzje
   ZRODLA.md            # źródła i weryfikacja liczb (U03, U04, U16)
-  ROZMOWY.md           # rozmowy z grupą docelową (U05, U19)
+  ROZMOWY.md           # mini-ankieta na miejscu (U19); U05 wycofane
   PERSONA.md           # persona i ścieżka użytkownika (U07)
   MODULY.md            # treści modułów Głowa, Paliwo, Podwozie (U08)
   MECHANIK.md          # scenariusze i granice asystenta AI (U08b)

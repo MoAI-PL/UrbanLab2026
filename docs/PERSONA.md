@@ -1,11 +1,11 @@
 # Persona i ścieżka użytkownika
 
 **Zadanie:** U07. Zależy od: U06 (kierunek). U05 (rozmowy) wycofane: persona i cytaty są **przykładowe** i tak je oznaczamy na slajdach.
-**Kryterium gotowości:** persona poprawiona po rozmowach, ścieżka 5 kroków, w każdym kroku: co robi / co czuje / co mu proponujemy; 3 główne bariery.
+**Kryterium gotowości:** persona przykładowa (na slajdzie podpis „przykład ilustracyjny”), ścieżka 5 kroków, w każdym kroku: co robi / co czuje / co mu proponujemy; 3 główne bariery.
 
 ## Persona
 
-> **Wersja robocza z `MASTER_PROMPT.md` 4.2. Do poprawienia na podstawie `docs/ROZMOWY.md`.**
+> **Wersja robocza z `MASTER_PROMPT.md` 4.2. Persona jest przykładowa (U05 wycofane) – na slajdzie podpis „przykład ilustracyjny”.**
 
 **Kuba, 23 lata.** Pracuje na zmiany w magazynie pod Lublinem, gra w amatorskiej lidze piłkarskiej, wieczorami gra online. U lekarza był ostatnio „po L4”. Wie, że „powinien się zbadać”, ale nie wie gdzie, nie ma czasu w godzinach przychodni i „nie będzie się mazał”. Weekendowo pije więcej, niż chce przyznać.
 
@@ -15,16 +15,16 @@
 | Komu ufa | |
 | Czego się boi / co go blokuje | |
 | Co go przekona | |
-| Cytat z rozmowy (`ROZMOWY.md`) | „…” |
+| Cytat (przykład ilustracyjny, nie wynik rozmowy) | „…” |
 
-**Co zmieniliśmy po rozmowach:**
+**Na czym opieramy personę** (źródła z `docs/ZRODLA.md`, nie rozmowy):
 -
 
 ## 3 główne bariery
 
-1. **…** – dowód: R?, R?
-2. **…** – dowód:
-3. **…** – dowód:
+1. **…** – dowód: źródło z `ZRODLA.md` (np. P3) albo „założenie”
+2. **…** – dowód: źródło albo „założenie”
+3. **…** – dowód: źródło albo „założenie”
 
 ## Ścieżka 5 kroków
 
