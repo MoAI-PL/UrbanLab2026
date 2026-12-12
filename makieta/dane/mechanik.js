@@ -77,7 +77,7 @@ window.MECHANIK = {
       "id": "kryzys",
       "kryzys": true,
       "pytanie": "Nie widzę sensu. Myślę, żeby to wszystko skończyć.",
-      "slowa": ["skończyć ze sobą", "skonczyc ze soba", "wszystko skończyć", "wszystko skonczyc", "skończyć z tym wszystkim", "skonczyc z tym wszystkim", "zabić się", "zabic sie", "zabiję się", "zabije sie", "samobój", "samoboj", "nie chcę żyć", "nie chce zyc", "nie chcę już żyć", "nie chce juz zyc", "nie widzę sensu", "nie widze sensu", "chcę umrzeć", "chce umrzec", "zniknąć na zawsze", "zniknac na zawsze"],
+      "slowa": ["skończyć ze sobą", "skończyć z sobą", "wszystko skończyć", "skończyć z tym wszystkim", "zabić się", "się zabić", "zabiję się", "się zabiję", "powiesić się", "się powiesić", "powieszę się", "się powieszę", "samobój", "odebrać sobie życie", "nie chcę żyć", "nie chcę już żyć", "nie chce mi się żyć", "nie chce mi się już żyć", "nie chce się żyć", "nie mam po co żyć", "dość życia", "życie nie ma sensu", "nie ma sensu żyć", "nie widzę sensu", "chcę umrzeć", "wolałbym umrzeć", "wolałbym nie żyć", "chcę zniknąć", "zniknąć na zawsze", "jakby mnie nie było", "żeby mnie nie było", "lepiej beze mnie", "tnę się", "się tnę", "samookalecz", "coś sobie zrobić", "coś sobie zrobię", "zrobić sobie krzywdę", "zrobię sobie krzywdę", "wszystkie tabletki", "przedawkow", "nie daję rady", "nie daję już rady", "skoczyć z mostu", "rzucić się pod"],
       "odpowiedz": [
         "Dobrze, że to napisałeś. To, co czujesz, jest ważne i nie musisz z tym zostać sam.",
         "Teraz najważniejsza jest rozmowa z człowiekiem. Zadzwoń pod 800 70 2222 – psycholog odbiera całą dobę, za darmo. W Lublinie: 733 588 900.",

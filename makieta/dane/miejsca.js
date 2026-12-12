@@ -1,7 +1,7 @@
 /* PIT STOP Lublin – miejsca pomocy i telefony kryzysowe.
    Źródła i statusy: docs/ZRODLA.md, sekcja 3 (znalezione 12.12.2026, do weryfikacji w U16).
    Plik .js (nie .json), żeby makieta działała offline po dwukliku.
-   pin = [x%, y%] na schematycznej mapie Lublina (nie GPS); null = brak pinezki. */
+   geo = [szerokość, długość] z adresu (Nominatim / OpenStreetMap, 12.12.2026); null = brak pinezki. */
 window.MIEJSCA = [
   {
     "id": "cik",
@@ -13,7 +13,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": "81 466 55 46",
     "link": "https://cik.lublin.eu/o-nas/poznaj-nas",
-    "pin": [73, 28]
+    "geo": [51.25257, 22.56596]
   },
   {
     "id": "czp-excordis",
@@ -25,7 +25,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": "783 703 500",
     "link": "https://lublin.eu/mieszkancy/zdrowie/aktualnosci/ogolnopolski-dzien-walki-z-depresja,735,1345,1.html",
-    "pin": [66, 41]
+    "geo": [51.25572, 22.57962]
   },
   {
     "id": "czp-viamed",
@@ -37,7 +37,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": "81 506 58 58",
     "link": "https://czp.viamed.pl",
-    "pin": [53, 49]
+    "geo": [51.25062, 22.56516]
   },
   {
     "id": "owi",
@@ -49,7 +49,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": "81 466 54 23",
     "link": "https://cik.lublin.eu/o-nas/poznaj-nas",
-    "pin": null
+    "geo": null
   },
   {
     "id": "feniks",
@@ -61,7 +61,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": null,
     "link": "https://lublin.eu/mieszkancy/zdrowie/aktualnosci/bezplatna-pomoc-specjalistyczna-dla-osob-zmagajacych-sie-z-uzaleznieniem,754,1345,1.html",
-    "pin": [77, 57]
+    "geo": [51.24198, 22.55822]
   },
   {
     "id": "odnowa",
@@ -73,7 +73,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": null,
     "link": "https://lublin.eu/mieszkancy/zdrowie/aktualnosci/bezplatna-pomoc-specjalistyczna-dla-osob-zmagajacych-sie-z-uzaleznieniem,754,1345,1.html",
-    "pin": [34, 61]
+    "geo": [51.24053, 22.54880]
   },
   {
     "id": "abramowicka",
@@ -85,7 +85,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": "81 728 63 73",
     "link": "https://www.snzoz.lublin.pl/index.php?s=2&l=10",
-    "pin": [58, 87]
+    "geo": [51.20145, 22.58634]
   },
   {
     "id": "poz",
@@ -97,7 +97,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": null,
     "link": "https://pacjent.gov.pl",
-    "pin": null
+    "geo": null
   },
   {
     "id": "cozl",
@@ -109,7 +109,7 @@ window.MIEJSCA = [
     "darmowe": true,
     "telefon": "81 454 15 00",
     "link": "https://cozl.eu/pacjent/kontakt",
-    "pin": [40, 34]
+    "geo": [51.25782, 22.56762]
   }
 ];
 

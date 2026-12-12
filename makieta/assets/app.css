@@ -220,28 +220,30 @@ svg{flex:none}
 .crisis .btn{justify-content:flex-start;text-align:left;min-height:50px;padding:10px 16px;line-height:1.3}
 
 /* ============ mapa ============ */
-.map-wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(360px,1fr);gap:32px;align-items:start}
+.map-wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(340px,1fr);gap:28px;align-items:start}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 .filter{padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;color:var(--text-2)}
 .filter:hover{color:var(--text)}
 .filter.on{border-color:var(--orange);background:rgba(255,90,31,.12);color:var(--text)}
 .map{position:sticky;top:40px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0D1720}
-.map svg{display:block;width:100%;height:auto}
-.map .district{fill:#122030;stroke:#1C2D3E;stroke-width:2}
-.map .river{fill:none;stroke:#28506E;stroke-width:9;stroke-linecap:round}
-.map .water{fill:#1D3D55}
-.map .road{fill:none;stroke:#26384A;stroke-width:6;stroke-linecap:round}
-.map .road.main{stroke:#30465B;stroke-width:9}
-.map .lbl{fill:#7D90A3;font:700 15px var(--font);letter-spacing:.06em;text-transform:uppercase}
-.map .lbl.old{fill:#C9D5E0}
-.map .pin{cursor:pointer}
+.map svg{display:block;width:100%;height:clamp(420px,calc(100vh - 260px),720px);cursor:grab;touch-action:none;user-select:none}
+.map svg.dragging{cursor:grabbing}
+.map .pin{cursor:pointer;outline:none}
 .map .pin circle{fill:#0D1720;stroke:var(--orange);stroke-width:3.5;transition:fill .2s}
+.map .pin .pin-tail{fill:var(--orange)}
 .map .pin text{fill:var(--text);font:800 15px var(--font);text-anchor:middle;dominant-baseline:central;pointer-events:none}
-.map .pin.dim{opacity:.28}
+.map .pin:hover circle,.map .pin:focus-visible circle{fill:#3A1B0E}
+.map .pin.dim{opacity:.3}
 .map .pin.sel circle{fill:var(--orange)}
 .map .pin.sel .ring{fill:none;stroke:var(--orange);stroke-width:2;opacity:.6;animation:ring 1.6s ease-out infinite}
-@keyframes ring{from{r:20;opacity:.7}to{r:40;opacity:0}}
-.map-note{position:absolute;right:14px;top:12px;font-size:12.5px;color:var(--text-2);background:rgba(10,17,24,.88);padding:5px 10px;border-radius:8px}
+@keyframes ring{from{r:20;opacity:.7}to{r:42;opacity:0}}
+.map-ctrl{position:absolute;right:14px;top:14px;display:grid;gap:6px;justify-items:end}
+.map-ctrl button{width:44px;height:44px;border-radius:12px;background:rgba(20,31,42,.94);border:1px solid var(--line);font-size:1.4rem;font-weight:700;line-height:1;color:var(--text)}
+.map-ctrl button:hover{border-color:var(--orange-ink)}
+.map-ctrl .fit{width:auto;padding:0 14px;font-size:.88rem;margin-top:4px}
+.map-note{position:absolute;left:14px;top:14px;font-size:12.5px;color:var(--text-2);background:rgba(10,17,24,.88);padding:5px 10px;border-radius:8px;pointer-events:none}
+.map-attr{position:absolute;right:10px;bottom:8px;font-size:11.5px;color:var(--text-2);background:rgba(10,17,24,.85);padding:3px 8px;border-radius:6px}
+.map-attr a{color:var(--text)}
 .places{display:grid;gap:12px}
 .place{border-radius:20px;padding:18px 20px;background:var(--panel);border:1.5px solid var(--line);transition:border-color .2s}
 .place{cursor:pointer;scroll-margin:24px}
@@ -391,3 +393,9 @@ svg{flex:none}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* U20: jak działa Mechanik i co z danymi */
+.info-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.info-card h2{margin-top:16px}
+.info-ico{display:inline-flex;width:56px;height:56px;border-radius:14px;align-items:center;justify-content:center;background:var(--rail);color:var(--orange)}
+.info-ico svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}

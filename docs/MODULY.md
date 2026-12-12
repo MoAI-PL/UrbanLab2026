@@ -76,7 +76,7 @@ Moduł **uczy** i mówi „z tym objawem idź do lekarza”. Nie ocenia, co to j
 
 ## Miejsca pomocy do mapy
 
-Plik: `makieta/dane/miejsca.js`. Źródła i statusy: `docs/ZRODLA.md`, sekcja 3. Pole `pin` to pozycja na schematycznej mapie (procent szerokości i wysokości), nie współrzędne GPS.
+Plik: `makieta/dane/miejsca.js`. Źródła i statusy: `docs/ZRODLA.md`, sekcja 3. Pole `geo` to współrzędne [szerokość, długość] ustalone z adresu przez Nominatim (OpenStreetMap) 12.12.2026; `null` = miejsce bez pinezki. Mapę Lublina generuje `narzedzia/mapa_osm.py` z danych OpenStreetMap (© autorzy OpenStreetMap, ODbL) – wynik: `makieta/assets/mapa-lublin.svg` + `makieta/dane/mapa.js`.
 
 | id | Miejsce | Moduł |
 |---|---|---|

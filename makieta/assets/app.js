@@ -38,6 +38,7 @@
     check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
     calendar: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
     restart: '<svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4 4.5v4h4"/></svg>',
+    lock: '<svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>',
     chat: '<svg viewBox="0 0 24 24"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 17h-8l-5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 5 5z"/></svg>'
   };
 
@@ -66,7 +67,7 @@
   /* ---------- pomocnicze ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function place(id) { for (var i = 0; i < P.length; i++) if (P[i].id === id) return P[i]; return null; }
-  function pinned() { return P.filter(function (p) { return p.pin; }); }
+  function pinned() { return P.filter(function (p) { return p.geo; }); }
   function pinNo(id) { var l = pinned(); for (var i = 0; i < l.length; i++) if (l[i].id === id) return i + 1; return null; }
   function count() { return ORDER.filter(function (k) { return S.wyniki[k]; }).length; }
   function today() { var d = new Date(); return ("0" + d.getDate()).slice(-2) + "." + ("0" + (d.getMonth() + 1)).slice(-2) + "." + d.getFullYear(); }
@@ -78,7 +79,7 @@
     closeSheet();
     var h = decodeURIComponent(location.hash.replace(/^#/, "")) || "deska";
     var parts = h.split("/"), name = parts[0], arg = parts[1] || null;
-    var nav = name === "modul" || name === "wynik" ? "deska" : name;
+    var nav = name === "modul" || name === "wynik" ? "deska" : name === "dane" ? "mechanik" : name;
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       var on = a.getAttribute("data-nav") === nav;
       a.classList.toggle("on", on);
@@ -90,6 +91,7 @@
     else if (name === "mapa") renderMapa(parts.slice(1));
     else if (name === "przypomnienia") renderPrzyp(arg);
     else if (name === "mechanik") renderMechanik(arg);
+    else if (name === "dane") renderDane();
     else renderDeska();
     window.scrollTo(0, 0);
     view.focus({ preventScroll: true });
@@ -301,41 +303,124 @@
   }
 
   /* ================= 4. MAPA POMOCY ================= */
+  /* Mapa: prawdziwy Lublin z OpenStreetMap (assets/mapa-lublin.svg, parametry w dane/mapa.js).
+     Pinezki liczymy z lat/lon; widok (viewBox) można przybliżać i przesuwać. */
+  var MAPA = window.MAPA;
+  var mapView = null;          // aktualny widok { x, y, w, h } w jednostkach mapy
+  var mapAnim = null;
+  function geoXY(p) { return [(p.geo[1] - MAPA.bbox[1]) * MAPA.kx, (MAPA.bbox[2] - p.geo[0]) * MAPA.ky]; }
+  function fitView(list) {
+    var xs = [], ys = [];
+    list.forEach(function (p) { var q = geoXY(p); xs.push(q[0]); ys.push(q[1]); });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+    var w = Math.max(x1 - x0, 260) * 1.35, h = Math.max(y1 - y0, 200) * 1.3;
+    var ratio = mapRatio();
+    if (w / h < ratio) w = h * ratio; else h = w / ratio;   // widok w proporcjach okna mapy
+    return clampView({ x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - h / 2, w: w, h: h });
+  }
+  function mapRatio() {
+    var svg = document.getElementById("mapSvg"), r = svg && svg.getBoundingClientRect();
+    return r && r.width && r.height ? r.width / r.height : 1.3;
+  }
+  function clampView(v) {
+    var ratio = v.w / v.h;
+    var w = Math.min(Math.max(v.w, 320), MAPA.szer), h = w / ratio;
+    if (h > MAPA.wys) { h = MAPA.wys; w = h * ratio; }
+    var cx = v.x + v.w / 2, cy = v.y + v.h / 2;
+    var x = Math.min(Math.max(cx - w / 2, 0), MAPA.szer - w), y = Math.min(Math.max(cy - h / 2, 0), MAPA.wys - h);
+    return { x: x, y: y, w: w, h: h };
+  }
   function mapSvg(filter, sel) {
-    var W = 800, H = 560;
     var pins = pinned().map(function (p, i) {
-      var x = p.pin[0] / 100 * W, y = p.pin[1] / 100 * H;
+      var q = geoXY(p);
       var dim = filter && filter !== "wszystkie" && p.modul.indexOf(filter) < 0;
       var on = sel === p.id;
-      return '<g class="pin' + (dim ? " dim" : "") + (on ? " sel" : "") + '" data-pin="' + p.id + '" tabindex="0" role="button" aria-label="' + esc(p.nazwa) + '">' +
-        (on ? '<circle class="ring" cx="' + x + '" cy="' + y + '" r="20"/>' : "") +
-        '<circle cx="' + x + '" cy="' + y + '" r="18"/><text x="' + x + '" y="' + y + '">' + (i + 1) + "</text></g>";
+      return '<g class="pin' + (dim ? " dim" : "") + (on ? " sel" : "") + '" data-pin="' + p.id + '" data-x="' + q[0].toFixed(1) + '" data-y="' + q[1].toFixed(1) + '" tabindex="0" role="button" aria-label="' + esc(p.nazwa + ", " + p.adres) + '">' +
+        '<g class="pin-in" transform="translate(0 -31)">' + (on ? '<circle class="ring" r="20"/>' : "") +
+        '<path class="pin-tail" d="M-7 12 L0 31 L7 12 Z"/><circle r="17"/><text>' + (i + 1) + "</text></g></g>";
     }).join("");
-    return '<svg viewBox="0 0 800 560" role="img" aria-label="Schematyczna mapa Lublina z punktami pomocy">' +
-      '<rect width="800" height="560" fill="#0D1720"/>' +
-      '<path class="district" d="M120 70 L330 40 L420 120 L380 230 L250 250 L130 200 Z"/>' +
-      '<path class="district" d="M470 60 L690 50 L740 200 L600 250 L520 200 Z"/>' +
-      '<path class="district" d="M90 260 L250 260 L330 330 L300 450 L120 440 L60 340 Z"/>' +
-      '<path class="district" d="M560 300 L720 280 L760 420 L620 450 L550 390 Z"/>' +
-      '<path class="district" d="M370 420 L560 420 L600 540 L380 545 Z"/>' +
-      '<ellipse class="water" cx="250" cy="560" rx="130" ry="42"/>' +
-      '<path class="river" d="M300 560 C 340 470, 430 430, 470 360 S 540 250, 590 190 S 680 70, 720 0"/>' +
-      '<path class="river" style="stroke-width:6" d="M0 205 C 120 215, 250 250, 330 262 S 440 300, 480 335"/>' +
-      '<path class="road main" d="M0 318 C 150 312, 300 300, 440 292"/>' +
-      '<path class="road main" d="M215 0 C 260 90, 330 190, 420 270"/>' +
-      '<path class="road" d="M440 292 C 520 300, 640 330, 800 330"/>' +
-      '<path class="road" d="M470 300 C 480 380, 470 460, 450 560"/>' +
-      '<path class="road" d="M420 270 C 500 220, 560 150, 640 0"/>' +
-      '<rect x="440" y="268" width="26" height="22" rx="4" fill="#3A5168"/>' +
-      '<text class="lbl old" x="474" y="285">Stare Miasto</text>' +
-      '<text class="lbl" x="180" y="130">Czechów</text>' +
-      '<text class="lbl" x="560" y="120">Kalinowszczyzna</text>' +
-      '<text class="lbl" x="300" y="355">Śródmieście</text>' +
-      '<text class="lbl" x="110" y="400">Czuby · LSM</text>' +
-      '<text class="lbl" x="610" y="410">Bronowice</text>' +
-      '<text class="lbl" x="430" y="520">Abramowice</text>' +
-      '<text class="lbl" x="120" y="545" style="fill:#5E89A8">Zalew Zemborzycki</text>' +
-      pins + "</svg>";
+    return '<svg id="mapSvg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa Lublina z punktami pomocy">' +
+      '<image href="' + MAPA.plik + '" x="0" y="0" width="' + MAPA.szer + '" height="' + MAPA.wys + '"/>' +
+      '<g id="mapPins">' + pins + "</g></svg>";
+  }
+  function applyView(v) {
+    var svg = document.getElementById("mapSvg");
+    if (!svg) return;
+    mapView = v;
+    svg.setAttribute("viewBox", v.x.toFixed(1) + " " + v.y.toFixed(1) + " " + v.w.toFixed(1) + " " + v.h.toFixed(1));
+    var r = svg.getBoundingClientRect();
+    var unitsPerPx = Math.min(v.w / (r.width || 1), v.h / (r.height || 1));   // „slice” = mniejsza skala
+    svg.querySelectorAll(".pin").forEach(function (g) {
+      g.setAttribute("transform", "translate(" + g.getAttribute("data-x") + " " + g.getAttribute("data-y") + ") scale(" + unitsPerPx.toFixed(3) + ")");
+    });
+  }
+  function animateView(to, ms) {
+    cancelAnimationFrame(mapAnim);
+    var from = mapView || to, t0 = performance.now();
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !ms) { applyView(to); return; }
+    (function step(now) {
+      var k = Math.min((now - t0) / ms, 1), e = 1 - Math.pow(1 - k, 4);
+      applyView({ x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e, w: from.w + (to.w - from.w) * e, h: from.h + (to.h - from.h) * e });
+      if (k < 1) mapAnim = requestAnimationFrame(step);
+    })(t0);
+  }
+  function zoomBy(f, cx, cy) {
+    var v = mapView; if (!v) return;
+    if (cx == null) { cx = v.x + v.w / 2; cy = v.y + v.h / 2; }
+    var w = v.w * f, h = v.h * f;
+    animateView(clampView({ x: cx - (cx - v.x) * f, y: cy - (cy - v.y) * f, w: w, h: h }), 220);
+  }
+  function svgPoint(svg, clientX, clientY) {
+    var r = svg.getBoundingClientRect(), v = mapView;
+    var upp = Math.min(v.w / r.width, v.h / r.height);
+    var vx = v.x + v.w / 2 - (r.width * upp) / 2, vy = v.y + v.h / 2 - (r.height * upp) / 2;   // widoczny obszar przy „slice”
+    return { x: vx + (clientX - r.left) * upp, y: vy + (clientY - r.top) * upp, upp: upp };
+  }
+  function initMap(sel, list) {
+    var svg = document.getElementById("mapSvg");
+    if (!svg) return;
+    var start = mapView || fitView(pinned());
+    applyView(start);
+    if (sel) {
+      var p = place(sel);
+      if (p && p.geo) {
+        var q = geoXY(p), w = Math.min(start.w, 520), h = w * start.h / start.w;   // ok. 4 km szerokości
+        animateView(clampView({ x: q[0] - w / 2, y: q[1] - h / 2, w: w, h: h }), 500);
+      }
+    }
+    /* przeciąganie myszą / palcem */
+    var drag = null;
+    svg.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0) return;
+      cancelAnimationFrame(mapAnim);
+      drag = { x: e.clientX, y: e.clientY, v: mapView, moved: false, id: e.pointerId };
+    });
+    svg.addEventListener("pointermove", function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 5) return;
+      if (!drag.moved) { drag.moved = true; svg.setPointerCapture(drag.id); svg.classList.add("dragging"); }
+      var upp = svgPoint(svg, 0, 0).upp;
+      applyView(clampView({ x: drag.v.x - dx * upp, y: drag.v.y - dy * upp, w: drag.v.w, h: drag.v.h }));
+    });
+    function endDrag(e) {
+      if (!drag) return;
+      if (drag.moved) { svg.classList.remove("dragging"); svg.addEventListener("click", stopOnce, true); }
+      drag = null;
+    }
+    function stopOnce(e) { e.stopPropagation(); e.preventDefault(); svg.removeEventListener("click", stopOnce, true); }
+    svg.addEventListener("pointerup", endDrag);
+    svg.addEventListener("pointercancel", endDrag);
+    svg.addEventListener("wheel", function (e) {
+      e.preventDefault();
+      var pt = svgPoint(svg, e.clientX, e.clientY);
+      zoomBy(e.deltaY < 0 ? 0.8 : 1.25, pt.x, pt.y);
+    }, { passive: false });
+    window.addEventListener("resize", function onR() {
+      if (!document.getElementById("mapSvg")) { window.removeEventListener("resize", onR); return; }
+      applyView(mapView);
+    });
   }
 
   var mapFilter = "wszystkie";
@@ -369,8 +454,14 @@
     view.innerHTML =
       '<header class="head"><div><h1 class="h1">Mapa pomocy w Lublinie</h1><p class="lead">Miejsca, w których zrobisz następny krok. Większość bez skierowania i za darmo.</p></div></header>' +
       '<div class="filters" role="group" aria-label="Filtr modułu">' + filters + "</div>" +
-      '<div class="map-wrap"><div class="map">' + mapSvg(filter, sel) + '<span class="map-note">Mapa schematyczna, nie w skali · dane z oficjalnych stron, do weryfikacji</span></div>' +
+      '<div class="map-wrap"><div class="map">' + mapSvg(filter, sel) +
+        '<div class="map-ctrl" role="group" aria-label="Przybliżenie mapy">' +
+          '<button type="button" data-zoom="in" aria-label="Przybliż">+</button><button type="button" data-zoom="out" aria-label="Oddal">−</button>' +
+          '<button type="button" data-zoom="fit" class="fit">Wszystkie miejsca</button></div>' +
+        '<span class="map-note">Przeciągnij, żeby przesunąć · kółko myszy lub +/− przybliża</span>' +
+        '<span class="map-attr">Mapa: © autorzy <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span></div>' +
       '<div class="places">' + cards + "</div></div>";
+    initMap(sel, list);
     if (sel) {
       var el = document.getElementById("p-" + sel);
       if (el) requestAnimationFrame(function () { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); });
@@ -408,7 +499,7 @@
         (needContact ? '<div class="field"><label for="kontakt">' + (S.kanal === "sms" ? "Numer telefonu" : "Adres e-mail") + '</label><input id="kontakt" autocomplete="off" value="' + esc(S.kontakt) + '" placeholder="' + (S.kanal === "sms" ? "np. 600 000 000 (fikcyjny na pokaz)" : "np. kuba@example.com (fikcyjny na pokaz)") + '"><small>Tylko do przypomnień. Bez imienia i nazwiska.</small></div>' : "") +
         '<div class="sms-preview"><b>Tak wygląda przypomnienie</b>PIT STOP: czas na przegląd. Szczegóły w aplikacji.</div>' +
         '<button type="button" class="consent" role="checkbox" aria-checked="' + S.zgoda + '" data-zgoda><span class="box">' + ICO.check.replace("<svg", '<svg aria-hidden="true"') + "</span>" +
-        "<span><b>Zgadzam się na przypomnienia.</b> Zapisujemy tylko kontakt i termin – żadnych wyników ani informacji o zdrowiu. Treść nie mówi, czego dotyczy. Zgodę wycofasz jednym kliknięciem. Administrator: Miasto Lublin (do potwierdzenia w DPIA).</span></button>" +
+        "<span><b>Zgadzam się na przypomnienia.</b> W pilotażu na serwer trafi tylko kontakt i termin, bez wyników; to, czego dotyczy przypomnienie, zostaje w przeglądarce. Treść wiadomości też tego nie zdradza. Zgodę wycofasz jednym kliknięciem. Administrator: Miasto Lublin (do potwierdzenia w DPIA).</span></button>" +
         '<button type="button" class="btn primary big" data-save' + (ok ? "" : " disabled") + ">Zapisz przypomnienia</button>" +
         (on.length ? "" : '<p class="muted" style="font-size:.9rem">Włącz co najmniej jedno przypomnienie po lewej.</p>') +
         "</section>";
@@ -425,6 +516,24 @@
     view.innerHTML = '<header class="head"><div><h1 class="h1">Mechanik</h1><p class="lead">Czat z asystentem AI – w budowie (zadanie U09b).</p></div></header>' +
       '<div class="placeholder"><p class="muted">Tu pojawi się czat. Rozmowy są już przygotowane w <code>dane/mechanik.js</code>.</p><div class="chips">' +
       MECH.rozmowy.map(function (r) { return '<span class="chip">' + esc(r.pytanie) + "</span>"; }).join("") + "</div></div>";
+  }
+
+  /* ================= 7. JAK DZIAŁA MECHANIK I CO Z DANYMI (U20) ================= */
+  function renderDane() {
+    var cards = [
+      [ICO.wrench, "Wskazuje drogę, nie leczy", "Dziś to prototyp ze scenariuszami, a w pilotażu Twoje pytania przeczyta model AI (być może zewnętrznego dostawcy) i odpowie tylko z zatwierdzonej bazy treści."],
+      [ICO.lock, "Wyniki zostają u Ciebie", "Bez konta i nazwiska; do liczenia powrotów przeglądarka dostanie w pilotażu losowy numer, który skasujesz razem z danymi."],
+      [ICO.bell, "Przypomnienia za zgodą", "Na serwer ma trafić tylko kontakt i termin, a to, czego dotyczy przypomnienie, zostaje w przeglądarce."]
+    ].map(function (c) {
+      return '<section class="side-box info-card"><span class="info-ico" aria-hidden="true">' + c[0] + '</span><h2 class="h2">' + c[1] + "</h2><p>" + c[2] + "</p></section>";
+    }).join("");
+
+    view.innerHTML =
+      '<header class="head"><div><h1 class="h1">Jak działa Mechanik</h1><p class="lead">I co dzieje się z Twoimi danymi.</p></div></header>' +
+      '<div class="info-grid">' + cards + "</div>" +
+      '<p class="muted" style="margin-top:24px">Czat może nie rozpoznać kryzysu. Nie czekaj na odpowiedź, zadzwoń:</p>' +
+      '<div class="row" style="margin-top:12px"><a class="btn call" href="tel:800702222" data-call="800 70 2222" data-label="Centrum Wsparcia, całą dobę">' + ICO.phone + '800 70 2222</a><a class="btn danger" href="tel:112" data-call="112" data-label="Numer alarmowy">' + ICO.phone + "112</a></div>" +
+      '<div class="row" style="margin-top:24px"><a class="btn primary big" href="#mechanik">Wróć do Mechanika</a><button type="button" class="btn" data-reset>Wyczyść moje dane</button></div>';
   }
 
   /* ---------- arkusz: zadzwoń / człowiek ---------- */
@@ -453,7 +562,7 @@
 
   /* ---------- zdarzenia ---------- */
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again],[data-place]");
+    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again],[data-place],[data-zoom]");
     if (!t) return;
     if (t.hasAttribute("data-call")) { e.preventDefault(); openCall(t.getAttribute("data-call"), t.getAttribute("data-label")); return; }
     if (t.hasAttribute("data-back") && quiz && quiz.i > 0) { e.preventDefault(); quiz.i--; renderModul(quiz.modul); return; }
@@ -461,11 +570,21 @@
     if (t.hasAttribute("data-human")) { openHuman(); return; }
     if (t.hasAttribute("data-close")) { closeSheet(); return; }
     if (t.hasAttribute("data-callback")) { closeSheet(); toast("Prośba wysłana (prototyp). Konsultant oddzwoni w godzinach dyżuru."); return; }
-    if (t.hasAttribute("data-reset")) { try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
+    if (t.hasAttribute("data-reset") && !t.dataset.sure) {
+      var label = t.textContent; t.dataset.sure = "1"; t.textContent = "Na pewno? Kliknij jeszcze raz";
+      setTimeout(function () { delete t.dataset.sure; t.textContent = label; }, 4000);
+      return;
+    }
+    if (t.hasAttribute("data-reset")) { delete t.dataset.sure; if (t.closest(".rail")) t.textContent = "Wyczyść moje dane"; try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
     if (t.hasAttribute("data-restart")) { prevCount = count(); S.wyniki = {}; save(); quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Kontrolki wyzerowane. Książka serwisowa zostaje."); go("deska"); return; }
     if (t.hasAttribute("data-again")) { quiz = null; go("modul/" + t.getAttribute("data-again")); return; }
     if (t.hasAttribute("data-ans")) { answer(+t.getAttribute("data-ans")); return; }
     if (t.hasAttribute("data-pod")) { var r = M.podwozie.wyniki[t.getAttribute("data-pod")]; setWynik("podwozie", { kolor: r.kolor, tytul: r.tytul, opis: r.opis, score: 0, max: 0 }); return; }
+    if (t.hasAttribute("data-zoom")) {
+      var z = t.getAttribute("data-zoom");
+      if (z === "in") zoomBy(0.66); else if (z === "out") zoomBy(1.5); else animateView(fitView(pinned()), 450);
+      return;
+    }
     if (t.hasAttribute("data-pin")) { go(mapHash(mapFilter, t.getAttribute("data-pin"))); return; }
     if (t.hasAttribute("data-place")) { if (e.target.closest("a,button")) return; go(mapHash(mapFilter, t.getAttribute("data-place"))); return; }
     if (t.hasAttribute("data-tog")) { var id = t.getAttribute("data-tog"); S.przyp[id] = !S.przyp[id]; S.zapisane = null; save(); renderPrzyp(); focusSel('[data-tog="' + id + '"]'); return; }
