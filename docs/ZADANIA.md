@@ -9,9 +9,9 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 
 | ID | Zadanie | Zależy od | Status | Kto (nick GitHub) | Gałąź | Notatka przekazania |
 |---|---|---|---|---|---|---|
-| ★U01 | Repo, struktura, tablica, zaproszenia, pytania do organizatorów | — | wolne | | | |
+| ★U01 | Repo, struktura, tablica, zaproszenia, pytania do organizatorów | — | w toku | Kamson2077 | main | Zrobione: repo, struktura, tablica, szablony `docs/`, `.gitattributes`. Zostało: zaproszenie zespołu, pytania do organizatorów (`docs/ZALOZENIA.md` O1–O8) |
 | ★U01b | Tożsamość w gicie + pierwszy commit (wpisanie się do tablicy przy pierwszym zadaniu) | U01 | wolne | | | |
-| ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | wolne | | | |
+| ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | w toku | Kamson2077 | | Zrobione: szkielet `KARTA_PROJEKTU.md`. Zostało: `prezentacja/index.html` (10 slajdów) |
 | ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | wolne | | | |
 | ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |
 | ★U05 | 5 rozmów z mężczyznami 18–30 | — | wolne | | | |
