@@ -133,8 +133,22 @@ Kandydaci znalezieni na oficjalnych stronach 12.12.2026. **Do ręcznego sprawdze
 
 ## 5. Weryfikacja końcowa (U16)
 
-Każda liczba, nazwa, adres i telefon ze slajdów i z karty, sprawdzone kliknięciem.
+Liczby, adresy i telefony ze slajdów (`docs/SLAJDY.md`, gałąź `u15-slajdy`), karty i listy miejsc. Poprawki robią autorzy zadań.
 
 | Slajd / karta | Teza | Źródło | OK? | Kto sprawdził |
 |---|---|---|---|---|
-| | | | | |
+| 9 slajd | „Kampanie (Movember, Mosznowładcy) informują raz w roku” | https://mosznowladcy.pl · https://www.zwrotnikraka.pl/movember-wasopad-w-polsce | **BŁĄD:** Mosznowładcy robią bezpłatne USG jąder (w Lublinie był 8.10.2026). Propozycja: „Kampanie i badania w terenie są raz w roku, w określone dni.” | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 6 slajd / demo / aplikacja | FENIKS i OdNowa: „śr 17:00–19:00”, przypomnienie „w środę” | artykuł lublin.eu (FENIKS, OdNowa 2026) | **BŁĄD:** terminy w artykule kończą się 28.10.2026, latem jest przerwa. Nie mówić, że spotkanie jest „w środę”. OdNowa: rozmowa motywująca 14–17, terapia 17–19. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | VIAMED, całodobowo, tel. 81 506 58 58 | https://czp.viamed.pl | **DO POPRAWY:** adres Szewska 4/7 OK; całodobowy dyżur psychologa to **690 212 312**. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | Ośrodek Wczesnej Interwencji: „adres podają przy zapisie” | https://cik.lublin.eu/o-nas/poznaj-nas | **DO POPRAWY:** ul. Północna 3. Telefon 81 466 54 23 OK. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | CIK, ul. Probostwo 6a, 81 466 55 46; całodobowy 733 588 900 | https://cik.lublin.eu/o-nas/poznaj-nas · BIP lublin.eu | OK (godziny pn–pt 7–19, sob 7–15 niepotwierdzone) | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | EX Cordis, ul. Lwowska 12, 783 703 500 | lublin.eu (Dzień walki z depresją) | OK | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | Poradnia uzależnień, ul. Abramowicka 4b, 81 728 63 73, pn–pt 8–20 | https://www.snzoz.lublin.pl/index.php?s=2&l=10 | OK (rejestracja telefoniczna 7:15–14:35) | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | COZL, ul. Jaczewskiego 7, rejestracja 81 454 15 00 | https://cozl.pl | telefon OK (pn–pt 7–18); adres i wymóg skierowania niepotwierdzone | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| telefony | 800 70 2222, całą dobę, bezpłatnie | https://centrumwsparcia.pl | OK | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| telefony | 116 123: „godziny do sprawdzenia” | https://116sos.pl | **DO POPRAWY:** działa całą dobę (24/7). | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 2 slajd, karta | 3975 i 801 (ok. 8 na 10); 18,7% i 5,3%; 22,8% | sekcja 1.5 (P1, U1, N1) | OK: otwarte i potwierdzone wcześniej przy U03 | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 8 slajd, karta | 111 000 + 48 870 = 159 870; ok. 80 zł; ok. 49 tys. rocznie | `docs/BUDZET.md` | OK: sumy się zgadzają; stawki to założenia zespołu | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 4, 8 slajd, karta | 2 000; 25%; 500; 20% | `docs/WSKAZNIKI.md` | OK: zgodne; to cele `[ZAŁOŻENIE]` | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 5, 8 slajd | panel Miasta „na żywo” | `docs/ZADANIA.md` U09c | **UWAGA:** U09c w toku; bez panelu nie mówić, że jest | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| karta | partner „Klaster Lubelska Medycyna” | brak w tym pliku | **DO SPRAWDZENIA** albo usunąć | Claude (na zlecenie bartektymochowicz-collab), 12.12 |

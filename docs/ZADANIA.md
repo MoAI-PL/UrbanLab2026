@@ -29,7 +29,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | gotowe | bejcior | u13-wskazniki | `docs/WSKAZNIKI.md`: cel główny + 3 cele (slajd 4), 5 wskaźników W1–W5 bez danych o zdrowiu, łańcuch efektu, ograniczenia, treść slajdu 8. Skrót w `KARTA_PROJEKTU.md`, 2 000 użytkowników wpisane do `BUDZET.md`. Cele to `[ZAŁOŻENIE]`, kierunek potwierdzony w U06. Odblokowuje U09c. Zmergowane bez przeglądu drugiej osoby (decyzja autora). |
 | U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | do przeglądu | Bianka | u14-ryzyka-karta | Karta kompletna (cel i wskaźniki z U13). Do sprawdzenia: czy mieści się na jednej A4 po wydruku/PDF. |
 | ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | wolne | | | |
-| ★U16 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | w toku | bartektymochowicz-collab | main | |
+| ★U16 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | do przeglądu | bartektymochowicz-collab | main | tabela w `docs/ZRODLA.md` sekcja 5; błędy do poprawienia przez autorów |
 | ★U17 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
 | ★U18 | Kontrola końcowa: Pages, offline, PDF, autorzy commitów | U15, U16 | wolne | | | |
 | U19 (P1) | Mini-ankieta na miejscu (n=10) | U06 | wolne | | | |
