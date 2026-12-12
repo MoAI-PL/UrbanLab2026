@@ -27,7 +27,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | gotowe | bartektymochowicz-collab | main | `docs/PLAN.md` + wiersze w `KARTA_PROJEKTU.md`. Role i partnerzy to propozycje, nikt nie był pytany. |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | gotowe | Bianka | u12-budzet | `docs/BUDZET.md` + skrót w karcie. Kwoty to założenia zespołu (nie wyceny); liczba użytkowników (2 000) robocza do zastąpienia wartością z U13. |
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
-| U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
+| U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | do przeglądu | Bianka | u14-ryzyka-karta | Karta uzupełniona poza wierszami „Cel” i „Wskaźniki” (czekają na U13). Po U13 dopisać je i sprawdzić, czy karta mieści się na A4. |
 | ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | wolne | | | |
 | ★U16 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | wolne | | | |
 | ★U17 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
