@@ -26,8 +26,8 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | gotowe | bartektymochowicz-collab | main | `docs/PLAN.md` + wiersze w `KARTA_PROJEKTU.md`. Role i partnerzy to propozycje, nikt nie był pytany. |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | gotowe | Bianka | u12-budzet | `docs/BUDZET.md` + skrót w karcie. Kwoty to założenia zespołu (nie wyceny); liczba użytkowników (2 000) robocza do zastąpienia wartością z U13. |
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | gotowe | bejcior | u13-wskazniki | `docs/WSKAZNIKI.md`: cel główny + 3 cele (slajd 4), 5 wskaźników W1–W5 bez danych o zdrowiu, łańcuch efektu, ograniczenia, treść slajdu 8. Skrót w `KARTA_PROJEKTU.md`, 2 000 użytkowników wpisane do `BUDZET.md`. Cele to `[ZAŁOŻENIE]`, kierunek potwierdzony w U06. Odblokowuje U09c. Zmergowane bez przeglądu drugiej osoby (decyzja autora). |
-| U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | do przeglądu | Bianka | u14-ryzyka-karta | Karta kompletna (cel i wskaźniki z U13). Do sprawdzenia: czy mieści się na jednej A4 po wydruku/PDF. |
-| ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | wolne | | | |
+| U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | gotowe | Bianka | u14-ryzyka-karta | Karta kompletna (cel i wskaźniki z U13). Do sprawdzenia: czy mieści się na jednej A4 po wydruku/PDF. |
+| ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | do przeglądu | Bianka | u15-slajdy | Treść 10 slajdów w `docs/SLAJDY.md`. `prezentacja/index.html`: 10 slajdów z animacjami (wersja v1, kopia w `prezentacja/wersje/v1-miedz`). Wygląd do dopracowania; U02 (szkielet) nie jest już potrzebny, jeśli ta wersja zostaje. |
 | ★U16 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | do przeglądu | bartektymochowicz-collab | main | tabela w `docs/ZRODLA.md` sekcja 5; błędy do poprawienia przez autorów |
 | ★U17 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
 | ★U18 | Kontrola końcowa: Pages, offline, PDF, autorzy commitów | U15, U16 | wolne | | | |
