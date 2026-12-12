@@ -136,7 +136,7 @@
           '<form class="chat-input" id="chatForm" autocomplete="off"><label class="sr" for="chatText">Wiadomość do Mechanika</label>' +
             '<input id="chatText" type="text" placeholder="Napisz, co Cię gryzie…" maxlength="300">' +
             '<button type="submit" class="send" aria-label="Wyślij"><svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.2-6.2z"/></svg></button></form>' +
-          '<p class="chat-foot">' + esc(MECH.stopka.split(" W kryzysie:")[0]) + ' W kryzysie: <a href="tel:800702222" data-call="800 70 2222" data-label="Centrum Wsparcia, całą dobę">800 70 2222</a> (24/7) · <a href="tel:112" data-call="112" data-label="Numer alarmowy">112</a></p>' +
+          '<p class="chat-foot">' + esc(MECH.stopka.split(" W kryzysie:")[0]) + ' W kryzysie: <a href="tel:800702222" data-call="800 70 2222" data-label="Centrum Wsparcia, całą dobę">800 70 2222</a> (24/7) · <a href="tel:112" data-call="112" data-label="Numer alarmowy">112</a> · <a href="#dane">Jak działam i co z Twoimi danymi?</a></p>' +
         "</section>" +
         '<aside class="chat-side">' +
           '<section class="side-box"><span class="label">Co robi Mechanik</span><ul class="rules">' +
