@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIT STOP Lublin – post dla klubu sportowego (U10)</title>
+<!--
+  U10 – materiał kampanii nr 2a: post na Instagram/Facebook klubu z ligi amatorskiej, zapowiedź PIT STOP-u przy boisku.
+  Format: 1080 × 1350 px (4:5, pion – standard posta). Czcionki systemowe, bez CDN, działa offline.
+  [Nazwa ligi], [data], [boisko] to pola do wypełnienia przez klub. Bez prawdziwych nazw klubów i logo.
+  Podpis pod post: makieta/assets/KAMPANIA.md
+-->
+<style>
+  :root{
+    --asphalt:#0F1720; --panel:#141F2A; --line:#26384A;
+    --text:#F5F5F5; --text-2:#B9C6D3; --text-3:#8FA0B1;
+    --orange:#FF5A1F; --green:#2BB673; --amber:#F5B700;
+    --font: system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#05090D}
+  body{font-family:var(--font);color:var(--text);display:flex;justify-content:center;min-height:100vh}
+  .stage{width:1080px;height:1350px;transform-origin:top center}
+  .post{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--asphalt);padding:76px 80px 70px;display:flex;flex-direction:column}
+  /* linie boiska w tle */
+  .pitch{position:absolute;inset:0;pointer-events:none;opacity:.09}
+  .pitch svg{width:100%;height:100%}
+  .tag{align-self:flex-start;display:flex;align-items:center;gap:14px;background:var(--orange);color:var(--asphalt);
+    font-size:30px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:14px 26px;border-radius:999px;position:relative}
+  .tag svg{width:36px;height:36px}
+  h1{position:relative;font-size:100px;line-height:.98;font-weight:900;letter-spacing:-.02em;margin-top:50px}
+  h1 span{display:block}
+  h1 .x{color:var(--text-3)}
+  h1 em{font-style:normal;color:var(--orange)}
+  .sub{position:relative;font-size:36px;line-height:1.3;font-weight:600;color:var(--text-2);margin-top:36px;max-width:900px}
+  .sub b{color:var(--text)}
+  .row{position:relative;display:flex;gap:18px;margin-top:40px;margin-bottom:40px}
+  .chip{display:flex;align-items:center;gap:14px;background:var(--panel);border:2px solid var(--line);border-radius:999px;padding:14px 26px 14px 16px;font-size:32px;font-weight:800}
+  .chip i{width:30px;height:30px;border-radius:50%;background:currentColor;box-shadow:0 0 18px currentColor}
+  .chip.g{color:var(--green)} .chip.y{color:var(--amber)} .chip.o{color:var(--orange)}
+  .chip span{color:var(--text)}
+  .when{position:relative;margin-top:auto;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;
+    background:var(--panel);border:2px solid var(--line);border-left:12px solid var(--orange);border-radius:24px;padding:34px 38px}
+  .when dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;font-size:34px;line-height:1.2}
+  .when dt{color:var(--text-3);font-weight:600}
+  .when dd{font-weight:800}
+  .when .slot{color:var(--orange)}
+  .when p{font-size:28px;color:var(--text-2);text-align:right;line-height:1.3}
+  .when p b{display:block;font-size:40px;color:var(--text);font-weight:900}
+  .foot{position:relative;display:flex;justify-content:space-between;margin-top:28px;font-size:24px;color:var(--text-3)}
+  .foot b{color:var(--green)}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+<div class="post">
+  <div class="pitch" aria-hidden="true">
+    <svg viewBox="0 0 1080 1350" fill="none" stroke="#fff" stroke-width="6">
+      <rect x="40" y="40" width="1000" height="1270" rx="6"/>
+      <path d="M40 675h1000"/><circle cx="540" cy="675" r="150"/>
+      <rect x="290" y="1110" width="500" height="200"/><rect x="410" y="1230" width="260" height="80"/>
+    </svg>
+  </div>
+
+  <div class="tag">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3.6"/>
+      <circle cx="20" cy="20" r="6.5" fill="none" stroke="currentColor" stroke-width="3.6"/>
+      <path d="M20 3.5v10M20 26.5v10M3.5 20h10M26.5 20h10" stroke="currentColor" stroke-width="3.6"/>
+    </svg>
+    PIT STOP przy boisku
+  </div>
+
+  <h1>
+    <span>Rozgrzewka.</span>
+    <span>Mecz.</span>
+    <span><em>Przegląd.</em></span>
+    <span class="x">Trzecia połowa.</span>
+  </h1>
+  <p class="sub">Po meczu robimy <b>10-minutowy przegląd techniczny</b> całą drużyną. W telefonie, bez konta. Wynik zostaje u Ciebie – nikt go nie widzi.</p>
+
+  <div class="row">
+    <div class="chip g"><i></i><span>Głowa</span></div>
+    <div class="chip y"><i></i><span>Paliwo</span></div>
+    <div class="chip o"><i></i><span>Podwozie</span></div>
+  </div>
+
+  <div class="when">
+    <dl>
+      <dt>Kiedy</dt><dd class="slot">[sobota, data] po meczu</dd>
+      <dt>Gdzie</dt><dd class="slot">[boisko], namiot PIT STOP</dd>
+      <dt>Liga</dt><dd class="slot">[nazwa ligi amatorskiej]</dd>
+    </dl>
+    <p><b>Za darmo</b>QR na bandzie<br>i link w bio</p>
+  </div>
+
+  <div class="foot"><span><b>To nie diagnoza</b> – Mechanik wskaże, gdzie w Lublinie pogadać albo się zbadać.</span></div>
+</div>
+</div>
+<script>
+  (function(){
+    var s=document.getElementById('stage');
+    function fit(){var k=Math.min(1,window.innerWidth/1080,window.innerHeight/1350);s.style.transform='scale('+k+')';}
+    window.addEventListener('resize',fit);fit();
+  })();
+</script>
+</body>
+</html>

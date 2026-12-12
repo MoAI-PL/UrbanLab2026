@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIT STOP Lublin – rolka dla klubu (U10)</title>
+<!--
+  U10 – materiał kampanii nr 2b: rolka/story 15 s dla klubu (Instagram Reels, TikTok, story).
+  Format: 1080 × 1920 px (9:16). 4 sceny w pętli, czysty CSS, bez CDN, działa offline.
+  Podgląd jednej sceny (do zrzutu PNG lub slajdu): rolka-klub.html?klatka=1 … ?klatka=4
+  Przy włączonym „ogranicz ruch” pokazuje się scena 4 bez animacji.
+  Scenariusz i podpis: makieta/assets/KAMPANIA.md
+-->
+<style>
+  :root{
+    --asphalt:#0F1720; --panel:#141F2A; --panel-2:#1A2734; --line:#26384A;
+    --text:#F5F5F5; --text-2:#B9C6D3; --text-3:#8FA0B1;
+    --orange:#FF5A1F; --green:#2BB673; --amber:#F5B700;
+    --font: system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#05090D}
+  body{font-family:var(--font);color:var(--text);display:flex;justify-content:center;min-height:100vh}
+  .stage{width:1080px;height:1920px;transform-origin:top center}
+  .reel{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--asphalt)}
+  .kerb{position:absolute;left:0;right:0;bottom:0;height:22px;z-index:3;
+    background:repeating-linear-gradient(90deg,var(--orange) 0 70px,var(--text) 70px 140px)}
+  .bar{position:absolute;left:60px;right:60px;top:56px;height:8px;border-radius:8px;background:rgba(255,255,255,.15);z-index:3;overflow:hidden}
+  .bar i{display:block;height:100%;width:100%;background:var(--orange);transform-origin:left;animation:bar 15s linear infinite}
+  @keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+  .scene{position:absolute;inset:0;padding:180px 90px 140px;display:flex;flex-direction:column;justify-content:center;
+    opacity:0;animation:show 15s infinite}
+  .s1{animation-delay:0s} .s2{animation-delay:-11.25s} .s3{animation-delay:-7.5s} .s4{animation-delay:-3.75s}
+  /* każda scena widoczna przez 1/4 pętli (3,75 s) */
+  @keyframes show{0%{opacity:0;transform:translateY(30px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-30px)}}
+
+  .kicker{font-size:36px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+  h2{font-size:118px;line-height:.98;font-weight:900;letter-spacing:-.02em;margin-top:30px}
+  h2 em{font-style:normal;color:var(--orange)}
+  .note{font-size:44px;line-height:1.3;color:var(--text-2);margin-top:40px;font-weight:600}
+
+  /* scena 1 – „karta przeglądu” */
+  .card{margin-top:70px;background:var(--panel);border:2px solid var(--line);border-radius:30px;overflow:hidden}
+  .card div{display:flex;justify-content:space-between;align-items:center;padding:38px 44px;font-size:52px;font-weight:800}
+  .card div+div{border-top:2px solid var(--line)}
+  .card .ok{color:var(--green)} .card .q{color:var(--orange);font-size:64px}
+
+  /* scena 2 – telefon z deską */
+  .phone{margin:70px auto 0;width:620px;background:var(--panel);border:3px solid var(--line);border-radius:60px;padding:60px 44px}
+  .phone p{font-size:34px;color:var(--text-3);font-weight:700;text-align:center}
+  .phone .lights{display:grid;gap:26px;margin-top:40px}
+  .phone .l{display:flex;align-items:center;gap:28px;background:var(--panel-2);border-radius:26px;padding:26px 30px;font-size:46px;font-weight:800}
+  .phone .l i{width:58px;height:58px;border-radius:50%;background:currentColor;box-shadow:0 0 30px currentColor;flex:none}
+  .phone .l small{margin-left:auto;font-size:30px;font-weight:700;color:var(--text-3)}
+  .g{color:var(--green)} .y{color:var(--amber)} .l span{color:var(--text)}
+
+  /* scena 3 – Mechanik */
+  .chat{margin-top:70px;display:grid;gap:30px}
+  .msg{max-width:820px;padding:34px 40px;border-radius:36px;font-size:44px;line-height:1.3;font-weight:600}
+  .me{justify-self:end;background:var(--orange);color:var(--asphalt);border-bottom-right-radius:10px;font-weight:800}
+  .bot{background:var(--panel);border:2px solid var(--line);border-bottom-left-radius:10px}
+  .bot b{display:block;font-size:30px;color:var(--orange);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+  .act{display:flex;gap:20px;flex-wrap:wrap}
+  .act span{border:3px solid var(--green);color:var(--green);border-radius:999px;padding:18px 30px;font-size:36px;font-weight:800}
+
+  /* scena 4 – CTA */
+  .s4 h2{font-size:132px}
+  .facts{list-style:none;margin-top:56px;display:grid;gap:22px}
+  .facts li{font-size:50px;font-weight:800;display:flex;gap:24px;align-items:center}
+  .facts li::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green);flex:none}
+  .where{margin-top:70px;background:var(--orange);color:var(--asphalt);border-radius:30px;padding:40px 46px}
+  .where b{display:block;font-size:58px;font-weight:900;line-height:1.1}
+  .where span{display:block;font-size:38px;font-weight:700;margin-top:12px}
+  .small{font-size:30px;color:var(--text-3);margin-top:40px}
+
+  /* tryb pojedynczej klatki i ograniczony ruch */
+  .freeze .scene,.freeze .bar i{animation:none}
+  .freeze .scene{opacity:0}
+  .freeze .scene.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    .scene,.bar i{animation:none}
+    .scene{opacity:0} .s4{opacity:1}
+  }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+<div class="reel" id="reel">
+  <div class="bar" aria-hidden="true"><i></i></div>
+
+  <section class="scene s1" aria-label="Scena 1">
+    <p class="kicker">Ostatni przegląd</p>
+    <div class="card">
+      <div><span>Auto</span><span class="ok">✔ zrobiony</span></div>
+      <div><span>Rower</span><span class="ok">✔ nasmarowany</span></div>
+      <div><span>Ty</span><span class="q">???</span></div>
+    </div>
+    <p class="note">No właśnie.</p>
+  </section>
+
+  <section class="scene s2" aria-label="Scena 2">
+    <p class="kicker">10 minut w telefonie</p>
+    <h2>Trzy kontrolki.</h2>
+    <div class="phone">
+      <p>PIT STOP · deska rozdzielcza</p>
+      <div class="lights">
+        <div class="l g"><i></i><span>Głowa</span><small>OK</small></div>
+        <div class="l y"><i></i><span>Paliwo</span><small>sprawdź</small></div>
+        <div class="l g"><i></i><span>Podwozie</span><small>OK</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s3" aria-label="Scena 3">
+    <p class="kicker">Żółta? Spoko.</p>
+    <h2>Pytasz <em>Mechanika.</em></h2>
+    <div class="chat">
+      <div class="msg me">Co mam z tym zrobić?</div>
+      <div class="msg bot"><b>Mechanik</b>Pogadaj z kimś, zanim się rozkręci. Masz miejsce w Lublinie, bez skierowania.</div>
+      <div class="act"><span>Pokaż na mapie</span><span>Zadzwoń</span></div>
+    </div>
+  </section>
+
+  <section class="scene s4" aria-label="Scena 4">
+    <p class="kicker">PIT STOP Lublin</p>
+    <h2>Przegląd<br>techniczny<br><em>faceta.</em></h2>
+    <ul class="facts">
+      <li>10 minut</li>
+      <li>bez konta i nazwiska</li>
+      <li>za darmo</li>
+    </ul>
+    <div class="where"><b>Sobota, po meczu</b><span>namiot PIT STOP przy boisku · QR na bandzie</span></div>
+    <p class="small">To nie diagnoza. Wynik zostaje w Twoim telefonie.</p>
+  </section>
+
+  <div class="kerb" aria-hidden="true"></div>
+</div>
+</div>
+<script>
+  (function(){
+    var m=/[?&]klatka=([1-4])/.exec(location.search);
+    if(m){var r=document.getElementById('reel');r.classList.add('freeze');r.querySelector('.s'+m[1]).classList.add('on');}
+    var s=document.getElementById('stage');
+    function fit(){var k=Math.min(1,window.innerWidth/1080,window.innerHeight/1920);s.style.transform='scale('+k+')';}
+    window.addEventListener('resize',fit);fit();
+  })();
+</script>
+</body>
+</html>
