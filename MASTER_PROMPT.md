@@ -135,7 +135,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
 | ★U01 | Publiczne repo, struktura z sekcji 6, `docs/ZADANIA.md` z tego pliku, zaproszenie zespołu; pytania z sekcji 3 („Nadal nieznane”) zadane organizatorom | — | 20 min | wszyscy sklonowali; odpowiedzi w `docs/ZALOZENIA.md`; N |
-| ★U01b | `git config user.name/email` = własne dane, `gh auth login`, wyłączone dopisywanie współautora AI; pierwszy commit: siebie do `README.md` | U01 | 10 min | na github.com avatar właściwej osoby, nie bota; N |
+| ★U01b | `git config user.name/email` = własne dane, `gh auth login`, wyłączone dopisywanie współautora AI; pierwszy commit: wpisanie swojego nicku przy pierwszym zadaniu w `docs/ZADANIA.md` | U01 | 10 min | na github.com avatar właściwej osoby, nie bota; N |
 | ★U02 | Szkielet `prezentacja/index.html`: 10 slajdów z nagłówkami z sekcji 6, strzałki, pełny ekran, styl z sekcji 6, czcionki systemowe/lokalne, `<!-- SLAJD n: właściciel -->`; `KARTA_PROJEKTU.md` na nagłówkach | — (lokalnie, push po U01) | 45 min | otwiera się dwuklikiem offline; N |
 
 **B. Wiedza i źródła**

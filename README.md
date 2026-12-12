@@ -19,19 +19,6 @@ Temat: **edukacja zdrowotna młodych mężczyzn**. Obszary: profilaktyka uzależ
 | Tablica zadań | [`docs/ZADANIA.md`](docs/ZADANIA.md) |
 | Źródła | [`docs/ZRODLA.md`](docs/ZRODLA.md) |
 
-## Zespół
-
-Każda osoba dopisuje się sama, swoim pierwszym commitem (zadanie **U01b**).
-
-Nie dzielimy się na role: każdy bierze dowolne wolne zadanie z tablicy.
-
-| Osoba | Nick GitHub |
-|---|---|
-| | |
-| | |
-| | |
-| | |
-
 ## Jak pracujemy
 
 1. Otwórz agenta AI w tym repo i wklej cały [`MASTER_PROMPT.md`](MASTER_PROMPT.md). Pod spodem dopisz: **„Biorę zadanie Uxx”**.

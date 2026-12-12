@@ -10,7 +10,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ID | Zadanie | Zależy od | Status | Kto (nick GitHub) | Gałąź | Notatka przekazania |
 |---|---|---|---|---|---|---|
 | ★U01 | Repo, struktura, tablica, zaproszenia, pytania do organizatorów | — | wolne | | | |
-| ★U01b | Tożsamość w gicie + pierwszy commit (siebie do README) | U01 | wolne | | | |
+| ★U01b | Tożsamość w gicie + pierwszy commit (wpisanie się do tablicy przy pierwszym zadaniu) | U01 | wolne | | | |
 | ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | wolne | | | |
 | ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | wolne | | | |
 | ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |

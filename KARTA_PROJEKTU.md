@@ -20,4 +20,3 @@
 | **Ryzyka** | *(U14: ryzyko → odpowiedź)* |
 
 **Bezpieczeństwo:** aplikacja nie diagnozuje i nie zastępuje lekarza. W kryzysie: 112 · 800 70 2222.
-**Zespół:** *(U01b)*
