@@ -38,7 +38,7 @@
 |---|---|
 | Pilotaż 2027 (A + B) | |
 | Kolejne lata (tylko B) | |
-| Zakładana liczba użytkowników w pilotażu (z U13; użytkownik = min. 1 ukończony moduł) | |
+| Zakładana liczba użytkowników w pilotażu (z U13; użytkownik = min. 1 ukończony moduł) | 2 000 (`docs/WSKAZNIKI.md`, W1, `[ZAŁOŻENIE]`) |
 | **Koszt na 1 użytkownika w pilotażu** | |
 | **Koszt na 1 użytkownika w kolejnych latach** | |
 
