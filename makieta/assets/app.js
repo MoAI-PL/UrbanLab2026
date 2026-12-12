@@ -307,6 +307,11 @@
      Pinezki liczymy z lat/lon; widok (viewBox) można przybliżać i przesuwać. */
   var MAPA = window.MAPA;
   var mapView = null;          // aktualny widok { x, y, w, h } w jednostkach mapy
+  /* tryb „Wokół Kuby”: przykładowe miejsce zamieszkania persony (ilustracja, nie prawdziwa osoba) */
+  var KUBA = { geo: [51.2275, 22.5310], gdzie: "Czuby" };
+  var KLINIKI = window.PRZYCHODNIE || [];
+  var kubaMode = false;
+  function unitsPerKm() { return MAPA.kx / (111.32 * Math.cos(MAPA.latMid * Math.PI / 180)); }
   var mapAnim = null;
   function geoXY(p) { return [(p.geo[1] - MAPA.bbox[1]) * MAPA.kx, (MAPA.bbox[2] - p.geo[0]) * MAPA.ky]; }
   function fitView(list) {
@@ -330,7 +335,7 @@
     var x = Math.min(Math.max(cx - w / 2, 0), MAPA.szer - w), y = Math.min(Math.max(cy - h / 2, 0), MAPA.wys - h);
     return { x: x, y: y, w: w, h: h };
   }
-  function mapSvg(filter, sel) {
+  function mapSvg(filter, sel, kuba) {
     var pins = pinned().map(function (p, i) {
       var q = geoXY(p);
       var dim = filter && filter !== "wszystkie" && p.modul.indexOf(filter) < 0;
@@ -341,7 +346,41 @@
     }).join("");
     return '<svg id="mapSvg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa Lublina z punktami pomocy">' +
       '<image href="' + MAPA.plik + '" x="0" y="0" width="' + MAPA.szer + '" height="' + MAPA.wys + '"/>' +
-      '<g id="mapPins">' + pins + "</g></svg>";
+      (kuba ? kubaLayer() : "") +
+      '<g id="mapPins">' + pins + "</g>" +
+      (kuba ? '<g class="kuba-pin" id="kubaPin" data-x="' + geoXY(KUBA)[0].toFixed(1) + '" data-y="' + geoXY(KUBA)[1].toFixed(1) + '"><circle r="22"/><text>K</text></g>' : "") +
+      "</svg>";
+  }
+  function kubaLayer() {
+    var k = geoXY(KUBA);
+    var dots = KLINIKI.map(function (c) {
+      var q = geoXY({ geo: c });
+      return '<circle class="clinic" cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="4"/>';
+    }).join("");
+    return '<circle class="kuba-ring" id="kubaRing" cx="' + k[0].toFixed(1) + '" cy="' + k[1].toFixed(1) + '" r="10"/><g id="mapClinics">' + dots + "</g>";
+  }
+  function updateKuba(v, upp, rect) {
+    var ring = document.getElementById("kubaRing");
+    if (!ring) return;
+    var k = geoXY(KUBA);
+    var visW = rect.width * upp, visH = rect.height * upp;
+    var r = Math.min(visW, visH) * 0.42;
+    ring.setAttribute("r", r.toFixed(1));
+    ring.style.strokeWidth = (2.5 * upp).toFixed(2);
+    ring.style.strokeDasharray = (10 * upp).toFixed(1) + " " + (8 * upp).toFixed(1);
+    var n = 0;
+    document.querySelectorAll("#mapClinics .clinic").forEach(function (c) {
+      var dx = c.cx.baseVal.value - k[0], dy = c.cy.baseVal.value - k[1], inside = dx * dx + dy * dy <= r * r;
+      c.setAttribute("r", (inside ? 6 : 4.5) * upp);
+      c.classList.toggle("in", inside);
+      if (inside) n++;
+    });
+    var nPit = pinned().filter(function (p) { var q = geoXY(p); return (q[0] - k[0]) * (q[0] - k[0]) + (q[1] - k[1]) * (q[1] - k[1]) <= r * r; }).length;
+    var km = r / unitsPerKm();
+    var a = document.getElementById("kubaN"), b = document.getElementById("kubaR"), c2 = document.getElementById("kubaP");
+    if (a) a.textContent = n;
+    if (b) b.textContent = km.toLocaleString("pl-PL", { maximumFractionDigits: km < 10 ? 1 : 0, minimumFractionDigits: km < 10 ? 1 : 0 });
+    if (c2) c2.textContent = nPit;
   }
   function applyView(v) {
     var svg = document.getElementById("mapSvg");
@@ -350,17 +389,18 @@
     svg.setAttribute("viewBox", v.x.toFixed(1) + " " + v.y.toFixed(1) + " " + v.w.toFixed(1) + " " + v.h.toFixed(1));
     var r = svg.getBoundingClientRect();
     var unitsPerPx = Math.min(v.w / (r.width || 1), v.h / (r.height || 1));   // „slice” = mniejsza skala
-    svg.querySelectorAll(".pin").forEach(function (g) {
+    svg.querySelectorAll(".pin, .kuba-pin").forEach(function (g) {
       g.setAttribute("transform", "translate(" + g.getAttribute("data-x") + " " + g.getAttribute("data-y") + ") scale(" + unitsPerPx.toFixed(3) + ")");
     });
+    if (kubaMode) updateKuba(v, unitsPerPx, r);
   }
-  function animateView(to, ms) {
+  function animateView(to, ms, ease) {
     cancelAnimationFrame(mapAnim);
     var from = mapView || to, t0 = performance.now();
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce || !ms) { applyView(to); return; }
     (function step(now) {
-      var k = Math.min((now - t0) / ms, 1), e = 1 - Math.pow(1 - k, 4);
+      var k = Math.min((now - t0) / ms, 1), e = ease === "inout" ? (k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2) : 1 - Math.pow(1 - k, 4);
       applyView({ x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e, w: from.w + (to.w - from.w) * e, h: from.h + (to.h - from.h) * e });
       if (k < 1) mapAnim = requestAnimationFrame(step);
     })(t0);
@@ -377,11 +417,21 @@
     var vx = v.x + v.w / 2 - (r.width * upp) / 2, vy = v.y + v.h / 2 - (r.height * upp) / 2;   // widoczny obszar przy „slice”
     return { x: vx + (clientX - r.left) * upp, y: vy + (clientY - r.top) * upp, upp: upp };
   }
-  function initMap(sel, list) {
+  function kubaReveal() {
+    var k = geoXY(KUBA), ratio = mapRatio();
+    var w0 = 340, h0 = w0 / ratio;
+    cancelAnimationFrame(mapAnim);
+    applyView({ x: k[0] - w0 / 2, y: k[1] - h0 / 2, w: w0, h: h0 });
+    var w1 = MAPA.szer * 0.82, h1 = w1 / ratio;
+    clearTimeout(kubaReveal.t);
+    kubaReveal.t = setTimeout(function () { animateView({ x: k[0] - w1 / 2, y: k[1] - h1 / 2, w: w1, h: h1 }, 6500, "inout"); }, 1200);
+  }
+  function initMap(sel, list, kuba) {
     var svg = document.getElementById("mapSvg");
     if (!svg) return;
     var start = mapView || fitView(pinned());
     applyView(start);
+    if (kuba) { kubaReveal(); }
     if (sel) {
       var p = place(sel);
       if (p && p.geo) {
@@ -427,6 +477,10 @@
   function mapHash(filter, id) { return "mapa" + (filter && filter !== "wszystkie" ? "/" + filter : "") + (id ? "/" + id : ""); }
   function renderMapa(args) {
     var filter = null, sel = null;
+    var kuba = (args || []).indexOf("kuba") >= 0;
+    kubaMode = kuba;
+    clearTimeout(kubaReveal.t);   // nie dokańczaj animacji Kuby po zmianie widoku
+    if (kuba) mapView = null;
     (args || []).forEach(function (a) { if (M[a]) filter = a; else if (a && place(a)) sel = a; });
     if (!filter) filter = sel ? mapFilter : "wszystkie";
     /* wybrane miejsce spoza filtra: pokaż je, przełączając na „Wszystkie” */
@@ -435,8 +489,9 @@
     var list = P.filter(function (p) { return filter === "wszystkie" || p.modul.indexOf(filter) >= 0; });
 
     var filters = [["wszystkie", "Wszystkie"]].concat(ORDER.map(function (k) { return [k, M[k].nazwa]; })).map(function (f) {
-      return '<button type="button" class="filter' + (filter === f[0] ? " on" : "") + '" aria-pressed="' + (filter === f[0]) + '" data-go="' + mapHash(f[0], null) + '">' + f[1] + "</button>";
-    }).join("");
+      var on = !kuba && filter === f[0];
+      return '<button type="button" class="filter' + (on ? " on" : "") + '" aria-pressed="' + on + '" data-go="' + mapHash(f[0], null) + '">' + f[1] + "</button>";
+    }).join("") + '<button type="button" class="filter' + (kuba ? " on" : "") + '" aria-pressed="' + kuba + '" data-go="mapa/kuba">Pomoc wokół Kuby</button>';
 
     var cards = list.map(function (p) {
       var no = pinNo(p.id);
@@ -452,16 +507,20 @@
     }).join("");
 
     view.innerHTML =
-      '<header class="head"><div><h1 class="h1">Mapa pomocy w Lublinie</h1><p class="lead">Miejsca, w których zrobisz następny krok. Większość bez skierowania i za darmo.</p></div></header>' +
+      '<header class="head"><div><h1 class="h1">Mapa pomocy w Lublinie</h1><p class="lead">' +
+        (kuba ? "Kuba mieszka na Czubach (przykład). Pomoc jest bliżej, niż myśli – trzeba tylko wiedzieć, gdzie." : "Miejsca, w których zrobisz następny krok. Większość bez skierowania i za darmo.") + "</p></div></header>" +
       '<div class="filters" role="group" aria-label="Filtr modułu">' + filters + "</div>" +
-      '<div class="map-wrap"><div class="map">' + mapSvg(filter, sel) +
+      '<div class="map-wrap"><div class="map">' + mapSvg(filter, sel, kuba) +
+        (kuba ? '<div class="kuba-stat" aria-live="polite"><b id="kubaN" class="num">0</b><span>przychodni, poradni i szpitali w promieniu <b id="kubaR" class="num">1,0</b> km od Kuby</span>' +
+          '<small>w tym <b id="kubaP" class="num">0</b> miejsc z mapy PIT STOP · dane: OpenStreetMap</small>' +
+          '<button type="button" class="kuba-replay" data-kuba-replay>Odtwórz jeszcze raz</button></div>' : "") +
         '<div class="map-ctrl" role="group" aria-label="Przybliżenie mapy">' +
           '<button type="button" data-zoom="in" aria-label="Przybliż">+</button><button type="button" data-zoom="out" aria-label="Oddal">−</button>' +
           '<button type="button" data-zoom="fit" class="fit">Wszystkie miejsca</button></div>' +
         '<span class="map-note">Przeciągnij, żeby przesunąć · kółko myszy lub +/− przybliża</span>' +
         '<span class="map-attr">Mapa: © autorzy <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span></div>' +
       '<div class="places">' + cards + "</div></div>";
-    initMap(sel, list);
+    initMap(sel, list, kuba);
     if (sel) {
       var el = document.getElementById("p-" + sel);
       if (el) requestAnimationFrame(function () { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); });
@@ -562,7 +621,7 @@
 
   /* ---------- zdarzenia ---------- */
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again],[data-place],[data-zoom]");
+    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again],[data-place],[data-zoom],[data-kuba-replay]");
     if (!t) return;
     if (t.hasAttribute("data-call")) { e.preventDefault(); openCall(t.getAttribute("data-call"), t.getAttribute("data-label")); return; }
     if (t.hasAttribute("data-back") && quiz && quiz.i > 0) { e.preventDefault(); quiz.i--; renderModul(quiz.modul); return; }
@@ -580,6 +639,7 @@
     if (t.hasAttribute("data-again")) { quiz = null; go("modul/" + t.getAttribute("data-again")); return; }
     if (t.hasAttribute("data-ans")) { answer(+t.getAttribute("data-ans")); return; }
     if (t.hasAttribute("data-pod")) { var r = M.podwozie.wyniki[t.getAttribute("data-pod")]; setWynik("podwozie", { kolor: r.kolor, tytul: r.tytul, opis: r.opis, score: 0, max: 0 }); return; }
+    if (t.hasAttribute("data-kuba-replay")) { kubaReveal(); return; }
     if (t.hasAttribute("data-zoom")) {
       var z = t.getAttribute("data-zoom");
       if (z === "in") zoomBy(0.66); else if (z === "out") zoomBy(1.5); else animateView(fitView(pinned()), 450);

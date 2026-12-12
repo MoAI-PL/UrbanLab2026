@@ -22,10 +22,9 @@ Trzy liczby, po jednej na obszar (źródła: `ZRODLA.md` 1.5):
 | Nowotwory | **22,8%** zachorowań na nowotwory u mężczyzn 20–44 lat to rak jądra | KRN, 2023 |
 
 ## Slajd 3 · Grupa docelowa
-**Nagłówek:** To jest Kuba *(przykład ilustracyjny)*
-23 lata, magazyn na zmiany, liga amatorska w weekend. Wie, że „powinien się zbadać”. Nie pójdzie.
-**3 bariery** (`PERSONA.md`): wstyd („nie będę się mazał”) · brak czasu i wiedzy gdzie · „to nie ja”.
-**Cytat** *(przykład ilustracyjny, nie wynik badania)*: „Jak mi ktoś powie gdzie i na kiedy, to pójdę.”
+**Nagłówek:** Wie, że powinien się zbadać. Nie pójdzie.
+**Po lewej:** Kuba, 23 (pomarańczowa kropka „K” – ta sama co na mapie w slajdzie 5) · magazyn na zmiany, liga w sobotę, wieczorem gry · 3 bariery: wstyd („nie będę się mazał”), czas (przychodnia działa, gdy on pracuje), „to nie ja” (bez objawów nie widzi powodu) · *przykład ilustracyjny*.
+**Po prawej:** tydzień Kuby: praca pn–pt 6–14, mecz w sobotę, wieczorem gry; przerywaną ramką przychodnia zwykle 8–18 (godziny jak w `miejsca.js`, POZ); pomarańczowa kropka „PIT STOP o 23:00”. Wymyślony cytat usunięty.
 
 ## Slajd 4 · Cel projektu
 **Nagłówek:** Jeden krok po przeglądzie
@@ -36,11 +35,9 @@ Trzy liczby, po jednej na obszar (źródła: `ZRODLA.md` 1.5):
 - **500** przypomnień, **co 5.** wraca po miesiącu
 
 ## Slajd 5 · Opis rozwiązania
-**Nagłówek:** Aplikacja, która prowadzi od wyniku do kroku
-- **3 moduły:** Głowa · Paliwo · Podwozie (zielona / żółta / czerwona kontrolka, **to nie diagnoza**)
-- **Mechanik** (asystent AI): nawigator, nie lekarz. Odpowiada z zatwierdzonej bazy. W kryzysie: telefony, 112, człowiek
-- **Mapa pomocy w Lublinie** + **przypomnienia** + **panel Miasta**
-- **Dotarcie:** PIT STOP-y na boisku, w pracy i na e-sporcie, QR w ligach amatorskich
+**Nagłówek:** Od wyniku do konkretnego kroku
+**Po lewej:** ok. 10-sekundowe nagranie z mapy aplikacji (`prezentacja/assets/demo/mapa-kuba.webm`): Kuba na mapie, mapa się oddala, licznik: 62 przychodnie, poradnie i szpitale w promieniu 3,5 km (dane OpenStreetMap), w tym miejsca z mapy PIT STOP.
+**Po prawej:** 3 kontrolki (Głowa · Paliwo · Podwozie – to nie diagnoza) · Mechanik · Mapa · Przypomnienia · Panel Miasta · Boisko / Zakład pracy / E-sport.
 
 ## Slajd 6 · Jak to wygląda (demo, maks. 70 s)
 **Nagłówek:** Wynik → Mechanik → krok
@@ -70,7 +67,7 @@ Dane anonimowe. Panel Miasta: dane przykładowe.
 ## Slajd 10 · Zakończenie
 **Nagłówek:** Kuba nie przyjdzie do zdrowia. Zdrowie przyjdzie do Kuby.
 Prosto do jego telefonu, w 10 minut, z konkretnym krokiem w Lublinie.
-**Zespół:** `[DO UZUPEŁNIENIA: imiona i nazwiska]` · Dziękujemy
+**Zespół:** „Jesteśmy zespołem MoAI” · Bartosz, Łukasz, Bianka i Kamil · Dziękujemy
 
 ---
 
