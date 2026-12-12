@@ -13,7 +13,7 @@ window.MECHANIK = {
       "id": "paliwo-zolta",
       "kryzys": false,
       "pytanie": "Mam żółtą kontrolkę Paliwo. Co dalej?",
-      "slowa": ["paliwo", "żółt", "zolt", "pij", "alkohol", "piwo", "wódk", "wodk", "co dalej"],
+      "slowa": ["paliwo", "żółt", "zolt", "pij", "pić", "pici", "alkohol", "chlam", "kac", "piwo", "wódk", "wodk", "co dalej"],
       "odpowiedz": [
         "Żółta kontrolka to nie wyrok i nie diagnoza. Znaczy tyle: pijesz w sposób, który z czasem zaczyna kosztować – sen, formę, kasę, czasem relacje.",
         "Najprostszy krok: jedna rozmowa ze specjalistą, za darmo i bez zapisów. W środy 17:00–19:00 przy ul. Środkowej 13/9. Przychodzisz, gadasz, nikt Cię nigdzie nie zapisuje.",
