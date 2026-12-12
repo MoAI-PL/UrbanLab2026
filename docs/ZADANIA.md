@@ -22,7 +22,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | wolne | | | |
 | ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | wolne | | | |
 | ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
-| U10 (P0) | 2 materiały kampanii | U06 | wolne | | | |
+| U10 (P0) | 2 materiały kampanii | U06 | w toku | bejcior | u10-materialy | Teksty zgodne z kierunkiem z 4.4 (U06 jeszcze niezamrożone) |
 | ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | wolne | | | |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | wolne | | | |
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
