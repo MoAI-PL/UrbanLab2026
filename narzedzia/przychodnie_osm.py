@@ -1,4 +1,4 @@
-"""Generuje makieta/dane/przychodnie.js: przychodnie, poradnie i szpitale w Lublinie z OpenStreetMap.
+"""Generuje narzedzia/przychodnie.js: przychodnie, poradnie i szpitale w Lublinie z OpenStreetMap.
 
 Dane wejściowe: JSON z Overpass API (zapytanie: narzedzia/przychodnie_osm.overpass), np.:
   curl -A "map-render-script/1.0" --data-urlencode "data@narzedzia/przychodnie_osm.overpass" \
@@ -32,7 +32,7 @@ def main(src, root):
           "   Generowane przez narzedzia/przychodnie_osm.py, 12.12.2026. Dane: © autorzy OpenStreetMap, ODbL.\n"
           "   Ilustracja gęstości pomocy wokół Kuby – nie rejestr placówek. Format: [szer, dł, typ]. */\n"
           "window.PRZYCHODNIE = " + json.dumps(out, ensure_ascii=False) + ";\n")
-    p = root / "makieta" / "dane" / "przychodnie.js"
+    p = root / "narzedzia" / "przychodnie.js"
     p.write_text(js, encoding="utf-8", newline="\n")
     print(p, len(out))
 

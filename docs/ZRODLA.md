@@ -109,7 +109,7 @@ Kandydaci znalezieni na oficjalnych stronach 12.12.2026. **Do ręcznego sprawdze
 | M9 | | | | | | | | |
 | M10 | | | | | | | | |
 
-**Mapa i położenie miejsc:** mapa Lublina w aplikacji z danych OpenStreetMap (© autorzy OpenStreetMap, licencja ODbL, https://www.openstreetmap.org/copyright), pobranych 12.12.2026 przez Overpass API; współrzędne M1–M3, M5–M8 z adresów przez Nominatim (https://nominatim.openstreetmap.org) tego samego dnia. Generator: `narzedzia/mapa_osm.py`. Przychodnie, poradnie i szpitale do trybu „Pomoc wokół Kuby” (slajd 5): 155 obiektów `amenity=doctors|clinic|hospital` z OpenStreetMap w granicach mapy, bez stomatologii, pobrane 12.12.2026 (`narzedzia/przychodnie_osm.py`). Kompletność zależy od OpenStreetMap – to ilustracja gęstości pomocy, nie rejestr placówek; miejsce zamieszkania Kuby (Czuby) jest przykładowe.
+**Mapa i położenie miejsc:** mapa Lublina w aplikacji z danych OpenStreetMap (© autorzy OpenStreetMap, licencja ODbL, https://www.openstreetmap.org/copyright), pobranych 12.12.2026 przez Overpass API; współrzędne M1–M3, M5–M8 z adresów przez Nominatim (https://nominatim.openstreetmap.org) tego samego dnia. Generator: `narzedzia/mapa_osm.py`. Przychodnie, poradnie i szpitale do nagrania na slajdzie 5 („pomoc wokół Kuby”; tryb w aplikacji usunięty z demo 12.12, dane w `narzedzia/przychodnie.js`): 155 obiektów `amenity=doctors|clinic|hospital` z OpenStreetMap w granicach mapy, bez stomatologii, pobrane 12.12.2026 (`narzedzia/przychodnie_osm.py`). Kompletność zależy od OpenStreetMap – to ilustracja gęstości pomocy, nie rejestr placówek; miejsce zamieszkania Kuby (Czuby) jest przykładowe.
 
 ### Telefony kryzysowe (sprawdzić na stronach oficjalnych przed wpisaniem do makiety)
 
