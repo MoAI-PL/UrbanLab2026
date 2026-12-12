@@ -58,12 +58,12 @@ Trzy liczby, po jednej na obszar (źródła: `ZRODLA.md` 1.5):
 ## Slajd 8 · Przewidywany efekt i budżet
 **Nagłówek:** Mierzymy kroki, nie ulotki
 **Cel pilotażu 2027:** **2 000** po przeglądzie · **25%** klika „zadzwoń / umów” · **500** przypomnień · **20%** wraca po miesiącu.
-Anonimowo, bez wyników zdrowia. Panel Miasta na żywo (dane przykładowe).
+Dane anonimowe. Panel Miasta: dane przykładowe.
 **Budżet** (szacunek, rząd wielkości): pilotaż **ok. 160 tys. zł**, kolejne lata **ok. 49 tys. zł rocznie**, **ok. 80 zł** na użytkownika (przy 2 000).
 
 ## Slajd 9 · Dlaczego innowacyjny + trwałość
 **Nagłówek:** Nie kampania. Most od wyniku do kroku
-- Kampanie (Movember, Mosznowładcy) informują raz w roku. Miasto i NFZ mają leczenie i bilans „Moje Zdrowie”. **Brakuje mostu:** kroku w Lublinie o 23:00 i przypomnienia.
+- Kampanie i badania w terenie (Movember, Mosznowładcy) są raz w roku. Miasto i NFZ mają leczenie i bilans „Moje Zdrowie”. **Brakuje mostu:** kroku w Lublinie o 23:00 i przypomnienia.
 - **Trwałość:** aplikacja działa 24/7, w kolejnych latach tylko ok. 49 tys. zł rocznie. Treści i mapę aktualizuje operator co kwartał, PIT STOP-y wchodzą do rocznego programu Miasta *(propozycja)*.
 
 ## Slajd 10 · Zakończenie

@@ -35,7 +35,7 @@ Przy zmianie osoby nie mówimy „oddaję głos”. Następna osoba od razu zacz
 | 1:55 | 6 Demo | 70 s | Kamson2077 | Patrz „Demo krok po kroku” niżej. | ~60 |
 | 3:05 | 7 Plan | 30 s | Bartek | „Kto to poprowadzi? Właścicielem jest Wydział Zdrowia i Profilaktyki. W terenie działa organizacja pozarządowa, wybrana w konkursie. W 2027 roku najpierw budujemy aplikację. Potem jeździmy z namiotem PIT STOP na boiska i do firm, 10 do 12 razy. Potem włączamy Mechanika z AI. Na koniec roku sprawdzamy wyniki i Miasto decyduje, co dalej.” | 53 |
 | 3:35 | 8 Efekt i koszt | 30 s | bejcior | „Liczymy kroki, a nie rozdane ulotki. Cel: dwa tysiące chłopaków po przeglądzie. Co czwarty klika »zadzwoń«. Pięćset osób ma włączone przypomnienie. Co piąty wraca po miesiącu. Miasto widzi to w panelu. Nie zbieramy żadnych wyników zdrowia. Pilotaż kosztuje około 160 tysięcy złotych. To około 80 złotych na osobę.” | 48 |
-| 4:05 | 9 Co nowego | 20 s | bejcior | „Kampanie raz w roku mówią facetom, co mają robić. My dajemy im dziesięć minut i jeden krok w Lublinie. Nawet o jedenastej w nocy. A po pilotażu aplikacja działa dalej, za około 49 tysięcy złotych rocznie.” | 36 |
+| 4:05 | 9 Co nowego | 20 s | bejcior | „Kampanie i badania w terenie są raz w roku. My dajemy im dziesięć minut i jeden krok w Lublinie. Nawet o jedenastej w nocy. A po pilotażu aplikacja działa dalej, za około 49 tysięcy złotych rocznie.” | 36 |
 | 4:25 | 10 Koniec | 15 s | bejcior | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu. Byliśmy zespół MoAI. Dziękujemy.” | 18 |
 | **4:40** | | | | **koniec, 20 s zapasu** | |
 

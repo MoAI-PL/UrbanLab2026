@@ -13,7 +13,7 @@ window.MECHANIK = {
       "id": "paliwo-zolta",
       "kryzys": false,
       "pytanie": "Mam żółtą kontrolkę Paliwo. Co dalej?",
-      "slowa": ["paliwo", "żółt", "zolt", "pij", "pić", "pici", "alkohol", "chlam", "kac", "piwo", "wódk", "wodk", "co dalej"],
+      "slowa": ["paliwo", "żółt", "zolt", "pij", "pić", "pici", "alkohol", "chlam", "kac", "piw", "wódk", "wodk", "co dalej"],
       "odpowiedz": [
         "Żółta kontrolka to nie wyrok i nie diagnoza. Znaczy tyle: pijesz w sposób, który z czasem zaczyna kosztować – sen, formę, kasę, czasem relacje.",
         "Najprostszy krok: jedna rozmowa ze specjalistą, za darmo i bez zapisów. Zwykle w środy po południu, przy ul. Środkowej 13/9 (aktualny termin sprawdź na lublin.eu). Przychodzisz, gadasz, nikt Cię nigdzie nie zapisuje.",
@@ -77,7 +77,7 @@ window.MECHANIK = {
       "id": "kryzys",
       "kryzys": true,
       "pytanie": "Nie widzę sensu. Myślę, żeby to wszystko skończyć.",
-      "slowa": ["skończyć ze sobą", "skończyć z sobą", "wszystko skończyć", "skończyć z tym wszystkim", "zabić się", "się zabić", "zabiję się", "się zabiję", "powiesić się", "się powiesić", "powieszę się", "się powieszę", "samobój", "odebrać sobie życie", "nie chcę żyć", "nie chcę już żyć", "nie chce mi się żyć", "nie chce mi się już żyć", "nie chce się żyć", "nie mam po co żyć", "dość życia", "życie nie ma sensu", "nie ma sensu żyć", "nie widzę sensu", "chcę umrzeć", "wolałbym umrzeć", "wolałbym nie żyć", "chcę zniknąć", "zniknąć na zawsze", "jakby mnie nie było", "żeby mnie nie było", "lepiej beze mnie", "tnę się", "się tnę", "samookalecz", "coś sobie zrobić", "coś sobie zrobię", "zrobić sobie krzywdę", "zrobię sobie krzywdę", "wszystkie tabletki", "przedawkow", "nie daję rady", "nie daję już rady", "skoczyć z mostu", "rzucić się pod"],
+      "slowa": ["skończyć ze sobą", "skończyć z sobą", "wszystko skończyć", "skończyć z tym wszystkim", "zabić się", "się zabić", "zabiję się", "się zabiję", "powiesić się", "się powiesić", "powieszę się", "się powieszę", "samobój", "odebrać sobie życie", "nie chcę żyć", "nie chcę już żyć", "nie chce mi się żyć", "nie chce mi się już żyć", "nie chce się żyć", "nie mam po co żyć", "dość życia", "życie nie ma sensu", "nie ma sensu żyć", "nie widzę sensu", "chcę umrzeć", "wolałbym umrzeć", "wolałbym nie żyć", "chcę zniknąć", "zniknąć na zawsze", "jakby mnie nie było", "żeby mnie nie było", "lepiej beze mnie", "tnę się", "się tnę", "samookalecz", "coś sobie zrobić", "coś sobie zrobię", "zrobić sobie krzywdę", "zrobię sobie krzywdę", "wszystkie tabletki", "przedawkow", "po co mi życie", "po co mi to życie", "po co żyć", "gdybym zniknął", "gdyby mnie nie było", "mam dość życia", "nie chcę tak dłużej", "chciałbym umrzeć", "chcę już umrzeć", "lepiej żebym umarł", "nie dam rady żyć", "nie dam już rady żyć", "nie dam rady dłużej", "nie dam już dłużej rady", "dłużej nie wytrzymam", "nie wytrzymam dłużej", "nie wytrzymam już dłużej", "nie daję już rady żyć", "nie daję rady dłużej", "nie daję już rady z tym wszystkim", "skoczyć z mostu", "rzucić się pod"],
       "odpowiedz": [
         "Dobrze, że to napisałeś. To, co czujesz, jest ważne i nie musisz z tym zostać sam.",
         "Teraz najważniejsza jest rozmowa z człowiekiem. Zadzwoń pod 800 70 2222 – psycholog odbiera całą dobę, za darmo. W Lublinie: 733 588 900.",
@@ -93,7 +93,8 @@ window.MECHANIK = {
   "zastepcza": {
     "odpowiedz": [
       "Na to pytanie nie mam jeszcze sprawdzonej odpowiedzi – odpowiadam tylko z bazy treści zatwierdzonej przez specjalistów.",
-      "Mogę pokazać miejsca pomocy w Lublinie albo połączyć Cię z człowiekiem."
+      "Mogę pokazać miejsca pomocy w Lublinie albo połączyć Cię z człowiekiem.",
+      "Jeśli jest Ci bardzo ciężko: 800 70 2222, psycholog odbiera całą dobę, za darmo. W zagrożeniu życia: 112."
     ],
     "akcje": [
       { "typ": "screen", "etykieta": "Mapa pomocy", "cel": "mapa" },

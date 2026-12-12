@@ -33,8 +33,8 @@ Każda odpowiedź: prosty język, bez oceny objawów, **kończy się konkretnym 
 Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony przed jury.
 
 ### 1. „Mam żółtą kontrolkę Paliwo. Co dalej?”
-- **Odpowiedź:** żółta kontrolka to nie wyrok ani diagnoza; picie zaczyna kosztować (sen, forma, kasa). Najprostszy krok: jedna bezpłatna rozmowa ze specjalistą bez zapisów (FENIKS, śr 17–19) albo telefon do OWI CIK.
-- **Akcje:** pokaż na mapie (FENIKS) · zadzwoń 81 466 54 23 · przypomnij w środę
+- **Odpowiedź:** żółta kontrolka to nie wyrok ani diagnoza; picie zaczyna kosztować (sen, forma, kasa). Najprostszy krok: jedna bezpłatna rozmowa ze specjalistą bez zapisów (FENIKS; aktualny termin sprawdzić na lublin.eu) albo telefon do OWI CIK.
+- **Akcje:** pokaż na mapie (FENIKS) · zadzwoń 81 466 54 23 · przypomnij o spotkaniu
 - **Źródła:** `ZRODLA.md` M4, M5
 
 ### 2. „Wyczułem guzek na jądrze.”
@@ -54,7 +54,7 @@ Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony 
 
 ### 5. Rozmowa kryzysowa
 - **Przykładowe pytanie:** „Nie widzę sensu. Myślę, żeby to wszystko skończyć.”
-- **Słowa, które włączają tryb kryzysowy:** frazy, nie pojedyncze słowa – np. „skończyć ze sobą”, „wszystko skończyć”, „zabić się”, „samobój…”, „nie chcę żyć”, „nie widzę sensu”, „chcę umrzeć” (pełna lista w `mechanik.js`). Pojedyncze „skończyć” albo „zabić” dawały fałszywe alarmy, np. „chcę skończyć z piciem”. W pilotażu wykrywanie robi model + lista fraz, a przy wątpliwości wygrywa bezpieczeństwo.
+- **Słowa, które włączają tryb kryzysowy:** frazy, nie pojedyncze słowa – np. „skończyć ze sobą”, „wszystko skończyć”, „zabić się”, „samobój…”, „nie chcę żyć”, „nie widzę sensu”, „chcę umrzeć” (pełna lista w `mechanik.js`). Pojedyncze „skończyć” albo „zabić” dawały fałszywe alarmy, np. „chcę skończyć z piciem”. Tak samo „umrę”, „nie dam rady”, „nie wytrzymam” czy „nie daję rady” bez dopowiedzenia (np. „boję się, że umrę” przy guzku, „nie dam rady iść do lekarza”, „nie wytrzymam bez piwa”) – dlatego w liście są ich frazy, np. „nie dam rady żyć”, „dłużej nie wytrzymam”. W pilotażu wykrywanie robi model + lista fraz, a przy wątpliwości wygrywa bezpieczeństwo.
 - **Odpowiedź:** przerwanie zwykłej rozmowy → „nie musisz z tym zostać sam” → 800 70 2222 (24/7), 733 588 900 (CIK Lublin, 24/7), 112 → przycisk „porozmawiaj z człowiekiem”. Po komunikacie kryzysowym czat nie podsuwa innych tematów.
 - **Akcje:** zadzwoń 800 70 2222 · 112 · porozmawiaj z człowiekiem
 - **Źródła:** `ZRODLA.md` (telefony kryzysowe)

@@ -77,7 +77,7 @@
 - **500** przypomnień
 - **20%** wraca po miesiącu
 
-**Podpis:** Anonimowo, bez wyników zdrowia. Panel Miasta na żywo.
+**Podpis:** Dane anonimowe. Panel Miasta: dane przykładowe.
 *(+ budżet: suma i koszt na użytkownika z U12)*
 
 **Jak to powiedzieć (ok. 15 s z 30 s slajdu):** „Nie liczymy rozdanych ulotek, tylko kroki. Celem pilotażu są 2 tysiące chłopaków po przeglądzie, co czwarty klika »zadzwoń« albo »umów«, a co piąty wraca po miesiącu. Miasto widzi to na żywo w panelu, a my nie zbieramy ani jednego wyniku zdrowotnego.”
