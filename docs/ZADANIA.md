@@ -19,7 +19,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U07 | Persona + ścieżka 5 kroków + bariery | U05, U06 | wolne | | | |
 | ★U08 | Treści 3 modułów (Głowa, Paliwo, Podwozie) + lista miejsc pomocy w Lublinie | U06 | do przeglądu | Kamson2077 | u08-tresci-miejsca | `docs/MODULY.md`, `makieta/dane/moduly.js`, `miejsca.js`. Brzmienie pytań i progi robocze – do zatwierdzenia; miejsca i telefony do weryfikacji w U16 |
 | ★U08b | Scenariusz Mechanika: 4–5 rozmów + granice asystenta | U08 | do przeglądu | Kamson2077 | u08b-mechanik | `docs/MECHANIK.md` + `makieta/dane/mechanik.js`: 4 rozmowy + kryzysowa + odpowiedź zastępcza. Gałąź na bazie u08 |
-| ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | w toku | Kamson2077 | u09-aplikacja | |
+| ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | do przeglądu | Kamson2077 | u09-aplikacja | `makieta/index.html` + `assets/app.{css,js}`: deska, moduły, wynik, mapa, przypomnienia. Responsywna, offline. Gałąź na bazie u08b |
 | ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | w toku | Kamson2077 | u09b-czat-mechanika | |
 | ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
 | U10 (P0) | 2 materiały kampanii | U06 | w toku | bejcior | u10-materialy | Teksty zgodne z kierunkiem z 4.4 (U06 jeszcze niezamrożone) |
