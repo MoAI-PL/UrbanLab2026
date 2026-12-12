@@ -1,6 +1,8 @@
 # Rozmowy z grupą docelową
 
-**Zadania:** U05 (5 rozmów), U19 (mini-ankieta, n=10).
+**Zadania:** ~~U05 (5 rozmów)~~ wycofane decyzją zespołu, U19 (mini-ankieta, n=10).
+
+> **Zasada po wycofaniu U05:** brak prawdziwych rozmów. Cytaty i dane z rozmów na slajdach są **przykładowe** i muszą być podpisane „przykład ilustracyjny”, nie „głos grupy docelowej”. Nie podajemy ich jako wyników badania (n=…). Nie wpisujemy ich do tej tabeli jako prawdziwych notatek.
 
 **Zasady:**
 - Rozmawiamy z mężczyznami 18–30 lat. Na miejscu albo przez komunikator.
