@@ -39,7 +39,7 @@ Jesteś **projektantem usług publicznych i specjalistą od zdrowia publicznego*
 |---|---|
 | sob. 12.12, 8:00 | start, zagadnienia ogłoszone (Urban Lab Lublin, ul. Spokojna 2) |
 | **9:05–10:30** | pierwsze ★ bez czekania, potem wybór kierunku (start przesunięty o ok. 30 min) |
-| **10:30** | **kierunek zamrożony** + rozmowa z mentorem |
+| **10:30** | **kierunek zamrożony** |
 | 13:00 | ★ persona, problem ze źródłami, ścieżka użytkownika, koncepcja gotowe |
 | **16:00** | ★ **kompletna prezentacja z makietą**, wszystko spójne |
 | 16:00–17:30 | poprawki, 2 próby pitchu na czas, pytania jury |
@@ -158,7 +158,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 **D. Rozwiązanie**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
-| ★U06 | Potwierdzenie kierunku (porównanie 3 kierunków z analizy) na podstawie U03–U04, jedno zdanie projektu, nazwa, rozmowa z mentorem (wiek? czy Miasto utrzyma aplikację i kto aktualizuje treści?) | U03, U04 (wcześniej: kierunek z 4.4) | 45 min | decyzja i zdanie w sekcji 6 tego pliku, ogłoszone **do 10:30**; N |
+| ★U06 | Potwierdzenie kierunku (porównanie 3 kierunków z analizy) na podstawie U03–U04, jedno zdanie projektu, nazwa | U03, U04 (wcześniej: kierunek z 4.4) | 45 min | decyzja i zdanie w sekcji 6 tego pliku, ogłoszone **do 10:30**; N |
 
 **E. Makieta i materiały**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
@@ -197,7 +197,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
   - **U03** (źródła), potem **U04**;
   - **U02** (szkielet prezentacji i karty), pytania do organizatorów zaniesione;
   - **U01**, każdy **U01b**, potem przygotowanie U06.
-- **10:00–10:30:** **U06**: kierunek na podstawie U03–U04, rozmowa z mentorem, zamrożenie.
+- **10:00–10:30:** **U06**: kierunek na podstawie U03–U04, zamrożenie.
 - **10:30–13:00:** U08 → U08b · U07 → U09 · U11 → U12 · U13.
 - **13:00–16:00:** U09b (czat Mechanika) → U09c · treści makiety · U13, U14 · wszyscy U15.
 
@@ -213,7 +213,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 ## 6. Kontrakt projektu (pracujemy pod to od pierwszej minuty)
 
 - **Nazwa (U06):** PIT STOP Lublin. Odrzucone: „Przegląd 18+” (brzmi jak treści dla dorosłych), „Serwis Faceta” (mniej czytelne hasło).
-- **Kierunek (U06, 12.12):** aplikacja webowa „przegląd techniczny” + asystent Mechanik + terenowe PIT STOP-y. Do potwierdzenia z mentorem.
+- **Kierunek (U06, 12.12):** aplikacja webowa „przegląd techniczny” + asystent Mechanik + terenowe PIT STOP-y.
 - **Jedno zdanie:** PIT STOP Lublin to darmowa aplikacja webowa dla mężczyzn 18–30 lat, która w 10 minut robi „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Docieramy z nią tam, gdzie oni są: na boisko, do pracy i na e-sport.
 - **Persona:** Kuba, 23 lata, magazyn na zmiany, liga amatorska, gry online (4.2).
 - **Ścieżka:** QR na boisku → aplikacja bez konta → przegląd 3 kontrolek → Mechanik + mapa Lublina → zrobił krok + przypomnienie (4.5).
@@ -301,7 +301,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 | Godzina | Stan, który ma być prawdziwy | Zadania |
 |---|---|---|
 | 9:30 | repo działa, każdy ma swój commit z avatarem, pytania do organizatorów zadane | U01, U01b |
-| 10:30 | kierunek zamrożony, mentor pytany; 5+ źródeł, szkielet prezentacji na `main` | U02–U06 |
+| 10:30 | kierunek zamrożony; 5+ źródeł, szkielet prezentacji na `main` | U02–U06 |
 | 13:00 | persona, ścieżka, treści modułów, lista miejsc, plan realizacji gotowe; aplikacja w połowie | U07, U08, U11 |
 | 15:00 | aplikacja klikalna, czat Mechanika przechodzi 4 rozmowy, budżet i wskaźniki gotowe, slajdy w trakcie | U09, U09b, U12, U13 |
 | **16:00** | **kompletna prezentacja z makietą, wszystko spójne** | U15 |

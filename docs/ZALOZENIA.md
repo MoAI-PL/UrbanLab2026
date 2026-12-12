@@ -16,7 +16,7 @@ Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzje podejmujemy
 | O7 | Kto zasiada w jury? | | |
 | O8 | Czy na sali prezentacji będzie internet i jaki sprzęt (HDMI, klikacz)? | | |
 
-## 2. Pytania do mentora (U06 i dalej)
+## 2. Pytania otwarte (dawniej do mentora; rozmowa wykreślona z U06)
 
 | # | Pytanie | Odpowiedź | Kto / kiedy |
 |---|---|---|---|
@@ -55,8 +55,8 @@ Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
 | Kiedy | Decyzja | Kto | Uzasadnienie |
 |---|---|---|---|
 | 12.12 | U05 (rozmowy) wycofane. Persona, cytaty i dane bez źródła są przykładowe i podpisane „przykład ilustracyjny” / „dane przykładowe”. Liczby o rzeczywistości tylko ze źródeł | zespół | brak czasu na rozmowy; uczciwiej niż udawać badanie |
-| 12.12 | Kierunek zamrożony (U06): aplikacja webowa PIT STOP + Mechanik + terenowe PIT STOP-y. Mentor i zespół: do potwierdzenia | bartektymochowicz-collab | porównanie niżej; makieta (U09) już na tym stoi |
-| 12.12 | Nazwa projektu: PIT STOP Lublin | bartektymochowicz-collab (zespół do potwierdzenia) | pasuje do „przeglądu technicznego”, używa jej makieta i dokumenty |
+| 12.12 | Kierunek zamrożony (U06): aplikacja webowa PIT STOP + Mechanik + terenowe PIT STOP-y. | bartektymochowicz-collab | porównanie niżej; makieta (U09) już na tym stoi |
+| 12.12 | Nazwa projektu: PIT STOP Lublin | bartektymochowicz-collab | pasuje do „przeglądu technicznego”, używa jej makieta i dokumenty |
 
 ### Porównanie 3 kierunków (U06)
 
