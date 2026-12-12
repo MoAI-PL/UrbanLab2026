@@ -27,16 +27,16 @@ Przy zmianie osoby nie mówimy „oddaję głos”. Następna osoba od razu zacz
 
 | Czas | Slajd | Ile | Kto | Co mówimy | Słów |
 |---|---|---|---|---|---|
-| 0:00 | 1 Tytuł | 15 s | Bianka | „Dzień dobry, jesteśmy zespół MoAI. Nasz projekt to PIT STOP Lublin: przegląd zdrowia dla młodych facetów. Dziesięć minut w telefonie, bez konta. Na końcu jeden konkretny krok w Lublinie.” | 28 |
+| 0:00 | 1 Tytuł | 15 s | Bianka | „Dzień dobry, jesteśmy zespołem MoAI. Nasz projekt to PIT STOP Lublin: przegląd zdrowia dla młodych facetów. Dziesięć minut w telefonie, bez konta. Na końcu jeden konkretny krok w Lublinie.” | 28 |
 | 0:15 | 2 Problem | 30 s | Bianka | „Trzy liczby. W 2025 roku prawie cztery tysiące mężczyzn odebrało sobie życie. To osiem na dziesięć takich śmierci. Prawie co piąty mężczyzna od 15 do 34 lat brał w ostatnim roku narkotyki. A rak jądra to więcej niż co piąty nowotwór u mężczyzn od 20 do 44 lat. Ulotki tego nie zmienią.” | 52 |
-| 0:45 | 3 Grupa docelowa | 25 s | Bianka | „To jest Kuba. To przykład, nie prawdziwa osoba. Ma 23 lata, pracuje na zmiany w magazynie, w weekend gra w piłkę. Wie, że powinien się zbadać. Ale nie pójdzie. Wstydzi się, nie wie gdzie i myśli, że to nie jego problem.” | 41 |
+| 0:45 | 3 Grupa docelowa | 25 s | Bianka | „To jest Kuba. To przykład, nie prawdziwa osoba. Ma 23 lata, pracuje na zmiany w magazynie, w sobotę gra w lidze, wieczorem w gry. Wie, że powinien się zbadać. Ale nie pójdzie. Wstydzi się. Przychodnia jest otwarta wtedy, kiedy on pracuje. A bez objawów nie widzi powodu. Wolny jest o dwudziestej trzeciej.” | 53 |
 | 1:10 | 4 Cel | 15 s | Bianka | „Chcemy, żeby po przeglądzie zrobił jeden krok. W 2027 roku: dwa tysiące facetów zrobi przegląd, a co czwarty zadzwoni albo się umówi.” | 22 |
 | 1:25 | 5 Rozwiązanie | 30 s | Kamson2077 | „Są trzy części: Głowa, czyli psychika. Paliwo, czyli alkohol i inne używki. Podwozie, czyli samobadanie. Kontrolka świeci na zielono, żółto albo czerwono. To nie jest diagnoza. Potem Mechanik, czyli asystent AI. Nie leczy. Mówi, gdzie w Lublinie iść. Do tego mapa i przypomnienia. A do chłopaków idziemy sami: na boisko, do pracy, na turnieje gier.” | 54 |
 | 1:55 | 6 Demo | 70 s | Kamson2077 | Patrz „Demo krok po kroku” niżej. | ~60 |
-| 3:05 | 7 Plan | 30 s | Bartek | „Kto to poprowadzi? Właścicielem jest Wydział Zdrowia i Profilaktyki. W terenie działa organizacja pozarządowa, wybrana w konkursie. W 2027 roku najpierw budujemy aplikację. Potem jeździmy z namiotem PIT STOP na boiska i do firm, 10 do 12 razy. Potem włączamy Mechanika z AI. Na koniec roku sprawdzamy wyniki i Miasto decyduje, co dalej.” | 53 |
+| 3:05 | 7 Plan | 30 s | Bartek | „Kto to poprowadzi? Właścicielem jest Wydział Zdrowia i Profilaktyki. W terenie działa organizacja pozarządowa, wybrana w konkursie. W 2027 roku najpierw budujemy aplikację. Potem jeździmy z namiotem PIT STOP na boiska i do firm, jedenaście razy. Potem włączamy Mechanika z AI. Na koniec roku sprawdzamy wyniki i Miasto decyduje, co dalej.” | 53 |
 | 3:35 | 8 Efekt i koszt | 30 s | bejcior | „Liczymy kroki, a nie rozdane ulotki. Cel: dwa tysiące chłopaków po przeglądzie. Co czwarty klika »zadzwoń«. Pięćset osób ma włączone przypomnienie. Co piąty wraca po miesiącu. Miasto widzi to w panelu. Nie zbieramy żadnych wyników zdrowia. Pilotaż kosztuje około 160 tysięcy złotych. To około 80 złotych na osobę.” | 48 |
 | 4:05 | 9 Co nowego | 20 s | bejcior | „Kampanie i badania w terenie są raz w roku. My dajemy im dziesięć minut i jeden krok w Lublinie. Nawet o jedenastej w nocy. A po pilotażu aplikacja działa dalej, za około 49 tysięcy złotych rocznie.” | 36 |
-| 4:25 | 10 Koniec | 15 s | bejcior | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu. Byliśmy zespół MoAI. Dziękujemy.” | 18 |
+| 4:25 | 10 Koniec | 15 s | bejcior | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu. Byliśmy zespołem MoAI. Dziękujemy.” | 18 |
 | **4:40** | | | | **koniec, 20 s zapasu** | |
 
 **Szacunek z liczby słów (2 słowa na sekundę):** ok. 3 min mówienia na slajdach + 70 s demo = **ok. 4:10**. Zostaje ok. 30 s na przejścia, pauzy i przełączenie na demo. Prawdziwy czas mierzymy na próbie.
@@ -64,7 +64,7 @@ Przed wystąpieniem: `makieta/index.html` otwarta w przeglądarce, kliknięte �
 | Czy brałeś coś jeszcze? | Nie | **1** |
 
 **Sprawdzone 12.12:** cała ścieżka działa bez internetu. Mapa to lokalny plik `makieta/assets/mapa-lublin.svg`, nic nie ładuje się z sieci.
-**Jeśli demo nie działa:** nie naprawiamy na żywo. Wracamy na slajd 6 i opowiadamy to samo na zrzutach ekranu.
+**Jeśli demo nie działa:** nie naprawiamy na żywo. Wracamy na slajd 6: jest tam nagranie tej samej ścieżki (wynik → Mechanik → mapa), które gra samo. Mówimy ten sam tekst do nagrania.
 
 ## Za długo? Wyrzucamy po kolei
 
