@@ -52,7 +52,7 @@ Przed wystąpieniem: `makieta/index.html` otwarta w przeglądarce, kliknięte �
 | 25–32 | wynik: żółta kontrolka „Spalanie powyżej normy” | „Wyszło na żółto. To nie diagnoza. To znak: warto coś z tym zrobić.” |
 | 32–50 | przycisk **„Zapytaj Mechanika, co dalej”** (pytanie wpisuje się samo, odpowiedź pisze się ok. 6 s) | „Kuba pyta Mechanika, co dalej. Dostaje konkret: darmowa rozmowa ze specjalistą, bez zapisów, w Lublinie.” |
 | 50–60 | w czacie **„Pokaż na mapie”** (mapa z punktem FENIKS) | „Jedno kliknięcie i ma to na mapie.” |
-| 60–70 | na karcie FENIKS **„Przypomnij w środę”** (ekran przypomnień, środa już włączona) | „Włącza przypomnienie. A gdyby był w kryzysie, Mechanik od razu daje telefon i człowieka.” |
+| 60–70 | na karcie FENIKS **„Przypomnij o spotkaniu”** (ekran przypomnień, spotkanie w FENIKS już włączone) | „Włącza przypomnienie. A gdyby był w kryzysie, Mechanik od razu daje telefon i człowieka.” |
 
 **Odpowiedzi w Paliwie, żeby wyszło na żółto** (sprawdzone w aplikacji 12.12, wynik 6 z 12 pkt; żółty to 4–7 pkt). Pytania przechodzą same po wyborze, można klikać albo wciskać cyfry:
 
