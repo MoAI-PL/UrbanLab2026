@@ -48,13 +48,22 @@ Przed wystąpieniem: `makieta/index.html` otwarta w przeglądarce, kliknięte �
 | Sek. | Co klikamy | Co mówi Kamson2077 |
 |---|---|---|
 | 0–8 | deska z 3 kontrolkami | „Kuba skanuje kod na boisku. Nie zakłada konta. Widzi trzy kontrolki.” |
-| 8–25 | Paliwo, 3 pytania (odpowiedzi na żółty) | „Wybiera Paliwo. Trzy proste pytania o picie.” |
-| 25–32 | wynik: żółta kontrolka | „Wyszło na żółto. To nie diagnoza. To znak: warto coś z tym zrobić.” |
-| 32–50 | Mechanik, podpowiedź „Mam żółtą kontrolkę Paliwo. Co dalej?” | „Kuba pyta Mechanika, co dalej. Dostaje konkret: darmowa rozmowa ze specjalistą, bez zapisów, w Lublinie.” |
-| 50–60 | „Pokaż na mapie” | „Jedno kliknięcie i ma to na mapie.” |
-| 60–70 | „Przypomnij mi w środę” | „Włącza przypomnienie. A gdyby był w kryzysie, Mechanik od razu daje telefon i człowieka.” |
+| 8–25 | kafelek **Paliwo** → klawisze **4, 2, 3, 1** (odpowiedzi niżej) | „Wybiera Paliwo. Trzy proste pytania o picie.” |
+| 25–32 | wynik: żółta kontrolka „Spalanie powyżej normy” | „Wyszło na żółto. To nie diagnoza. To znak: warto coś z tym zrobić.” |
+| 32–50 | przycisk **„Zapytaj Mechanika, co dalej”** (pytanie wpisuje się samo, odpowiedź pisze się ok. 6 s) | „Kuba pyta Mechanika, co dalej. Dostaje konkret: darmowa rozmowa ze specjalistą, bez zapisów, w Lublinie.” |
+| 50–60 | w czacie **„Pokaż na mapie”** (mapa z punktem FENIKS) | „Jedno kliknięcie i ma to na mapie.” |
+| 60–70 | na karcie FENIKS **„Przypomnij w środę”** (ekran przypomnień, środa już włączona) | „Włącza przypomnienie. A gdyby był w kryzysie, Mechanik od razu daje telefon i człowieka.” |
 
-**Odpowiedzi w Paliwie, żeby wyszło na żółto:** ustalamy na 1. próbie i wpisujemy tutaj `[DO UZUPEŁNIENIA po próbie]`.
+**Odpowiedzi w Paliwie, żeby wyszło na żółto** (sprawdzone w aplikacji 12.12, wynik 6 z 12 pkt; żółty to 4–7 pkt). Pytania przechodzą same po wyborze, można klikać albo wciskać cyfry:
+
+| Pytanie | Odpowiedź | Klawisz |
+|---|---|---|
+| Jak często pijesz alkohol? | 2–3 razy w tygodniu | **4** |
+| Ile porcji w typowy dzień? | 3–4 | **2** |
+| Jak często 6 lub więcej porcji naraz? | Raz w miesiącu | **3** |
+| Czy brałeś coś jeszcze? | Nie | **1** |
+
+**Sprawdzone 12.12:** cała ścieżka działa bez internetu. Mapa to lokalny plik `makieta/assets/mapa-lublin.svg`, nic nie ładuje się z sieci.
 **Jeśli demo nie działa:** nie naprawiamy na żywo. Wracamy na slajd 6 i opowiadamy to samo na zrzutach ekranu.
 
 ## Za długo? Wyrzucamy po kolei
