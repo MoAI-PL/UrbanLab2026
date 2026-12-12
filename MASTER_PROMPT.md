@@ -23,7 +23,7 @@ Jesteś **projektantem usług publicznych i specjalistą od zdrowia publicznego*
 1. **Wykonalne > zrozumiałe > oparte na dowodach > oryginalne > efektowne.** Miasto wybierze projekt, który umie wdrożyć w 2027.
 2. **Jeden projekt, jedno zdanie** (sekcja 4.4). Wszystko, co robisz, musi się do niego odnosić.
 3. **Każda liczba ma źródło** (GUS, NFZ, PZH-NIZP, KCO/Krajowy Rejestr Nowotworów, KCPU, KPP, WHO, raporty Miasta Lublin, publikacje). Rok i link idą do `docs/ZRODLA.md`. **AI nie jest źródłem liczby.** Czego nie da się sprawdzić, oznaczasz `[DO SPRAWDZENIA]`.
-4. **Głos grupy docelowej:** cytaty z rozmów w `docs/ROZMOWY.md`, bez nazwisk, za zgodą.
+4. **Głos grupy docelowej:** rozmowy (U05) wycofane decyzją zespołu, więc **nie mamy prawdziwych cytatów**. Persona i cytaty na slajdach to „przykład ilustracyjny” i tak są podpisane – nigdy jako wynik badania. Jedyny własny dowód popytu to mini-ankieta U19 (n=10), jeśli ją zrobimy.
 5. **Projektujemy pod wdrożenie przez Miasto:** kto prowadzi, z kim, za ile, od kiedy, jak mierzymy, co jest pilotażem.
 6. **Bezpieczeństwo zdrowotne:** projekt nie diagnozuje i nie zastępuje lekarza ani psychologa. Część o zdrowiu psychicznym zawsze kieruje do profesjonalnej pomocy i telefonów kryzysowych. Numery sprawdzamy na oficjalnych stronach przed wpisaniem.
 7. **RODO:** dane o zdrowiu są szczególnie chronione. PIT STOP **nie przechowuje wyników** uczestników. Zapis zbiera minimum danych, w makiecie są tylko dane fikcyjne.
@@ -39,7 +39,7 @@ Jesteś **projektantem usług publicznych i specjalistą od zdrowia publicznego*
 |---|---|
 | sob. 12.12, 8:00 | start, zagadnienia ogłoszone (Urban Lab Lublin, ul. Spokojna 2) |
 | **9:05–10:30** | pierwsze ★ bez czekania, potem wybór kierunku (start przesunięty o ok. 30 min) |
-| **10:30** | **kierunek zamrożony** + rozmowa z mentorem |
+| **10:30** | **kierunek zamrożony** |
 | 13:00 | ★ persona, problem ze źródłami, ścieżka użytkownika, koncepcja gotowe |
 | **16:00** | ★ **kompletna prezentacja z makietą**, wszystko spójne |
 | 16:00–17:30 | poprawki, 2 próby pitchu na czas, pytania jury |
@@ -69,7 +69,7 @@ Młodzi mężczyźni w Lublinie rzadziej niż kobiety korzystają z profilaktyki
 
 ### 4.2 Grupa docelowa i persona
 - **Grupa:** mężczyźni **18–30 lat** w Lublinie (założenie: `[DO POTWIERDZENIA u organizatorów]`, czy włączamy uczniów 16–18). Priorytet: ci, którzy **nie studiują medycyny i nie chodzą do lekarza bez powodu**, czyli pracujący fizycznie i na zmiany, kibice i amatorzy sportu, gracze, studenci kierunków technicznych.
-- **Persona (robocza, do potwierdzenia rozmowami U05):** **Kuba, 23 lata.** Pracuje na zmiany w magazynie pod Lublinem, gra w amatorskiej lidze piłkarskiej, wieczorami gra online. U lekarza był ostatnio „po L4”. Wie, że „powinien się zbadać”, ale nie wie gdzie, nie ma czasu w godzinach przychodni i „nie będzie się mazał”. Weekendowo pije więcej, niż chce przyznać.
+- **Persona (przykładowa – U05 wycofane; na slajdzie podpis „przykład ilustracyjny”):** **Kuba, 23 lata.** Pracuje na zmiany w magazynie pod Lublinem, gra w amatorskiej lidze piłkarskiej, wieczorami gra online. U lekarza był ostatnio „po L4”. Wie, że „powinien się zbadać”, ale nie wie gdzie, nie ma czasu w godzinach przychodni i „nie będzie się mazał”. Weekendowo pije więcej, niż chce przyznać.
 
 ### 4.3 Co wiemy, a co trzeba sprawdzić
 | Teza | Status |
@@ -152,13 +152,13 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 **C. Grupa docelowa**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
-| ★U05 | 5 krótkich rozmów z mężczyznami 18–30 (na miejscu, przez komunikator): 1) kiedy ostatnio coś zrobiłeś dla zdrowia i co Cię powstrzymuje? 2) gdzie spędzasz czas / komu ufasz? 3) poszedłbyś na 20-min „przegląd” na boisku/w pracy, gdyby był? | — (start teraz) | 1 h | `docs/ROZMOWY.md`: 5 notatek × 3 zdania + 2 cytaty na slajd, bez nazwisk, za zgodą; N |
-| ★U07 | Persona Kuba (poprawiona po rozmowach) + ścieżka 5 kroków z 4.5 + 3 główne bariery | U05, U06 | 40 min | `docs/PERSONA.md`, każdy krok: co robi / co czuje / co mu proponujemy; N |
+| ~~U05~~ | **Wycofane decyzją zespołu** (było: 5 rozmów z mężczyznami 18–30). Zamiast tego: persona i cytaty przykładowe, podpisane „przykład ilustracyjny”; dowód popytu z U19, jeśli powstanie | — | — | — |
+| ★U07 | Persona Kuba (przykładowa, podpisana „przykład ilustracyjny”) + ścieżka 5 kroków z 4.5 + 3 główne bariery oparte na źródłach z `docs/ZRODLA.md` | U06 | 40 min | `docs/PERSONA.md`, każdy krok: co robi / co czuje / co mu proponujemy; N |
 
 **D. Rozwiązanie**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
-| ★U06 | Potwierdzenie kierunku (porównanie 3 kierunków z analizy) na podstawie U03–U05, jedno zdanie projektu, nazwa, rozmowa z mentorem (wiek? czy Miasto utrzyma aplikację i kto aktualizuje treści?) | U03, U04, U05 (wcześniej: kierunek z 4.4) | 45 min | decyzja i zdanie w sekcji 6 tego pliku, ogłoszone **do 10:30**; N |
+| ★U06 | Potwierdzenie kierunku (porównanie 3 kierunków z analizy) na podstawie U03–U04, jedno zdanie projektu, nazwa | U03, U04 (wcześniej: kierunek z 4.4) | 45 min | decyzja i zdanie w sekcji 6 tego pliku, ogłoszone **do 10:30**; N |
 
 **E. Makieta i materiały**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
@@ -195,17 +195,16 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 ### 5.3 Start (przesunięty – jest 9:05)
 - **9:05–10:00, bez czekania:**
   - **U03** (źródła), potem **U04**;
-  - **U05** (5 rozmów; wiadomości wysłać w pierwszych 10 min, odpowiedzi spływają w tle);
   - **U02** (szkielet prezentacji i karty), pytania do organizatorów zaniesione;
   - **U01**, każdy **U01b**, potem przygotowanie U06.
-- **10:00–10:30:** **U06**: kierunek na podstawie U03–U05, rozmowa z mentorem, zamrożenie.
+- **10:00–10:30:** **U06**: kierunek na podstawie U03–U04, zamrożenie.
 - **10:30–13:00:** U08 → U08b · U07 → U09 · U11 → U12 · U13.
 - **13:00–16:00:** U09b (czat Mechanika) → U09c · treści makiety · U13, U14 · wszyscy U15.
 
 ### 5.4 Ścieżki krytyczne
 - U01 → U06 → U17 → U18
 - U03 → U08 → U08b → U16 (+ U04; P1 U19)
-- U05 → U07 → U09 → U09b (+ U09c; P0 U10, P2 U20). Najcięższa ścieżka: warto, żeby wzięły ją 2 osoby.
+- U06 → U07 → U09 → U09b (+ U09c; P0 U10, P2 U20). Najcięższa ścieżka: warto, żeby wzięły ją 2 osoby.
 - U02 → U11 → U12 → U13 (+ P0 U14)
 - wszyscy: U01b, U15
 
@@ -213,8 +212,9 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 
 ## 6. Kontrakt projektu (pracujemy pod to od pierwszej minuty)
 
-- **Nazwa robocza:** PIT STOP Lublin (warianty do decyzji w U06: „Przegląd 18+”, „Serwis Faceta”)
-- **Jedno zdanie:** patrz 4.4.
+- **Nazwa (U06):** PIT STOP Lublin. Odrzucone: „Przegląd 18+” (brzmi jak treści dla dorosłych), „Serwis Faceta” (mniej czytelne hasło).
+- **Kierunek (U06, 12.12):** aplikacja webowa „przegląd techniczny” + asystent Mechanik + terenowe PIT STOP-y.
+- **Jedno zdanie:** PIT STOP Lublin to darmowa aplikacja webowa dla mężczyzn 18–30 lat, która w 10 minut robi „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Docieramy z nią tam, gdzie oni są: na boisko, do pracy i na e-sport.
 - **Persona:** Kuba, 23 lata, magazyn na zmiany, liga amatorska, gry online (4.2).
 - **Ścieżka:** QR na boisku → aplikacja bez konta → przegląd 3 kontrolek → Mechanik + mapa Lublina → zrobił krok + przypomnienie (4.5).
 
@@ -223,7 +223,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 |---|---|
 | 1 | Tytuł + jedno zdanie |
 | 2 | Opis problemu: 3 liczby (po jednej na obszar) ze źródłem |
-| 3 | Grupa docelowa: persona Kuba + cytat z rozmowy + bariery |
+| 3 | Grupa docelowa: persona Kuba (przykład ilustracyjny) + 3 bariery ze źródłami + liczba z ankiety U19, jeśli jest |
 | 4 | Cel projektu: 1 cel główny + 3 cele szczegółowe (mierzalne) |
 | 5 | Opis rozwiązania: aplikacja PIT STOP, 3 moduły, Mechanik, mapa, przypomnienia + terenowe PIT STOP-y |
 | 6 | Jak to wygląda: **demo na żywo** (deska → moduł → wynik → Mechanik → mapa), zapas: zrzuty ekranu |
@@ -241,11 +241,11 @@ MASTER_PROMPT.md
 KARTA_PROJEKTU.md
 prezentacja/index.html, prezentacja/assets/, prezentacja/prezentacja.pdf
 makieta/               # 5 ekranów HTML + assets/
-makieta/index.html     # aplikacja webowa (responsywna), makieta/panel.html, makieta/dane/{miejsca,mechanik}.js
+makieta/index.html     # aplikacja webowa (responsywna), makieta/panel.html, makieta/dane/{moduly,miejsca,mechanik}.js
 docs/ZADANIA.md, ZALOZENIA.md, ZRODLA.md, ROZMOWY.md, PERSONA.md, MODULY.md, MECHANIK.md, PLAN.md, BUDZET.md, PITCH.md
 ```
 
-**Dane makiety offline:** dane miejsc i rozmów Mechanika trzymamy w plikach `.js` (`window.MIEJSCA = [...]`, `window.MECHANIK = {...}`), dołączanych przez `<script src>`. Pliki `.json` nie działają po dwukliku (przeglądarka blokuje ich wczytanie z dysku), a sala może nie mieć internetu.
+**Dane makiety offline:** treści modułów, dane miejsc i rozmowy Mechanika trzymamy w plikach `.js` (`window.MODULY = {...}`, `window.MIEJSCA = [...]`, `window.MECHANIK = {...}`), dołączanych przez `<script src>`. Pliki `.json` nie działają po dwukliku (przeglądarka blokuje ich wczytanie z dysku), a sala może nie mieć internetu.
 
 **Styl prezentacji (zmiany tylko po wspólnej decyzji):** 16:9 (1920×1080, skalowane), tło `#0F1720` (asfalt), akcent `#FF5A1F` (pomarańcz pit stopu), drugi akcent `#2BB673` (zielony „gotowe”), tekst `#F5F5F5`. Czcionka systemowa (`system-ui, "Segoe UI", Roboto, sans-serif`), żadnych CDN. Nagłówek min. 56 px, tekst min. 28 px, maks. 25 słów na slajd poza liczbami.
 
@@ -270,7 +270,7 @@ Najpierw wszystkie **★**: one dają kompletną, spójną prezentację z makiet
 
 ## 9. Zasady pracy z AI
 - **Używamy AI do:** szukania źródeł (z linkiem!), porządkowania notatek, szkiców tekstów slajdów i karty, wariantów nazw, HTML-a makiety i prezentacji, przygotowania pytań jury.
-- **Nie używamy AI do:** bycia źródłem liczby, nazwy programu, adresu lub telefonu; ostatecznych decyzji (podejmuje zespół); pisania cytatów „od grupy docelowej”.
+- **Nie używamy AI do:** bycia źródłem liczby, nazwy programu, adresu lub telefonu; ostatecznych decyzji (podejmuje zespół); pisania cytatów podawanych jako prawdziwe wypowiedzi grupy docelowej (cytat przykładowy wolno, tylko z podpisem „przykład ilustracyjny”).
 - **Sprawdzanie źródeł:** każde źródło klikamy ręcznie i sprawdzamy, czy liczba naprawdę tam jest, w jakim roku i dla jakiej grupy wiekowej. Wolimy GUS, NFZ, PZH-NIZP, KRN, KCPU, raporty Miasta. Artykuł prasowy tylko z odnośnikiem do danych.
 - **Asystent AI „Mechanik” w aplikacji: granice (wpisać do `docs/MECHANIK.md` i na slajd 5):**
   1. **Nawigator, nie lekarz.** Tłumaczy, uspokaja i wskazuje konkretne miejsce pomocy w Lublinie. Nie diagnozuje, nie dobiera leków ani dawek, nie ocenia objawów („to nic groźnego”).
@@ -291,7 +291,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 | Realność | ~1/6 | operator NGO + istniejące programy i partnerzy Miasta, pilotaż z budżetem i kosztem na użytkownika | U04, U11, U12 |
 | Innowacyjność | ~1/6 | nie kampania, tylko aplikacja-„przegląd techniczny” + asystent AI, który prowadzi od wyniku do konkretnego kroku w Lublinie + terenowe PIT STOP-y | U08b, U09, U09b, slajd 9 |
 | Wpływ społeczny | ~1/6 | zmiana zachowania: zrealizowany krok (wizyta, rozmowa, samobadanie) | U07, U13 |
-| Dostępność | ~1/6 | boiska, zakłady pracy, e-sport, godziny wieczorne/weekendy, bez rejestracji, darmowo | U05, U07, U19 |
+| Dostępność | ~1/6 | boiska, zakłady pracy, e-sport, godziny wieczorne/weekendy, bez rejestracji, darmowo | U07, U19 |
 | Mierzalność | ~1/6 | 4–5 wskaźników zbieranych anonimowo przez aplikację (ukończone moduły, kliknięcia „zadzwoń / umów”, przypomnienia, powroty po 1 i 3 mies.) + panel Miasta + ankieta po 3 mies. | U13, U09c |
 | Trwałość | ~1/6 | „zestaw PIT STOP” + ambasadorzy w klubach + coroczny wpis w program miejski | U14, slajd 9 |
 
@@ -301,7 +301,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 | Godzina | Stan, który ma być prawdziwy | Zadania |
 |---|---|---|
 | 9:30 | repo działa, każdy ma swój commit z avatarem, pytania do organizatorów zadane | U01, U01b |
-| 10:30 | kierunek zamrożony, mentor pytany; 5+ źródeł, rozmowy w toku, szkielet prezentacji na `main` | U02–U06 |
+| 10:30 | kierunek zamrożony; 5+ źródeł, szkielet prezentacji na `main` | U02–U06 |
 | 13:00 | persona, ścieżka, treści modułów, lista miejsc, plan realizacji gotowe; aplikacja w połowie | U07, U08, U11 |
 | 15:00 | aplikacja klikalna, czat Mechanika przechodzi 4 rozmowy, budżet i wskaźniki gotowe, slajdy w trakcie | U09, U09b, U12, U13 |
 | **16:00** | **kompletna prezentacja z makietą, wszystko spójne** | U15 |
@@ -332,7 +332,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 |---|---|---|---|---|
 | 0:00 | 1 | 15 s |     | Tytuł + zdanie: „PIT STOP: przegląd techniczny faceta. 10 minut, bez konta, z Mechanikiem, który mówi, co dalej – konkretnie w Lublinie.” |
 | 0:15 | 2 | 30 s |     | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
-| 0:45 | 3 | 25 s |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. Wie, że powinien się zbadać, ale nie pójdzie – bo to nie jest jego świat.” + cytat z rozmowy + 3 bariery |
+| 0:45 | 3 | 25 s |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. Wie, że powinien się zbadać, ale nie pójdzie – bo to nie jest jego świat.” (przykład ilustracyjny) + 3 bariery ze źródłami |
 | 1:10 | 4 | 15 s |     | Cel główny + 3 cele szczegółowe z liczbami (z U13) |
 | 1:25 | 5 | 30 s |     | Rozwiązanie: 3 moduły, Mechanik, mapa pomocy, przypomnienia. Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie, QR w ligach amatorskich |
 | 1:55 | 6 | 70 s |     | **Demo:** deska rozdzielcza → moduł Paliwo → żółta kontrolka → Mechanik „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. „W kryzysie Mechanik od razu daje telefon i człowieka.” |
@@ -342,7 +342,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 | 4:25 | 10 | 15 s |     | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby – prosto do jego telefonu.” Koniec: **4:40, zapas 20 s**. |
 
 **Pytania jury (3 min, czyli 3–5 pytań; odpowiedź maks. 30 s, kto odpowiada – ustalamy na próbie):**
-1. **Skąd wiecie, że z tego skorzystają?** Rozmowy (n=5) i ankieta (n=10). Bez konta, bez instalacji, w ich języku. Pierwsze wejście robią w terenie razem z kumplami.
+1. **Skąd wiecie, że z tego skorzystają?** Nie zgadujemy: bez konta, bez instalacji, w ich języku, a pierwsze wejście robią w terenie razem z kumplami. Pilotaż startuje od terenowych PIT STOP-ów i po 2 miesiącach liczniki pokazują, czy kanał działa. Jeśli zrobimy ankietę U19: „Na miejscu zapytaliśmy 10 mężczyzn – X z 10 przyszłoby” (ankieta własna, n=10). Nie mówimy o rozmowach – nie robiliśmy ich.
 2. **Ile kosztuje, kto płaci, kto utrzyma?** [kwota z U12]: [koszt jednorazowy] + [koszt roczny]. Właścicielem jest Miasto, finansowanie z programów profilaktyki `[DO SPRAWDZENIA]` + partnerzy.
 3. **Czy AI nie powie czegoś groźnego?** Mechanik nie diagnozuje i odpowiada tylko z bazy treści zatwierdzonej przez specjalistów. Sygnały kryzysu przerywają rozmowę i dają telefon i człowieka. Dziś pokazaliśmy prototyp ze scenariuszami.
 4. **Co z danymi?** Bez konta i nazwiska, wyniki zostają w jego przeglądarce. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA.
@@ -361,6 +361,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 - Commity od bota, od agenta pod jego tożsamością, `Co-Authored-By` z AI, „za kogoś”. Klucze i hasła w repo (repo jest publiczne).
 - Zewnętrzne skrypty i czcionki w prezentacji.
 - Prawdziwe dane osobowe, zdjęcia ludzi bez zgody, prawdziwe wyniki testów w makiecie.
+- Przykładowa persona, cytat albo liczba podane jako wynik rozmów czy badania (U05 wycofane: nie mówimy „rozmawialiśmy z…”, „n=5”).
 - Moralizowanie, straszenie, stereotyp „twardziela”, diagnozowanie w aplikacji.
 - Mapa Google/Leaflet z internetu w demo: używamy statycznego obrazka mapy z `makieta/assets/` (sala może nie mieć sieci).
 - Zmiana kierunku po 12:00, chyba że mentor wskaże poważny błąd.

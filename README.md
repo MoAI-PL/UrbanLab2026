@@ -2,7 +2,7 @@
 
 > **PIT STOP Lublin to darmowa aplikacja webowa dla mężczyzn 18–30 lat, która w 10 minut robi „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Docieramy z nią tam, gdzie oni są: na boisko, do pracy i na e-sport.**
 >
-> *Zdanie robocze z `MASTER_PROMPT.md` 4.4. Ostateczna wersja po zamrożeniu kierunku (U06, do 10:30).*
+> *Kierunek i zdanie przyjęte w U06 (12.12).*
 
 Projekt na ideathon **Urban Lab Challenge 2026** (Urban Lab Lublin, 12–14.12.2026).
 Temat: **edukacja zdrowotna młodych mężczyzn**. Obszary: profilaktyka uzależnień, zdrowie psychiczne, profilaktyka nowotworów.
@@ -47,12 +47,12 @@ README.md              # ten plik
 MASTER_PROMPT.md       # instrukcja dla zespołu i agentów (źródło prawdy)
 KARTA_PROJEKTU.md      # 1 strona A4
 prezentacja/           # index.html (10 slajdów), assets/, prezentacja.pdf
-makieta/               # aplikacja webowa: index.html, panel.html, assets/, dane/{miejsca,mechanik}.js (offline)
+makieta/               # aplikacja webowa: index.html, panel.html, assets/, dane/{moduly,miejsca,mechanik}.js (offline)
 docs/
   ZADANIA.md           # tablica zadań
   ZALOZENIA.md         # pytania do organizatorów i mentora, założenia, decyzje
   ZRODLA.md            # źródła i weryfikacja liczb (U03, U04, U16)
-  ROZMOWY.md           # rozmowy z grupą docelową (U05, U19)
+  ROZMOWY.md           # mini-ankieta na miejscu (U19); U05 wycofane
   PERSONA.md           # persona i ścieżka użytkownika (U07)
   MODULY.md            # treści modułów Głowa, Paliwo, Podwozie (U08)
   MECHANIK.md          # scenariusze i granice asystenta AI (U08b)

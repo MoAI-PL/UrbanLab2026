@@ -3,6 +3,8 @@
 Status: wolne / w toku / do przeglądu / gotowe. Biorąc zadanie: wpisz nick + „w toku” i od razu commit + push (to jedyna zmiana prosto na `main`).
 Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadanie kończy się commitem osoby, która je zrobiła.
 
+**Decyzja zespołu:** U05 (rozmowy) wycofane. Gdzie brakuje danych (persona, cytaty, dane panelu Miasta, wyniki przeglądu), używamy danych **przykładowych** i opisujemy je na slajdach i w makiecie jako „przykład ilustracyjny” / „dane przykładowe”. Liczby o rzeczywistości (slajd 2) nadal tylko ze źródeł.
+
 **Bez podziału na role:** każdy bierze to, co może zrobić. Decyzje (kierunek, nazwa, zmiany stylu) podejmujemy wspólnie.
 **Kolejność brania:** 1) dowolne wolne ★, którego zależności są gotowe → 2) P0 → 3) P1 → 4) P2.
 **Gałąź:** każde zadanie na **osobnej gałęzi** `uNN-krotka-nazwa` (np. `u03-zrodla`), na koniec PR do `main`. **Merge do `main` dopiero, gdy mamy pewność, że działa:** „działa” = otwiera się dwuklikiem offline, nic innego się nie zepsuło (prezentacja i makieta dalej działają), kryterium gotowości z tablicy spełnione, a druga osoba z zespołu to sprawdziła. Do tego czasu status „do przeglądu”, po merge'u „gotowe”. **Zasada 10 minut:** czekasz dłużej? Pracuj na atrapie albo weź inne zadanie.
@@ -13,17 +15,16 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U01b | Tożsamość w gicie + pierwszy commit (wpisanie się do tablicy przy pierwszym zadaniu) | U01 | wolne | | | |
 | ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | w toku | Kamson2077 | | Zrobione: szkielet `KARTA_PROJEKTU.md`. Zostało: `prezentacja/index.html` (10 slajdów) |
 | ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | gotowe | bartektymochowicz-collab | u03-zrodla | 9 źródeł w `docs/ZRODLA.md`, 3 liczby na slajd sprawdzone kliknięciem (P1, U1, N1). Pozostałe wiersze: kandydat. Otwarte: teza o braku bilansu zdrowia NFZ. Wypchnięte na main bez przeglądu drugiej osoby (decyzja autora). |
-| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |
-| ★U05 | 5 rozmów z mężczyznami 18–30 | — | wolne | | | |
-| ★U06 | Kierunek zamrożony, jedno zdanie, nazwa, mentor (do 10:30) | U03–U05 | wolne | | | |
-| ★U07 | Persona + ścieżka 5 kroków + bariery | U05, U06 | wolne | | | |
-| ★U08 | Treści 3 modułów (Głowa, Paliwo, Podwozie) + lista miejsc pomocy w Lublinie | U06 | wolne | | | |
-| ★U08b | Scenariusz Mechanika: 4–5 rozmów + granice asystenta | U08 | wolne | | | |
-| ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | wolne | | | |
-| ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | wolne | | | |
+| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | gotowe | Bianka | u04-co-robi-lublin | Sekcja 2 w `docs/ZRODLA.md`: 8 działań, luka, 3 źródła finansowania, 3 pytania do mentora (do przeniesienia do `ZALOZENIA.md`). Uwaga do tezy U03: NFZ ma od 5.05.2025 bilans „Moje Zdrowie” od 20 r.ż. (wiersz N1), więc teza „brak bilansu” wymaga przeformułowania. Wypchnięte bez przeglądu drugiej osoby (decyzja autorki). |
+| ★U06 | Kierunek zamrożony, jedno zdanie, nazwa (do 10:30) | U03, U04 | gotowe | bartektymochowicz-collab | main | Kierunek, nazwa i zdanie (`MASTER_PROMPT.md` 6), porównanie kierunków (`docs/ZALOZENIA.md`). Rozmowa z mentorem wykreślona; pytania M1–M11 zostają otwarte. |
+| ★U07 | Persona + ścieżka 5 kroków + bariery | U06 | gotowe | Bianka | u07-persona | `docs/PERSONA.md`: persona przykładowa (podpis „przykład ilustracyjny”), 3 bariery, ścieżka 5 kroków. Kierunek z U06 potwierdzony. |
+| ★U08 | Treści 3 modułów (Głowa, Paliwo, Podwozie) + lista miejsc pomocy w Lublinie | U06 | gotowe | Kamson2077 | u08-tresci-miejsca | `docs/MODULY.md`, `makieta/dane/moduly.js`, `miejsca.js`. Brzmienie pytań i progi robocze – do zatwierdzenia; miejsca i telefony do weryfikacji w U16 |
+| ★U08b | Scenariusz Mechanika: 4–5 rozmów + granice asystenta | U08 | gotowe | Kamson2077 | u08b-mechanik | `docs/MECHANIK.md` + `makieta/dane/mechanik.js`: 4 rozmowy + kryzysowa + odpowiedź zastępcza. Gałąź na bazie u08 |
+| ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | gotowe | Kamson2077 | u09-aplikacja | `makieta/index.html` + `assets/app.{css,js}`: deska, moduły, wynik, mapa, przypomnienia. Responsywna, offline. Gałąź na bazie u08b |
+| ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | gotowe | Kamson2077 | u09b-czat-mechanika | `makieta/assets/mechanik-chat.js`: 4 rozmowy + kryzysowa + odpowiedź zastępcza, efekt pisania, przyciski akcji, stała stopka. Gałąź na bazie u09 |
 | ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
-| U10 (P0) | 2 materiały kampanii | U06 | do przeglądu | bejcior | u10-materialy | Plakat namiotu, post i rolka 15 s w `makieta/assets/` (HTML + PNG), opis w `makieta/assets/KAMPANIA.md`. QR to atrapa. Teksty wg kierunku z 4.4 (U06 niezamrożone). Zostało: `plakat-namiot.png` na slajd 6 po U02 |
-| ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | wolne | | | |
+| U10 (P0) | 2 materiały kampanii | U06 | do przeglądu | bejcior | u10-materialy | Plakat namiotu, post i rolka 15 s w `makieta/assets/` (HTML + PNG), opis w `makieta/assets/KAMPANIA.md`. QR to atrapa. Teksty zgodne z U06 (nazwa PIT STOP Lublin). Zostało: `plakat-namiot.png` na slajd 6 po U02 |
+| ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | gotowe | bartektymochowicz-collab | main | `docs/PLAN.md` + wiersze w `KARTA_PROJEKTU.md`. Role i partnerzy to propozycje, nikt nie był pytany. |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | wolne | | | |
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
 | U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
