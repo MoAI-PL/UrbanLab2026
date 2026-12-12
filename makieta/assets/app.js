@@ -37,6 +37,7 @@
     link: '<svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M17 14v5H5V7h5"/></svg>',
     check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
     calendar: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
+    restart: '<svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4 4.5v4h4"/></svg>',
     chat: '<svg viewBox="0 0 24 24"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 17h-8l-5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 5 5z"/></svg>'
   };
 
@@ -136,7 +137,7 @@
 
   function renderDeska() {
     var c = count();
-    var startFrom = powered && prevCount !== null ? prevCount : c;
+    var startFrom = prevCount !== null ? prevCount : c;
     var next = ORDER.filter(function (k) { return !S.wyniki[k]; })[0];
     var cta = next
       ? '<a class="btn primary big" href="#modul/' + next + '">' + (c ? "Dalej: " + M[next].nazwa : "Zacznij przegląd – 10 min") + ICO.arrow + "</a>"
@@ -161,7 +162,8 @@
         "</div>" +
         '<div class="lamps">' + ORDER.map(lamp).join("") + "</div>" +
       "</section>" +
-      '<div class="start">' + cta + "<p>Za darmo. To nie diagnoza – to sygnał, czy warto coś sprawdzić.</p></div>" +
+      '<div class="start">' + cta + (c ? '<button type="button" class="btn big" data-restart>' + ICO.restart + "Nowy przegląd</button>" : "") +
+      "<p>Za darmo. To nie diagnoza – to sygnał, czy warto coś sprawdzić.</p></div>" +
       '<div class="below">' +
         '<section><div class="sec-title"><h2 class="h2">Książka serwisowa</h2><span class="label">zostaje w tej przeglądarce</span></div><div class="log">' + log + "</div></section>" +
         '<section class="mech-teaser"><div class="who"><span class="avatar">' + ICO.wrench + '</span><div><h2 class="h2">Mechanik</h2><span class="muted">asystent AI · odpowiada z bazy treści Miasta</span></div></div>' +
@@ -286,7 +288,8 @@
           (w.max ? '<p class="score num">Wynik: ' + w.score + " z " + w.max + " pkt · " + esc(m.narzedzie.split(" – ")[0]) + "</p>" : "") +
           '<div class="note">' + ICO.info + "<span><b>To nie diagnoza.</b> Kolor mówi tylko, czy warto coś sprawdzić. Diagnozę stawia lekarz albo psycholog.</span></div>" +
           '<div class="row"><a class="btn primary big" href="#mechanik/' + rozmowa + '">' + ICO.wrench + "Zapytaj Mechanika, co dalej</a>" +
-          '<a class="btn big" href="#mapa/' + k + '">' + ICO.pin + "Pomoc na mapie</a></div></div>" +
+          '<a class="btn big" href="#mapa/' + k + '">' + ICO.pin + "Pomoc na mapie</a></div>" +
+          '<p class="again"><button type="button" class="linklike" data-again="' + k + '">' + ICO.restart + "Zrób ten moduł jeszcze raz</button></p></div>" +
         "</section>" +
         "<aside>" + crisis + '<section class="next"><span class="label">Następny krok w Lublinie</span>' + next + "</section></aside>" +
       "</div>";
@@ -435,7 +438,7 @@
 
   /* ---------- zdarzenia ---------- */
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back]");
+    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again]");
     if (!t) return;
     if (t.hasAttribute("data-call")) { e.preventDefault(); openCall(t.getAttribute("data-call"), t.getAttribute("data-label")); return; }
     if (t.hasAttribute("data-back") && quiz && quiz.i > 0) { e.preventDefault(); quiz.i--; renderModul(quiz.modul); return; }
@@ -444,6 +447,8 @@
     if (t.hasAttribute("data-close")) { closeSheet(); return; }
     if (t.hasAttribute("data-callback")) { closeSheet(); toast("Prośba wysłana (prototyp). Konsultant oddzwoni w godzinach dyżuru."); return; }
     if (t.hasAttribute("data-reset")) { try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
+    if (t.hasAttribute("data-restart")) { prevCount = count(); S.wyniki = {}; save(); quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Kontrolki wyzerowane. Książka serwisowa zostaje."); go("deska"); return; }
+    if (t.hasAttribute("data-again")) { quiz = null; go("modul/" + t.getAttribute("data-again")); return; }
     if (t.hasAttribute("data-ans")) { answer(+t.getAttribute("data-ans")); return; }
     if (t.hasAttribute("data-pod")) { var r = M.podwozie.wyniki[t.getAttribute("data-pod")]; setWynik("podwozie", { kolor: r.kolor, tytul: r.tytul, opis: r.opis, score: 0, max: 0 }); return; }
     if (t.hasAttribute("data-pin")) { go("mapa/" + t.getAttribute("data-pin")); return; }
