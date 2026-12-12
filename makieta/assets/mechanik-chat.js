@@ -51,11 +51,8 @@
 
   function suggestions() {
     var esc = api.esc;
-    if (crisis) {
-      return '<div class="suggest crisis-suggest"><a class="btn call" href="tel:800702222" data-call="800 70 2222" data-label="Centrum Wsparcia, całą dobę">' + api.icons.phone + "800 70 2222</a>" +
-        '<a class="btn danger" href="tel:112" data-call="112" data-label="Numer alarmowy">' + api.icons.phone + "112</a>" +
-        '<button type="button" class="btn" data-human>' + api.icons.person + "Porozmawiaj z człowiekiem</button></div>";
-    }
+    /* w kryzysie nie podsuwamy innych tematów; telefony są w odpowiedzi i w stopce */
+    if (crisis) return "";
     var asked = history.filter(function (m) { return m.kto === "me"; }).map(function (m) { return m.tekst; });
     var list = MECH.rozmowy.filter(function (r) { return asked.indexOf(r.pytanie) < 0; });
     if (!list.length) return "";
