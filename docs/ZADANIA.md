@@ -24,7 +24,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | gotowe | Kamson2077 | u09b-czat-mechanika | `makieta/assets/mechanik-chat.js`: 4 rozmowy + kryzysowa + odpowiedź zastępcza, efekt pisania, przyciski akcji, stała stopka. Gałąź na bazie u09 |
 | ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
 | U10 (P0) | 2 materiały kampanii | U06 | w toku | bejcior | u10-materialy | Teksty zgodne z kierunkiem z 4.4 (U06 jeszcze niezamrożone) |
-| ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | wolne | | | |
+| ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | w toku | bartektymochowicz-collab | main | |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | wolne | | | |
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
 | U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
