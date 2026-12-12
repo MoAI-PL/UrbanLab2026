@@ -47,7 +47,8 @@ README.md              # ten plik
 MASTER_PROMPT.md       # instrukcja dla zespołu i agentów (źródło prawdy)
 KARTA_PROJEKTU.md      # 1 strona A4
 prezentacja/           # index.html (10 slajdów), assets/, prezentacja.pdf
-makieta/               # aplikacja webowa: index.html, panel.html, assets/, dane/{moduly,miejsca,mechanik}.js (offline)
+makieta/               # aplikacja webowa: index.html, panel.html, assets/ (w tym mapa-lublin.svg), dane/{moduly,miejsca,mechanik,mapa}.js (offline)
+narzedzia/             # mapa_osm.py – generuje mapę Lublina z OpenStreetMap
 docs/
   ZADANIA.md           # tablica zadań
   ZALOZENIA.md         # pytania do organizatorów i mentora, założenia, decyzje

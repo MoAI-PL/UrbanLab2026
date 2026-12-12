@@ -1,0 +1,13 @@
+[out:json][timeout:180];
+(
+ way["highway"~"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link)$"](51.180,22.450,51.300,22.680);
+ way["waterway"~"^(river|stream|canal)$"](51.180,22.450,51.300,22.680);
+ way["natural"="water"](51.180,22.450,51.300,22.680);
+ relation["natural"="water"](51.180,22.450,51.300,22.680);
+ way["leisure"~"^(park|garden)$"](51.180,22.450,51.300,22.680);
+ way["landuse"~"^(forest|grass|meadow|recreation_ground|cemetery)$"](51.180,22.450,51.300,22.680);
+ way["natural"="wood"](51.180,22.450,51.300,22.680);
+ way["railway"="rail"](51.180,22.450,51.300,22.680);
+ node["place"~"^(suburb|quarter|neighbourhood)$"](51.180,22.450,51.300,22.680);
+);
+out geom;
