@@ -1,6 +1,6 @@
 # Przewidywany efekt i mierzalność
 
-**Zadanie:** U13. Zależy od: U06 (kierunek; do zamrożenia pracujemy na kierunku z `MASTER_PROMPT.md` 4.4).
+**Zadanie:** U13. Zależy od: U06 (kierunek potwierdzony, `MASTER_PROMPT.md` 6). Liczba wyjazdów zgodna z `docs/PLAN.md` (U11).
 **Kryterium gotowości:** 4–5 wskaźników zbieranych anonimowo przez aplikację, cel na pilotaż, skąd dane, bez danych o zdrowiu. Lista w `KARTA_PROJEKTU.md` i treść na slajd 8 (oraz cele na slajd 4).
 
 > **Uwaga o liczbach:** cele poniżej to **cele pilotażu, które proponujemy Miastu** `[ZAŁOŻENIE]`, a nie prognoza ani wynik badania. Podstawa każdego celu jest wpisana obok. Po 2 miesiącach pilotażu cele weryfikujemy na prawdziwych licznikach.
