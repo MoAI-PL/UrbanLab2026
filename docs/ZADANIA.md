@@ -22,7 +22,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U08b | Scenariusz Mechanika: 4–5 rozmów + granice asystenta | U08 | gotowe | Kamson2077 | u08b-mechanik | `docs/MECHANIK.md` + `makieta/dane/mechanik.js`: 4 rozmowy + kryzysowa + odpowiedź zastępcza. Gałąź na bazie u08 |
 | ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | gotowe | Kamson2077 | u09-aplikacja | `makieta/index.html` + `assets/app.{css,js}`: deska, moduły, wynik, mapa, przypomnienia. Responsywna, offline. Gałąź na bazie u08b |
 | ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | gotowe | Kamson2077 | u09b-czat-mechanika | `makieta/assets/mechanik-chat.js`: 4 rozmowy + kryzysowa + odpowiedź zastępcza, efekt pisania, przyciski akcji, stała stopka. Gałąź na bazie u09 |
-| ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
+| ★U09c | Panel Miasta (dane przykładowe) | U13 | w toku | Kamson2077 | u09c-panel-miasta | |
 | U10 (P0) | 2 materiały kampanii | U06 | w toku | bejcior | u10-materialy | Teksty zgodne z kierunkiem z 4.4 (U06 jeszcze niezamrożone) |
 | ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | gotowe | bartektymochowicz-collab | main | `docs/PLAN.md` + wiersze w `KARTA_PROJEKTU.md`. Role i partnerzy to propozycje, nikt nie był pytany. |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | gotowe | Bianka | u12-budzet | `docs/BUDZET.md` + skrót w karcie. Kwoty to założenia zespołu (nie wyceny); liczba użytkowników (2 000) robocza do zastąpienia wartością z U13. |
