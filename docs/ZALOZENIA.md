@@ -1,0 +1,66 @@
+# Założenia, pytania i decyzje
+
+Każda niejasność trafia tutaj jako pytanie. Nie zgadujemy w ciszy (`MASTER_PROMPT.md`, zasada 8).
+Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzję wpisuje 🧭.
+
+## 1. Pytania do organizatorów (U01)
+
+| # | Pytanie | Odpowiedź | Kto / kiedy |
+|---|---|---|---|
+| O1 | Jakie są wagi kryteriów oceny (realność, innowacyjność, wpływ, dostępność, mierzalność, trwałość)? | | |
+| O2 | Jaki przedział wieku „młodych mężczyzn”? Czy włączamy uczniów 16–18? | | |
+| O3 | Format oddania materiałów: plik (PDF/PPTX/link)? Do kiedy? Gdzie? | | |
+| O4 | Czy wolno pracować w niedzielę 13.12? | | |
+| O5 | Jakie są zasady korzystania z AI przy tworzeniu projektu? | | |
+| O6 | Czy jest limit lub orientacyjna wielkość budżetu pilotażu? | | |
+| O7 | Kto zasiada w jury? | | |
+| O8 | Czy na sali prezentacji będzie internet i jaki sprzęt (HDMI, klikacz)? | | |
+
+## 2. Pytania do mentora (U06 i dalej)
+
+| # | Pytanie | Odpowiedź | Kto / kiedy |
+|---|---|---|---|
+| M1 | Czy Miasto może zlecić prowadzenie projektu NGO w otwartym konkursie ofert? | | |
+| M2 | Czy gminny program profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii może finansować moduł Paliwo i terenowe PIT STOP-y? | | |
+| M3 | Kto może być właścicielem aplikacji i administratorem danych (Wydział Zdrowia i Profilaktyki? jednostka miejska?)? | | |
+| M4 | Czy Miasto utrzyma aplikację po pilotażu i kto aktualizuje treści oraz mapę? | | |
+| M5 | Do jakich miejskich punktów możemy kierować (psychologiczne, uzależnienia, onkologia/urologia)? | | |
+| M6 | Czy przed wdrożeniem wymagana jest ocena skutków dla ochrony danych (DPIA)? Kto ją robi? | | |
+| M7 | Kto mógłby pełnić dyżur „porozmawiaj z człowiekiem” (NGO, poradnia, CIK)? | | |
+
+## 3. Założenia robocze
+
+Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
+
+| # | Założenie | Skąd | Status |
+|---|---|---|---|
+| Z1 | Wagi kryteriów są równe (ok. 1/6 każde) | `MASTER_PROMPT.md` 10 | `[ZAŁOŻENIE]` |
+| Z2 | Grupa docelowa: mężczyźni 18–30 lat w Lublinie | `MASTER_PROMPT.md` 4.2 | `[DO POTWIERDZENIA]` |
+| Z3 | Wystąpienie: 5 min + 3 min pytań jury | ustalone | potwierdzone |
+| Z4 | Projekt obejmuje wszystkie 3 obszary z kartki | ustalone | potwierdzone |
+| Z5 | Produkt: aplikacja webowa z asystentem AI; na pokazie asystent jest skryptowany | ustalone | potwierdzone |
+| Z6 | Aplikacja nie przechowuje wyników uczestników na serwerze | `MASTER_PROMPT.md` 2.7 | potwierdzone |
+
+## 4. Decyzje
+
+| Kiedy | Decyzja | Kto | Uzasadnienie |
+|---|---|---|---|
+| | Kierunek zamrożony (U06): | 🧭 | |
+| | Nazwa projektu: | 🧭 | |
+
+## 5. Kontrola końcowa (U18)
+
+Wynik polecenia (wklej tutaj):
+
+```
+git log --format='%an <%ae>' | sort | uniq -c
+```
+
+```
+[wynik]
+```
+
+- [ ] GitHub Pages działa w oknie incognito
+- [ ] Prezentacja działa offline na laptopie do prezentacji
+- [ ] `prezentacja/prezentacja.pdf` jest w repo i na pendrivie
+- [ ] W historii są tylko osoby z zespołu: zero kont botów, zero `Co-Authored-By` z AI

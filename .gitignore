@@ -1,0 +1,20 @@
+# system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# edytory i narzędzia lokalne
+.vscode/
+.idea/
+.impeccable/
+*.swp
+
+# sekrety – repo jest publiczne
+.env
+.env.*
+*.key
+
+# pliki robocze
+node_modules/
+*.tmp
+~$*
