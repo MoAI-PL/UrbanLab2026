@@ -3,42 +3,68 @@
 **Zadanie:** U11. Zależy od: U06.
 **Kryterium gotowości:** ten plik + skrót w `KARTA_PROJEKTU.md`.
 
+> To **propozycja zespołu**. Żadna instytucja z tej strony nie potwierdziła jeszcze udziału. Na slajdach mówimy „proponujemy”, a nie „robimy razem z…”.
+
+## Na slajd 7
+
+- **Właściciel:** Miasto (Wydział Zdrowia i Profilaktyki)
+- **Operator:** NGO z otwartego konkursu
+- **2027:** budowa → start i PIT STOP-y → Mechanik z AI → ocena
+
 ## Kto za co odpowiada
 
-| Rola | Kto | Status |
-|---|---|---|
-| Właściciel aplikacji i treści | Wydział Zdrowia i Profilaktyki UM Lublin? | `[DO SPRAWDZENIA u mentora]` |
-| Operator (teren, ambasadorzy, dyżury) | NGO wyłonione w otwartym konkursie ofert Miasta? | `[DO SPRAWDZENIA]` |
-| Wykonawca techniczny | zamówienie publiczne albo uczelnia (np. Politechnika Lubelska)? | `[DO SPRAWDZENIA]` |
-| Administrator danych (RODO) | | `[DO SPRAWDZENIA]` |
-| Dyżur „porozmawiaj z człowiekiem” | partner: NGO / poradnia / CIK? | `[DO SPRAWDZENIA]` |
+| Rola | Propozycja | Co robi | Status |
+|---|---|---|---|
+| Właściciel aplikacji i treści | Wydział Zdrowia i Profilaktyki UM Lublin | zatwierdza treści, pilnuje mapy, odbiera wyniki pilotażu | propozycja, `[DO SPRAWDZENIA]` |
+| Operator | NGO wyłonione w otwartym konkursie ofert Miasta | PIT STOP-y, ambasadorzy, kontakt z partnerami, aktualizacja mapy co kwartał | `[DO SPRAWDZENIA – tryb i termin konkursu]` |
+| Wykonawca techniczny | zamówienie Miasta albo uczelnia (np. Politechnika Lubelska) | buduje i utrzymuje aplikację | `[DO SPRAWDZENIA]` |
+| Weryfikacja treści | psycholog, specjalista uzależnień, urolog lub lekarz POZ | sprawdzają moduły i odpowiedzi Mechanika przed publikacją | `[DO SPRAWDZENIA – kto]` |
+| Administrator danych (RODO) | Miasto Lublin, operator jako podmiot przetwarzający | DPIA, informacja dla użytkownika | `[DO SPRAWDZENIA z prawnikiem]` |
+| Dyżur „porozmawiaj z człowiekiem” | operator razem z poradnią, w ogłoszonych godzinach | odpowiada użytkownikom; poza dyżurem aplikacja pokazuje telefony kryzysowe | `[DO SPRAWDZENIA – kto]` |
 
-## Partnerzy
+## Partnerzy (do zaproszenia)
 
 | Partner | Co wnosi | Status kontaktu |
 |---|---|---|
-| Kluby sportowe, ligi amatorskie | miejsce na PIT STOP-y, QR na koszulkach i bandach, ambasadorzy | |
-| Uczelnie | studenci, wydarzenia, ewentualnie wykonawca techniczny | |
-| Pracodawcy (zakłady, magazyny) | PIT STOP-y w pracy, czas na przegląd | |
-| Organizatorzy e-sportu | turnieje, kanały komunikacji | |
-| Poradnie i punkty pomocy | miejsca na mapie, dyżury | |
-| Klaster Lubelska Medycyna | `[DO SPRAWDZENIA]` | |
+| Kluby sportowe i ligi amatorskie | miejsce na PIT STOP, QR na koszulkach i bandach, ambasadorzy | nie pytani |
+| Uczelnie, w tym Politechnika Lubelska | wydarzenia, studenci, ewentualnie wykonawca | nie pytani |
+| Pracodawcy (zakłady, magazyny) | PIT STOP w pracy, czas na przegląd | nie pytani |
+| Organizatorzy e-sportu | turnieje, kanały komunikacji | nie pytani |
+| Poradnie i punkty pomocy z mapy (np. Centrum Interwencji Kryzysowej) | przyjmują skierowanych, dyżury | nie pytani |
+| [Klaster Lubelska Medycyna](https://medycyna.lublin.eu) (powstał z inicjatywy Miasta) | kontakt z uczelniami i placówkami medycznymi | nie pytani |
 
-## Harmonogram 2027 (kwartałami)
+## Harmonogram
 
-| Kwartał | Co | Rezultat |
-|---|---|---|
-| **Q1** | Budowa aplikacji webowej (wersja bez AI), baza treści i miejsc, DPIA, szkolenie ambasadorów | aplikacja gotowa do startu |
-| **Q2** | Start + terenowe PIT STOP-y (np. 10–12 wyjazdów) | pierwsze przeglądy |
-| **Q3** | Włączenie Mechanika z modelem AI ograniczonym do bazy treści | Mechanik w aplikacji |
-| **Q4** | Ewaluacja i decyzja o skalowaniu | raport + rekomendacja na 2028 |
+| Kiedy | Co | Rezultat | Warunek przejścia dalej |
+|---|---|---|---|
+| **Przed startem** (I 2027) | decyzja Miasta i pieniądze w budżecie; ogłoszenie konkursu na operatora; wybór wykonawcy | wiadomo kto i za ile | jest finansowanie |
+| **Q1** | budowa aplikacji (bez modelu AI, Mechanik odpowiada ze scenariuszy), treści i mapa, DPIA, szkolenie ambasadorów | aplikacja gotowa | treści zatwierdzone, DPIA zrobiona |
+| **Q2** | start aplikacji, pierwsze terenowe PIT STOP-y | pierwsze przeglądy | telefony kryzysowe i mapa sprawdzone |
+| **Q3** | PIT STOP-y; Mechanik z modelem AI ograniczonym do bazy treści | Mechanik z AI | testy bezpieczeństwa (w tym kryzysowe) zaliczone; inaczej zostaje wersja skryptowana |
+| **Q4** | ewaluacja, decyzja o skalowaniu | raport i rekomendacja na 2028 | — |
+
+Łącznie **10–12 terenowych PIT STOP-ów** w Q2–Q4 (założenie zespołu).
 
 ## Co jest pilotażem
 
--
+- **Kto:** mężczyźni 18–30 lat w Lublinie.
+- **Co:** aplikacja z 3 modułami, mapą i przypomnieniami oraz 10–12 PIT STOP-ów.
+- **Jak długo:** Q2–Q4 2027.
+- **Co sprawdzamy:** czy chłopaki kończą przegląd, czy robią następny krok i które miejsca działają (wskaźniki: U13).
+- **Czego pilotaż nie obejmuje:** kont użytkowników, przechowywania wyników, diagnozowania.
 
 ## Kamienie milowe i decyzje
 
 | Kiedy | Kamień milowy | Kto decyduje |
 |---|---|---|
-| | | |
+| I 2027 | finansowanie i tryb realizacji | Miasto |
+| koniec Q1 | odbiór aplikacji i treści | właściciel + weryfikatorzy |
+| koniec Q2 | czy kanały dotarcia działają; jeśli nie, zmiana miejsc | operator + właściciel |
+| Q3 | włączyć model AI albo zostać przy scenariuszach | właściciel |
+| Q4 | skalować, poprawić albo zakończyć | Miasto |
+
+## Ryzyka dla harmonogramu
+
+- **Pieniądze na 2027:** obecny gminny program profilaktyki uzależnień kończy się w 2026 (`ZRODLA.md` L1). Trzeba wpisać pilotaż do nowego programu lub innego źródła.
+- **Konkurs i zamówienie się przeciągną:** start przesuwa się na koniec Q2, a PIT STOP-y zagęszczamy w Q3.
+- **Partner odmówi:** dlatego mamy kilka miejsc dotarcia (sport, praca, uczelnie, e-sport).
