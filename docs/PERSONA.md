@@ -34,4 +34,4 @@
 | 2. Otwiera aplikację | Skanuje QR: bez instalacji, bez konta, bez nazwiska. Widzi deskę rozdzielczą z 3 kontrolkami. | | |
 | 3. Robi przegląd | Głowa, Paliwo, Podwozie, ok. 3 min na moduł. Kontrolka: zielona / żółta / czerwona. To nie diagnoza. | | |
 | 4. Pyta Mechanika | „Co mam z tym zrobić?” Dostaje 1–2 konkretne miejsca w Lublinie. W kryzysie: telefony i człowiek. | | |
-| 5. Robi to i wraca | Dzwoni lub się zapisuje, włącza przypomnienia. Wyniki zostają na jego telefonie. | | |
+| 5. Robi to i wraca | Dzwoni lub się zapisuje, włącza przypomnienia. Wyniki zostają w jego przeglądarce. | | |

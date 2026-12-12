@@ -83,7 +83,7 @@ Każdą tezę zamieniamy na `[ŹRÓDŁO: Px/Ux/Nx]` albo skreślamy.
 
 ---
 
-## 3. Miejsca pomocy i telefony (U08 → `makieta/dane/miejsca.json`)
+## 3. Miejsca pomocy i telefony (U08 → `makieta/dane/miejsca.js`)
 
 Kandydaci znalezieni na oficjalnych stronach 12.12.2026. **Do ręcznego sprawdzenia (U08, potem U16).**
 

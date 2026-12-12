@@ -8,17 +8,20 @@
 
 ## Scenariusz (wersja z `MASTER_PROMPT.md` 13; poprawiamy pod gotowe slajdy)
 
-| Czas | Kto | Slajd | Co mówimy / pokazujemy |
-|---|---|---|---|
-| 0:00 |     | 1 | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. U lekarza był ostatnio po L4. Kuba wie, że powinien się zbadać, ale nie pójdzie. Nie dlatego, że nie wie, tylko dlatego, że to nie jest jego świat.” + cytat z rozmowy |
-| 0:35 |     | 2 | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
-| 1:05 |     | 4 | Zdanie projektu: „PIT STOP: przegląd techniczny faceta w telefonie, w 10 minut, z Mechanikiem, który mówi, co dalej.” |
-| 1:20 |     | 6 | **Demo (70 s):** QR → deska rozdzielcza → moduł Paliwo → żółta kontrolka → Mechanik „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. „W kryzysie Mechanik od razu daje telefon i człowieka.” |
-| 2:30 |     | 5 | Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie; QR w ligach amatorskich |
-| 3:00 |     | 7 | Plan realizacji: właściciel, partnerzy, Q1–Q4 2027, budżet, koszt na użytkownika |
-| 3:40 |     | 8 | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu |
-| 4:10 |     | 9 | „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
-| 4:40 |     | 10 | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu.” Koniec przed czasem. |
+**Zasada:** pitch idzie **slajd po slajdzie, w kolejności organizatorów (1→10)**, bez cofania. Suma: 4:40, czyli 20 s zapasu do 5:00.
+
+| Czas | Slajd | Ile | Kto (ustalamy na próbie) | Co mówimy / pokazujemy |
+|---|---|---|---|---|
+| 0:00 | 1 | 15 s |     | Tytuł + zdanie: „PIT STOP: przegląd techniczny faceta. 10 minut, bez konta, z Mechanikiem, który mówi, co dalej – konkretnie w Lublinie.” |
+| 0:15 | 2 | 30 s |     | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
+| 0:45 | 3 | 25 s |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. Wie, że powinien się zbadać, ale nie pójdzie – bo to nie jest jego świat.” + cytat z rozmowy + 3 bariery |
+| 1:10 | 4 | 15 s |     | Cel główny + 3 cele szczegółowe z liczbami (z U13) |
+| 1:25 | 5 | 30 s |     | Rozwiązanie: 3 moduły, Mechanik, mapa pomocy, przypomnienia. Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie, QR w ligach amatorskich |
+| 1:55 | 6 | 70 s |     | **Demo:** deska rozdzielcza → moduł Paliwo → żółta kontrolka → Mechanik „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. „W kryzysie Mechanik od razu daje telefon i człowieka.” |
+| 3:05 | 7 | 30 s |     | Plan realizacji: właściciel, operator, partnerzy, Q1–Q4 2027, co jest pilotażem |
+| 3:35 | 8 | 30 s |     | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu; budżet: suma i koszt na użytkownika |
+| 4:05 | 9 | 20 s |     | „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
+| 4:25 | 10 | 15 s |     | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby – prosto do jego telefonu.” Koniec: **4:40, zapas 20 s**. |
 
 ## Próby na czas
 
@@ -34,8 +37,8 @@
 | 1 | Skąd wiecie, że z tego skorzystają? |     | Rozmowy (n=5) i ankieta (n=10). Bez konta, bez instalacji, w ich języku. Pierwsze wejście robią w terenie razem z kumplami. |
 | 2 | Ile kosztuje, kto płaci, kto utrzyma? |     | [kwota z U12]: [jednorazowo] + [rocznie]. Właścicielem jest Miasto, finansowanie z programów profilaktyki `[DO SPRAWDZENIA]` + partnerzy. |
 | 3 | Czy AI nie powie czegoś groźnego? |     | Mechanik nie diagnozuje i odpowiada tylko z bazy treści zatwierdzonej przez specjalistów. Sygnały kryzysu przerywają rozmowę i dają telefon i człowieka. Dziś pokazaliśmy prototyp ze scenariuszami. |
-| 4 | Co z danymi? |     | Bez konta i nazwiska, wyniki zostają na telefonie. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA. |
+| 4 | Co z danymi? |     | Bez konta i nazwiska, wyniki zostają w jego przeglądarce. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA. |
 | 5 | Czym to się różni od tego, co Miasto robi? |     | [z U04]: obecne działania informują. My prowadzimy od wyniku do konkretnego kroku i przypominamy. |
-| 6 | Jak zmierzycie efekt? |     | Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty, ankieta po 3 mies. |
+| 6 | Jak zmierzycie efekt? |     | Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty po 1 i 3 mies. (anonimowy identyfikator w przeglądarce, bez konta), ankieta po 3 mies. |
 | 7 | Co, jeśli nikt nie otworzy? |     | Wejście przez partnerów (kluby, pracodawcy, e-sport) i ambasadorów. Po 2 miesiącach patrzymy na liczniki i zmieniamy kanał. |
 | 8 | Kto to poprowadzi po hackathonie? |     | Wydział Zdrowia i Profilaktyki jako właściciel, NGO jako operator terenowy, a zespół wspiera pilotaż. |

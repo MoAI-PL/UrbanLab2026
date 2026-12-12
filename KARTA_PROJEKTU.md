@@ -14,7 +14,7 @@
 | **Partnerzy** | *(U11)* |
 | **Plan realizacji 2027** | Q1 budowa · Q2 start i PIT STOP-y · Q3 Mechanik z AI · Q4 ewaluacja *(U11)* |
 | **Budżet pilotażu** | *(U12: jednorazowo + rocznie, koszt na użytkownika)* |
-| **Wskaźniki i przewidywany efekt** | *(U13: 4–5 wskaźników zbieranych anonimowo, cel na pilotaż)* |
+| **Wskaźniki i przewidywany efekt** | *(U13: 4–5 wskaźników zbieranych anonimowo, w tym powroty po 1 i 3 mies.; cel na pilotaż)* |
 | **Innowacyjność** | Nie kampania, tylko „przegląd techniczny” w telefonie + asystent, który zamienia wynik w konkretny krok w Lublinie i przypomnienie. |
 | **Trwałość** | *(U14: aplikacja 24/7, roczny koszt utrzymania, kto aktualizuje mapę, PIT STOP-y w corocznym programie)* |
 | **Ryzyka** | *(U14: ryzyko → odpowiedź)* |

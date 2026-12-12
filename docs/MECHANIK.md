@@ -1,7 +1,7 @@
 # Asystent AI „Mechanik”: scenariusze i granice
 
 **Zadanie:** U08b. Zależy od: U08.
-**Kryterium gotowości:** ten plik + `makieta/dane/mechanik.json` (pytanie → odpowiedź → przyciski akcji). Każda odpowiedź kończy się konkretnym krokiem.
+**Kryterium gotowości:** ten plik + `makieta/dane/mechanik.js` (pytanie → odpowiedź → przyciski akcji). Każda odpowiedź kończy się konkretnym krokiem.
 
 ## Granice asystenta (`MASTER_PROMPT.md` 9; skrót idzie na slajd 5)
 
@@ -9,7 +9,7 @@
 2. **Odpowiada tylko z zatwierdzonej bazy wiedzy** (treści od Wydziału Zdrowia i Profilaktyki i źródła z `docs/ZRODLA.md`). Docelowo model językowy z wyszukiwaniem w tej bazie, nie wolna rozmowa.
 3. **Wykrywa sygnały kryzysu** (myśli samobójcze, przemoc, zagrożenie życia). Wtedy przerywa rozmowę, pokazuje telefony kryzysowe i 112 oraz przycisk „porozmawiaj z człowiekiem”.
 4. **Ludzka strona:** w godzinach pracy dyżurny konsultant z partnera (NGO, poradnia) `[DO SPRAWDZENIA – kto]`.
-5. **Dane:** bez konta i bez nazwiska. Rozmowy nie są zapisywane z danymi osobowymi. Wyniki testów zostają na telefonie. Przed wdrożeniem DPIA `[DO SPRAWDZENIA u mentora]`.
+5. **Dane:** bez konta i bez nazwiska. Rozmowy nie są zapisywane z danymi osobowymi. Wyniki testów zostają w przeglądarce użytkownika. Przed wdrożeniem DPIA `[DO SPRAWDZENIA u mentora]`.
 6. **Stała informacja w czacie:** „Jestem asystentem AI, nie lekarzem” + telefony kryzysowe.
 
 **Na pokazie** Mechanik jest skryptowany. Jeśli jury zapyta, mówimy wprost: „to prototyp ze scenariuszami; w pilotażu podłączamy model językowy ograniczony do zatwierdzonej bazy treści”.
@@ -58,10 +58,12 @@ Każda odpowiedź: prosty język, bez oceny objawów, **kończy się konkretnym 
 ### Pytanie spoza skryptu: odpowiedź zastępcza
 - **Odpowiedź:** grzeczna odmowa („nie mam sprawdzonej odpowiedzi”) + przekierowanie do mapy pomocy lub człowieka.
 
-## Format `makieta/dane/mechanik.json`
+## Format `makieta/dane/mechanik.js`
 
-```json
-{
+Plik `.js`, nie `.json`, żeby makieta działała offline po dwukliku.
+
+```js
+window.MECHANIK = {
   "powitanie": "",
   "rozmowy": [
     {
@@ -75,5 +77,5 @@ Każda odpowiedź: prosty język, bez oceny objawów, **kończy się konkretnym 
   ],
   "zastepcza": { "odpowiedz": [""], "akcje": [] },
   "stopka": "Jestem asystentem AI, nie lekarzem. W kryzysie: …"
-}
+};
 ```

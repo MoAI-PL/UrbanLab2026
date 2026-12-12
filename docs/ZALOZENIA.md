@@ -27,6 +27,7 @@ Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzje podejmujemy
 | M5 | Do jakich miejskich punktów możemy kierować (psychologiczne, uzależnienia, onkologia/urologia)? | | |
 | M6 | Czy przed wdrożeniem wymagana jest ocena skutków dla ochrony danych (DPIA)? Kto ją robi? | | |
 | M7 | Kto mógłby pełnić dyżur „porozmawiaj z człowiekiem” (NGO, poradnia, CIK)? | | |
+| M8 | Czy anonimowy identyfikator w przeglądarce (do liczenia powrotów, bez konta) jest w porządku z RODO? Co musi zawierać informacja dla użytkownika? | | |
 
 ## 3. Założenia robocze
 
@@ -40,6 +41,11 @@ Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
 | Z4 | Projekt obejmuje wszystkie 3 obszary z kartki | ustalone | potwierdzone |
 | Z5 | Produkt: aplikacja webowa z asystentem AI; na pokazie asystent jest skryptowany | ustalone | potwierdzone |
 | Z6 | Aplikacja nie przechowuje wyników uczestników na serwerze | `MASTER_PROMPT.md` 2.7 | potwierdzone |
+| Z7 | To aplikacja webowa (nie mobilna ze sklepu), responsywna: komputer i telefon. Demo na laptopie | decyzja zespołu 12.12 | potwierdzone |
+| Z8 | Dane makiety w plikach `.js` (nie `.json`), żeby działała offline po dwukliku | analiza 12.12 | potwierdzone |
+| Z9 | Pitch idzie slajd po slajdzie (1→10), 4:40 + 20 s zapasu | analiza 12.12 | `[ZAŁOŻENIE]` |
+| Z10 | Wskaźnik powrotów w pilotażu: po 1 i 3 mies.; po 12 mies. dopiero w 2028 | analiza 12.12 | `[ZAŁOŻENIE]` |
+| Z11 | Koszt liczymy na użytkownika (min. 1 ukończony moduł), nie na przegląd | analiza 12.12 | `[ZAŁOŻENIE]` |
 
 ## 4. Decyzje
 

@@ -83,11 +83,13 @@ Młodzi mężczyźni w Lublinie rzadziej niż kobiety korzystają z profilaktyki
 | NFZ/MZ prowadzą programy profilaktyczne, ale dla młodych mężczyzn nie ma dedykowanego bilansu zdrowia | `[DO SPRAWDZENIA]` |
 
 ### 4.4 Wybrany kierunek i jedno zdanie
-**Kierunek:** **aplikacja webowa PIT STOP** (otwiera się z linku lub QR, bez instalacji i bez zakładania konta) zbudowana jako „przegląd techniczny faceta”. Ma 3 moduły odpowiadające obszarom z kartki: **Głowa** (zdrowie psychiczne), **Paliwo** (używki), **Podwozie** (samobadanie i nowotwory). Do tego dochodzą:
+**Kierunek:** **aplikacja webowa PIT STOP** (otwiera się z linku lub QR w dowolnej przeglądarce – na telefonie i na komputerze – bez instalacji i bez zakładania konta) zbudowana jako „przegląd techniczny faceta”. Ma 3 moduły odpowiadające obszarom z kartki: **Głowa** (zdrowie psychiczne), **Paliwo** (używki), **Podwozie** (samobadanie i nowotwory). Do tego dochodzą:
 - **asystent AI „Mechanik”**: nawigator, który odpowiada na pytania i prowadzi do konkretnego miejsca pomocy w Lublinie. Nie diagnozuje (granice w sekcji 9);
 - **mapa pomocy w Lublinie**: darmowe badania, poradnie, telefony;
 - **przypomnienia**, np. „przegląd co 12 mies.”, „samobadanie raz w miesiącu”;
 - **panel dla Miasta** z zanonimizowanymi licznikami.
+
+**Forma:** to **aplikacja webowa, nie aplikacja mobilna ze sklepu**. Układ jest responsywny: na komputerze pełny ekran, na telefonie pojedyncza kolumna. Kuba zwykle wchodzi z telefonu (QR), demo dla jury pokazujemy na laptopie.
 
 **Dotarcie** (żeby to nie była „kolejna apka, której nikt nie pobierze”): terenowe **PIT STOP-y** na boiskach, w zakładach pracy, na uczelniach i turniejach e-sportowych. Tam chłopaki robią przegląd w aplikacji na własnym telefonie, a obok jest edukator lub psycholog. Kod QR jest na koszulkach i bandach w ligach amatorskich.
 
@@ -103,7 +105,7 @@ Młodzi mężczyźni w Lublinie rzadziej niż kobiety korzystają z profilaktyki
 
    Każda kontrolka zapala się na zielono, żółto lub czerwono. To **nie jest diagnoza**, tylko sygnał „warto sprawdzić”.
 4. **Pyta Mechanika i dostaje następny krok:** „Co mam z tym zrobić?”. Asystent AI odpowiada prostym językiem i pokazuje 1–2 konkretne miejsca na mapie Lublina: adres, godziny, czy jest za darmo, przycisk „zadzwoń / umów”. Przy sygnałach kryzysu od razu pokazuje telefony kryzysowe i przycisk „porozmawiaj z człowiekiem”.
-5. **Robi to i wraca:** dzwoni lub się zapisuje. Włącza przypomnienia (samobadanie co miesiąc, przegląd co 12 mies.). Przypomnienie wymaga tylko kontaktu i zgody, żadnych danych o zdrowiu. Wyniki zostają tylko na jego telefonie.
+5. **Robi to i wraca:** dzwoni lub się zapisuje. Włącza przypomnienia (samobadanie co miesiąc, przegląd co 12 mies.). Przypomnienie wymaga tylko kontaktu i zgody, żadnych danych o zdrowiu. Wyniki zostają tylko w jego przeglądarce, na jego urządzeniu.
 
 ### 4.6 Poza zakresem
 Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający backend i prawdziwy model AI na ideathonie (Mechanik jest skryptowany), badania laboratoryjne, konta użytkowników, przechowywanie wyników na serwerze, zmiany w NFZ i ustawach, grupy spoza 18–30 (poza wzmianką o rozszerzeniu).
@@ -112,7 +114,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 1. **Dostępność:** aplikacja w telefonie o 23:00, bez konta i bez wstydu, plus terenowe PIT STOP-y tam, gdzie oni są. Mówimy ich językiem: „przegląd techniczny”, nie „profilaktyka”.
 2. **Więcej niż kampania:** asystent AI zamienia wynik w **konkretny krok w Lublinie** i przypomnienie. Zmienia zachowanie, nie podaje informacji.
 3. **Realność dla Miasta:** składa się z tego, co Miasto już ma: programy profilaktyki, punkty pomocy, kluby sportowe, NGO, uczelnie `[DO SPRAWDZENIA – U04]`. Pilotaż mieści się w małym budżecie.
-4. **Mierzalność wbudowana:** liczba przeglądów, odsetek osób, które zrealizowały następny krok, powroty po roku.
+4. **Mierzalność wbudowana:** liczba przeglądów, odsetek osób, które zrealizowały następny krok, powroty po 1 i 3 mies. (powroty po 12 mies. mierzymy w 2028).
 5. **Trwałość:** aplikacja działa 24/7 po zakończeniu kampanii. Treści i mapę aktualizuje Wydział Zdrowia i Profilaktyki albo NGO-operator. Terenowe PIT STOP-y wchodzą do corocznego programu miejskiego.
 
 ---
@@ -143,8 +145,8 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 |---|---|---|---|---|
 | ★U03 | 6–9 wiarygodnych źródeł, **po 2–3 na obszar** (uzależnienia, psychika, nowotwory u młodych mężczyzn): link, rok, zdanie „co z tego wynika”. Dane dla Polski, jeśli są, dla Lublina/woj. lubelskiego | — (start teraz) | 1 h | `docs/ZRODLA.md`; 3 liczby oznaczone „na slajd”; tezy z 4.3 zamienione na `[ŹRÓDŁO]` albo skreślone; N |
 | ★U04 | Co już robi Lublin i inni (Wydział Zdrowia i Profilaktyki, punkty pomocy, gminny program profilaktyki uzależnień, NGO, kampanie typu Movember, programy NFZ) **+ z jakich pieniędzy Miasto mogłoby to finansować** | — (start teraz) | 45 min | tabela „działanie / kto / dla kogo / czego brakuje młodym mężczyznom” (min. 5 wierszy) + 3 pytania do mentora o finansowanie w `docs/ZRODLA.md`; N |
-| ★U08 | Zawartość 3 modułów aplikacji (Głowa, Paliwo, Podwozie) oparta na źródłach: pytania, narzędzie przesiewowe (nazwa, czy jest bezpłatne i zwalidowane po polsku), co oznacza kolor kontrolki, **lista 6–10 prawdziwych miejsc pomocy w Lublinie** do mapy (adres, godziny, czy za darmo, link), telefony kryzysowe sprawdzone na stronach oficjalnych | U06 (wcześniej: na kierunku z 4.4) | 1 h | `docs/MODULY.md` + `makieta/dane/miejsca.json`; każde miejsce i narzędzie ma źródło; N |
-| ★U08b | **Scenariusz Mechanika:** 4–5 skryptowanych rozmów do pokazu (np. „żółta kontrolka Paliwo, co dalej?”, „wyczułem guzek”, „od miesięcy nie mogę spać”, „nie chcę iść do lekarza”, **jedna rozmowa kryzysowa** → telefony + człowiek). Do tego granice asystenta: czego nie robi, kiedy przekazuje człowiekowi, dane | U08 (wcześniej: na 4.5) | 45 min | `docs/MECHANIK.md` + `makieta/dane/mechanik.json` (pytanie → odpowiedź → przyciski akcji); każda odpowiedź kończy się konkretnym krokiem; N |
+| ★U08 | Zawartość 3 modułów aplikacji (Głowa, Paliwo, Podwozie) oparta na źródłach: pytania, narzędzie przesiewowe (nazwa, czy jest bezpłatne i zwalidowane po polsku), co oznacza kolor kontrolki, **lista 6–10 prawdziwych miejsc pomocy w Lublinie** do mapy (adres, godziny, czy za darmo, link), telefony kryzysowe sprawdzone na stronach oficjalnych | U06 (wcześniej: na kierunku z 4.4) | 1 h | `docs/MODULY.md` + `makieta/dane/miejsca.js`; każde miejsce i narzędzie ma źródło; N |
+| ★U08b | **Scenariusz Mechanika:** 4–5 skryptowanych rozmów do pokazu (np. „żółta kontrolka Paliwo, co dalej?”, „wyczułem guzek”, „od miesięcy nie mogę spać”, „nie chcę iść do lekarza”, **jedna rozmowa kryzysowa** → telefony + człowiek). Do tego granice asystenta: czego nie robi, kiedy przekazuje człowiekowi, dane | U08 (wcześniej: na 4.5) | 45 min | `docs/MECHANIK.md` + `makieta/dane/mechanik.js` (pytanie → odpowiedź → przyciski akcji); każda odpowiedź kończy się konkretnym krokiem; N |
 
 **C. Grupa docelowa**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
@@ -160,8 +162,8 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 **E. Makieta i materiały**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
-| ★U09 | Klikalna aplikacja webowa w `makieta/` (aplikacja webowa w przeglądarce, czysty HTML/CSS/JS, bez frameworków z CDN): ① start: „deska rozdzielcza” z 3 kontrolkami → ② moduł z pytaniami (wystarczy 1 w pełni klikalny, np. Paliwo, reszta na atrapie) → ③ wynik: kolor kontrolki + „to nie diagnoza” → ④ **mapa pomocy w Lublinie** (statyczna mapa/obraz + lista z `miejsca.json`) → ⑤ przypomnienia (zgoda RODO) | U07 (wcześniej: teksty zastępcze z 4.5) | 1,5 h | działa offline po dwukliku, przejścia klikiem, podlinkowana ze slajdu 6; N |
-| ★U09b | **Czat Mechanika, który wygląda, że działa:** okno czatu w aplikacji. Podpowiedzi pytań do kliknięcia, odpowiedź pisana „na żywo” (efekt pisania + 1 s „Mechanik myśli…”), przyciski akcji (zadzwoń / pokaż na mapie / porozmawiaj z człowiekiem), stała stopka „Nie jestem lekarzem. W kryzysie: [telefony]”. Odpowiedzi z `mechanik.json`; na pytanie spoza skryptu grzeczna odpowiedź zastępcza + przekierowanie | U09 (ekran), U08b (wcześniej: 2 rozmowy zastępcze) | 1,5 h | 4–5 rozmów przechodzi bez błędu offline; rozmowa kryzysowa pokazuje telefony i człowieka; N |
+| ★U09 | Klikalna aplikacja webowa w `makieta/` (aplikacja webowa w przeglądarce, responsywna: komputer i telefon, czysty HTML/CSS/JS, bez frameworków z CDN): ① start: „deska rozdzielcza” z 3 kontrolkami → ② moduł z pytaniami (wystarczy 1 w pełni klikalny, np. Paliwo, reszta na atrapie) → ③ wynik: kolor kontrolki + „to nie diagnoza” → ④ **mapa pomocy w Lublinie** (statyczna mapa/obraz + lista z `miejsca.js`) → ⑤ przypomnienia (zgoda RODO) | U07 (wcześniej: teksty zastępcze z 4.5) | 1,5 h | działa offline po dwukliku, przejścia klikiem, podlinkowana ze slajdu 6; N |
+| ★U09b | **Czat Mechanika, który wygląda, że działa:** okno czatu w aplikacji. Podpowiedzi pytań do kliknięcia, odpowiedź pisana „na żywo” (efekt pisania + 1 s „Mechanik myśli…”), przyciski akcji (zadzwoń / pokaż na mapie / porozmawiaj z człowiekiem), stała stopka „Nie jestem lekarzem. W kryzysie: [telefony]”. Odpowiedzi z `mechanik.js`; na pytanie spoza skryptu grzeczna odpowiedź zastępcza + przekierowanie | U09 (ekran), U08b (wcześniej: 2 rozmowy zastępcze) | 1,5 h | 4–5 rozmów przechodzi bez błędu offline; rozmowa kryzysowa pokazuje telefony i człowieka; N |
 | ★U09c | Panel Miasta (1 ekran, desktop): zanonimizowane liczniki na danych fikcyjnych (przeglądy na moduł, kliknięcia „zadzwoń / umów”, aktywne przypomnienia, punkty terenowe), wyraźny napis „dane przykładowe” | U13 (wcześniej: wskaźniki z 5.2) | 40 min | ekran w `makieta/panel.html`, podlinkowany ze slajdu 8; N |
 | U10 (P0) | 2 materiały kampanii w języku grupy: plakat namiotu + post/rolka dla klubu sportowego; zero moralizowania, zero straszenia | U06 | 45 min | `makieta/assets/` (PNG/HTML) + 1 materiał na slajdzie 6; N |
 
@@ -169,8 +171,8 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
 | ★U11 | Plan realizacji: kto prowadzi (operator: NGO w otwartym konkursie Miasta? `[DO SPRAWDZENIA]`), partnerzy (kluby, ligi amatorskie, uczelnie, pracodawcy, poradnie, Klaster Lubelska Medycyna), właściciel aplikacji i treści (Wydział Zdrowia i Profilaktyki?), wykonawca techniczny (zamówienie lub uczelnia, np. Politechnika Lubelska `[DO SPRAWDZENIA]`), harmonogram 2027 kwartałami: Q1 budowa aplikacji (wersja bez AI), baza treści i miejsc, szkolenie ambasadorów; Q2 start + terenowe PIT STOP-y (np. 10–12 wyjazdów); Q3 włączenie Mechanika z modelem AI ograniczonym do bazy treści; Q4 ewaluacja i decyzja o skalowaniu | U06 | 45 min | `docs/PLAN.md` + skrót w `KARTA_PROJEKTU.md`; N |
-| ★U12 | Budżet pilotażu 2027: budowa aplikacji webowej, utrzymanie i hosting, koszt modelu AI (zapytania miesięcznie × stawka), przygotowanie i weryfikacja treści przez specjalistów, DPIA i obsługa prawna RODO, dyżury konsultanta „porozmawiaj z człowiekiem”, terenowe PIT STOP-y (namiot, modele do samobadania, edukator/psycholog za wyjazd), promocja w klubach, ewaluacja; każda pozycja: ilość × stawka + podstawa lub `[DO SPRAWDZENIA]` | U11 (wcześniej: lista pozycji) | 1 h | `docs/BUDZET.md` z sumą, podziałem na jednorazowe i roczne (trwałość!) i kosztem na 1 użytkownika; skrót w karcie; N |
-| ★U13 | Przewidywany efekt + mierzalność: 4–5 wskaźników zbieranych anonimowo przez aplikację (liczba ukończonych przeglądów na moduł; % użytkowników, którzy kliknęli „zadzwoń / umów / pokaż na mapie”; aktywne przypomnienia; powroty po 1 i 12 mies.; % zrealizowanych kroków z anonimowej ankiety w aplikacji po 3 mies.), cel na pilotaż, skąd dane, bez danych zdrowotnych | U06 | 40 min | lista w `KARTA_PROJEKTU.md` + slajd 8; każdy wskaźnik da się zmierzyć bez zbierania danych o zdrowiu; N |
+| ★U12 | Budżet pilotażu 2027: budowa aplikacji webowej, utrzymanie i hosting, koszt modelu AI (zapytania miesięcznie × stawka), przygotowanie i weryfikacja treści przez specjalistów, DPIA i obsługa prawna RODO, dyżury konsultanta „porozmawiaj z człowiekiem”, terenowe PIT STOP-y (namiot, modele do samobadania, edukator/psycholog za wyjazd), promocja w klubach, ewaluacja; każda pozycja: ilość × stawka + podstawa lub `[DO SPRAWDZENIA]` | U11 (wcześniej: lista pozycji) | 1 h | `docs/BUDZET.md` z sumą, podziałem na jednorazowe i roczne (trwałość!) i kosztem na 1 użytkownika (użytkownik = osoba, która ukończyła min. 1 moduł; liczona po anonimowym identyfikatorze, nie po liczbie przeglądów); skrót w karcie; N |
+| ★U13 | Przewidywany efekt + mierzalność: 4–5 wskaźników zbieranych anonimowo przez aplikację (liczba ukończonych przeglądów na moduł; % użytkowników, którzy kliknęli „zadzwoń / umów / pokaż na mapie”; aktywne przypomnienia; powroty po 1 i 3 mies. (po 12 mies. dopiero w 2028, bo pilotaż trwa od Q2 do Q4);  % zrealizowanych kroków z anonimowej ankiety w aplikacji po 3 mies.), cel na pilotaż, skąd dane, bez danych zdrowotnych. **Powroty liczymy bez konta:** losowy, anonimowy identyfikator zapisany tylko w przeglądarce, bez powiązania z osobą, do skasowania jednym kliknięciem `[DO SPRAWDZENIA w DPIA]` | U06 | 40 min | lista w `KARTA_PROJEKTU.md` + slajd 8; każdy wskaźnik da się zmierzyć bez zbierania danych o zdrowiu; N |
 | U14 (P0) | Ryzyka (nikt nie otworzy aplikacji, AI powie coś szkodliwego, kryzys psychiczny w czacie, RODO, brak właściciela aplikacji, przestarzałe dane na mapie) z odpowiedziami + trwałość (aplikacja działa 24/7, roczny koszt utrzymania, kto aktualizuje mapę, terenowe PIT STOP-y w corocznym programie) + uzupełnienie całej `KARTA_PROJEKTU.md` (1 strona A4) | U11–U13 | 40 min | karta kompletna, mieści się na A4; N |
 
 **G. Prezentacja i pitch**
@@ -225,7 +227,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 | 5 | Opis rozwiązania: aplikacja PIT STOP, 3 moduły, Mechanik, mapa, przypomnienia + terenowe PIT STOP-y |
 | 6 | Jak to wygląda: **demo na żywo** (deska → moduł → wynik → Mechanik → mapa), zapas: zrzuty ekranu |
 | 7 | Plan realizacji: operator, partnerzy, harmonogram 2027, pilotaż |
-| 8 | Przewidywany efekt i jak go zmierzymy + budżet (suma, koszt na przegląd) |
+| 8 | Przewidywany efekt i jak go zmierzymy + budżet (suma, koszt na użytkownika) |
 | 9 | Dlaczego innowacyjny + trwałość (więcej niż kampania; zestaw PIT STOP) |
 | 10 | Zdanie na koniec, zespół, podziękowanie |
 
@@ -238,9 +240,11 @@ MASTER_PROMPT.md
 KARTA_PROJEKTU.md
 prezentacja/index.html, prezentacja/assets/, prezentacja/prezentacja.pdf
 makieta/               # 5 ekranów HTML + assets/
-makieta/index.html     # aplikacja (widok telefonu), makieta/panel.html, makieta/dane/{miejsca,mechanik}.json
+makieta/index.html     # aplikacja webowa (responsywna), makieta/panel.html, makieta/dane/{miejsca,mechanik}.js
 docs/ZADANIA.md, ZALOZENIA.md, ZRODLA.md, ROZMOWY.md, PERSONA.md, MODULY.md, MECHANIK.md, PLAN.md, BUDZET.md, PITCH.md
 ```
+
+**Dane makiety offline:** dane miejsc i rozmów Mechanika trzymamy w plikach `.js` (`window.MIEJSCA = [...]`, `window.MECHANIK = {...}`), dołączanych przez `<script src>`. Pliki `.json` nie działają po dwukliku (przeglądarka blokuje ich wczytanie z dysku), a sala może nie mieć internetu.
 
 **Styl prezentacji (zmiany tylko po wspólnej decyzji):** 16:9 (1920×1080, skalowane), tło `#0F1720` (asfalt), akcent `#FF5A1F` (pomarańcz pit stopu), drugi akcent `#2BB673` (zielony „gotowe”), tekst `#F5F5F5`. Czcionka systemowa (`system-ui, "Segoe UI", Roboto, sans-serif`), żadnych CDN. Nagłówek min. 56 px, tekst min. 28 px, maks. 25 słów na slajd poza liczbami.
 
@@ -272,9 +276,9 @@ Najpierw wszystkie **★**: one dają kompletną, spójną prezentację z makiet
   2. **Odpowiada tylko z zatwierdzonej bazy wiedzy** (treści od Wydziału Zdrowia i Profilaktyki i źródła z `docs/ZRODLA.md`). Docelowo jest to model językowy z wyszukiwaniem w tej bazie, nie wolna rozmowa.
   3. **Wykrywa sygnały kryzysu** (myśli samobójcze, przemoc, zagrożenie życia). Wtedy przerywa rozmowę, pokazuje telefony kryzysowe i 112 oraz przycisk „porozmawiaj z człowiekiem”.
   4. **Ludzka strona:** w godzinach pracy dyżurny konsultant z partnera (NGO, poradnia) `[DO SPRAWDZENIA – kto]`.
-  5. **Dane:** bez konta i bez nazwiska. Rozmowy nie są zapisywane z danymi osobowymi. Wyniki testów zostają na telefonie. Przed wdrożeniem robimy ocenę skutków dla ochrony danych (DPIA) `[DO SPRAWDZENIA u mentora]`.
+  5. **Dane:** bez konta i bez nazwiska. Rozmowy nie są zapisywane z danymi osobowymi. Wyniki testów zostają w przeglądarce użytkownika. Przed wdrożeniem robimy ocenę skutków dla ochrony danych (DPIA) `[DO SPRAWDZENIA u mentora]`.
   6. **Stała informacja w czacie:** „Jestem asystentem AI, nie lekarzem” + telefony kryzysowe.
-- **Na pokazie** Mechanik jest **skryptowany** (`mechanik.json`). Jeśli jury zapyta, mówimy wprost: „to prototyp ze scenariuszami; w pilotażu podłączamy model językowy ograniczony do zatwierdzonej bazy treści”. Nie udajemy przed jury, że prototyp to działający model.
+- **Na pokazie** Mechanik jest **skryptowany** (`mechanik.js`). Jeśli jury zapyta, mówimy wprost: „to prototyp ze scenariuszami; w pilotażu podłączamy model językowy ograniczony do zatwierdzonej bazy treści”. Nie udajemy przed jury, że prototyp to działający model.
 
 ---
 
@@ -283,11 +287,11 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 
 | Kryterium | Waga | Jak zdobywamy | Zadania |
 |---|---|---|---|
-| Realność | ~1/6 | operator NGO + istniejące programy i partnerzy Miasta, pilotaż z budżetem i kosztem na przegląd | U04, U11, U12 |
+| Realność | ~1/6 | operator NGO + istniejące programy i partnerzy Miasta, pilotaż z budżetem i kosztem na użytkownika | U04, U11, U12 |
 | Innowacyjność | ~1/6 | nie kampania, tylko aplikacja-„przegląd techniczny” + asystent AI, który prowadzi od wyniku do konkretnego kroku w Lublinie + terenowe PIT STOP-y | U08b, U09, U09b, slajd 9 |
 | Wpływ społeczny | ~1/6 | zmiana zachowania: zrealizowany krok (wizyta, rozmowa, samobadanie) | U07, U13 |
 | Dostępność | ~1/6 | boiska, zakłady pracy, e-sport, godziny wieczorne/weekendy, bez rejestracji, darmowo | U05, U07, U19 |
-| Mierzalność | ~1/6 | 4–5 wskaźników zbieranych anonimowo przez aplikację (ukończone moduły, kliknięcia „zadzwoń / umów”, przypomnienia, powroty) + panel Miasta + ankieta po 3 mies. | U13, U09c |
+| Mierzalność | ~1/6 | 4–5 wskaźników zbieranych anonimowo przez aplikację (ukończone moduły, kliknięcia „zadzwoń / umów”, przypomnienia, powroty po 1 i 3 mies.) + panel Miasta + ankieta po 3 mies. | U13, U09c |
 | Trwałość | ~1/6 | „zestaw PIT STOP” + ambasadorzy w klubach + coroczny wpis w program miejski | U14, slajd 9 |
 
 ---
@@ -321,25 +325,28 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 ---
 
 ## 13. Scenariusz pitchu (5 min + 3 min pytań)
-| Czas | Kto (ustalamy na próbie) | Co mówimy / pokazujemy |
-|---|---|---|
-| 0:00 |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. U lekarza był ostatnio po L4. Kuba wie, że powinien się zbadać, ale nie pójdzie. Nie dlatego, że nie wie, tylko dlatego, że to nie jest jego świat.” + cytat z rozmowy |
-| 0:35 |     | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
-| 1:05 |     | Zdanie projektu: „PIT STOP: przegląd techniczny faceta w telefonie, w 10 minut, z Mechanikiem, który mówi, co dalej.” |
-| 1:20 |     | **Demo (70 s):** QR → deska rozdzielcza → moduł Paliwo → żółta kontrolka → pytanie do Mechanika „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. Jedno zdanie: „W kryzysie Mechanik od razu daje telefon i człowieka.” |
-| 2:30 |     | Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie; QR w ligach amatorskich |
-| 3:00 |     | Plan realizacji: właściciel, partnerzy, Q1–Q4 2027, budżet, koszt na użytkownika |
-| 3:40 |     | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu |
-| 4:10 |     | Innowacyjność i trwałość: „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
-| 4:40 |     | Zdanie na koniec: „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu.” Koniec przed czasem. |
+**Zasada:** pitch idzie **slajd po slajdzie, w kolejności organizatorów (1→10)**, bez cofania. Suma: 4:40, czyli 20 s zapasu do 5:00.
+
+| Czas | Slajd | Ile | Kto (ustalamy na próbie) | Co mówimy / pokazujemy |
+|---|---|---|---|---|
+| 0:00 | 1 | 15 s |     | Tytuł + zdanie: „PIT STOP: przegląd techniczny faceta. 10 minut, bez konta, z Mechanikiem, który mówi, co dalej – konkretnie w Lublinie.” |
+| 0:15 | 2 | 30 s |     | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
+| 0:45 | 3 | 25 s |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. Wie, że powinien się zbadać, ale nie pójdzie – bo to nie jest jego świat.” + cytat z rozmowy + 3 bariery |
+| 1:10 | 4 | 15 s |     | Cel główny + 3 cele szczegółowe z liczbami (z U13) |
+| 1:25 | 5 | 30 s |     | Rozwiązanie: 3 moduły, Mechanik, mapa pomocy, przypomnienia. Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie, QR w ligach amatorskich |
+| 1:55 | 6 | 70 s |     | **Demo:** deska rozdzielcza → moduł Paliwo → żółta kontrolka → Mechanik „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. „W kryzysie Mechanik od razu daje telefon i człowieka.” |
+| 3:05 | 7 | 30 s |     | Plan realizacji: właściciel, operator, partnerzy, Q1–Q4 2027, co jest pilotażem |
+| 3:35 | 8 | 30 s |     | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu; budżet: suma i koszt na użytkownika |
+| 4:05 | 9 | 20 s |     | „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
+| 4:25 | 10 | 15 s |     | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby – prosto do jego telefonu.” Koniec: **4:40, zapas 20 s**. |
 
 **Pytania jury (3 min, czyli 3–5 pytań; odpowiedź maks. 30 s, kto odpowiada – ustalamy na próbie):**
 1. **Skąd wiecie, że z tego skorzystają?** Rozmowy (n=5) i ankieta (n=10). Bez konta, bez instalacji, w ich języku. Pierwsze wejście robią w terenie razem z kumplami.
 2. **Ile kosztuje, kto płaci, kto utrzyma?** [kwota z U12]: [koszt jednorazowy] + [koszt roczny]. Właścicielem jest Miasto, finansowanie z programów profilaktyki `[DO SPRAWDZENIA]` + partnerzy.
 3. **Czy AI nie powie czegoś groźnego?** Mechanik nie diagnozuje i odpowiada tylko z bazy treści zatwierdzonej przez specjalistów. Sygnały kryzysu przerywają rozmowę i dają telefon i człowieka. Dziś pokazaliśmy prototyp ze scenariuszami.
-4. **Co z danymi?** Bez konta i nazwiska, wyniki zostają na telefonie. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA.
+4. **Co z danymi?** Bez konta i nazwiska, wyniki zostają w jego przeglądarce. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA.
 5. **Czym to się różni od tego, co Miasto robi?** [z U04]: obecne działania informują. My prowadzimy od wyniku do konkretnego kroku i przypominamy.
-6. **Jak zmierzycie efekt?** Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty, ankieta po 3 mies.
+6. **Jak zmierzycie efekt?** Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty po 1 i 3 mies. (anonimowy identyfikator w przeglądarce, bez konta), ankieta po 3 mies.
 7. **Co, jeśli nikt nie otworzy?** Wejście przez partnerów (kluby, pracodawcy, e-sport) i ambasadorów. Po 2 miesiącach patrzymy na liczniki i zmieniamy kanał.
 8. **Kto to poprowadzi po hackathonie?** Wydział Zdrowia i Profilaktyki jako właściciel, NGO jako operator terenowy, a zespół wspiera pilotaż.
 

@@ -3,6 +3,8 @@
 **Zadanie:** U12. Zależy od: U11.
 **Kryterium gotowości:** ten plik z sumą, podziałem na koszty jednorazowe i roczne (trwałość!) oraz kosztem na 1 użytkownika; skrót w `KARTA_PROJEKTU.md`.
 
+**Miara:** koszt liczymy **na użytkownika** = osobę, która ukończyła min. 1 moduł (liczona po anonimowym identyfikatorze w przeglądarce), a nie na przegląd. Tej samej miary używamy na slajdzie 8, w karcie i w pitchu.
+
 **Zasada:** każda pozycja to `ilość × stawka` + podstawa (oferta, cennik, stawka rynkowa ze źródłem) albo `[DO SPRAWDZENIA]`.
 
 ## A. Koszty jednorazowe
@@ -36,7 +38,7 @@
 |---|---|
 | Pilotaż 2027 (A + B) | |
 | Kolejne lata (tylko B) | |
-| Zakładana liczba użytkowników w pilotażu (z U13) | |
+| Zakładana liczba użytkowników w pilotażu (z U13; użytkownik = min. 1 ukończony moduł) | |
 | **Koszt na 1 użytkownika w pilotażu** | |
 | **Koszt na 1 użytkownika w kolejnych latach** | |
 

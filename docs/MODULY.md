@@ -1,13 +1,13 @@
 # Treści modułów aplikacji
 
 **Zadanie:** U08. Zależy od: U06 (wcześniej: kierunek z `MASTER_PROMPT.md` 4.4).
-**Kryterium gotowości:** ten plik + `makieta/dane/miejsca.json`; każde miejsce i narzędzie ma źródło w `docs/ZRODLA.md`.
+**Kryterium gotowości:** ten plik + `makieta/dane/miejsca.js`; każde miejsce i narzędzie ma źródło w `docs/ZRODLA.md`.
 
 **Zasady:**
 - Moduły **nie diagnozują**. Kolor kontrolki to sygnał „warto sprawdzić”.
 - Narzędzia przesiewowe tylko bezpłatne i (jeśli to możliwe) zwalidowane po polsku.
 - Język bez moralizowania i straszenia. Ton konkretny, sportowy, z humorem.
-- Wyniki zostają na telefonie użytkownika.
+- Wyniki zostają w przeglądarce użytkownika (nic nie idzie na serwer).
 
 ---
 
@@ -57,10 +57,10 @@
 
 ## Miejsca pomocy do mapy (6–10)
 
-Kandydaci w `docs/ZRODLA.md`, sekcja 3. Po sprawdzeniu przenosimy je do `makieta/dane/miejsca.json`:
+Kandydaci w `docs/ZRODLA.md`, sekcja 3. Po sprawdzeniu przenosimy je do `makieta/dane/miejsca.js` (plik `.js`, nie `.json`, żeby makieta działała offline po dwukliku):
 
-```json
-[
+```js
+window.MIEJSCA = [
   {
     "id": "krotki-identyfikator",
     "modul": ["glowa" | "paliwo" | "podwozie"],
@@ -73,7 +73,7 @@ Kandydaci w `docs/ZRODLA.md`, sekcja 3. Po sprawdzeniu przenosimy je do `makieta
     "link": "oficjalna strona – źródło",
     "sprawdzone": "RRRR-MM-DD, nick"
   }
-]
+];
 ```
 
 ## Telefony kryzysowe
