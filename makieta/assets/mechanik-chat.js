@@ -20,7 +20,9 @@
     var best = null, bestN = 0;
     MECH.rozmowy.forEach(function (r) {
       if (r.kryzys) return;
-      var n = r.slowa.filter(function (w) { return t.indexOf(norm(w)) >= 0; }).length;
+      /* liczymy unikalne słowa po normalizacji: „boję” i „boje” to jedno trafienie, nie dwa */
+      var seen = {}, n = 0;
+      r.slowa.forEach(function (w) { var k = norm(w); if (!seen[k] && t.indexOf(k) >= 0) { seen[k] = 1; n++; } });
       if (n > bestN) { best = r; bestN = n; }
     });
     return best || { id: "zastepcza", odpowiedz: MECH.zastepcza.odpowiedz, akcje: MECH.zastepcza.akcje };
