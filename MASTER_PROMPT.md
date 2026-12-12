@@ -138,7 +138,6 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
 | ★U01 | Publiczne repo, struktura z sekcji 6, `docs/ZADANIA.md` z tego pliku, zaproszenie zespołu; pytania z sekcji 3 („Nadal nieznane”) zadane organizatorom | — | 20 min | wszyscy sklonowali; odpowiedzi w `docs/ZALOZENIA.md`; N |
-| ★U01b | `git config user.name/email` = własne dane, `gh auth login`, wyłączone dopisywanie współautora AI; pierwszy commit: wpisanie swojego nicku przy pierwszym zadaniu w `docs/ZADANIA.md` | U01 | 10 min | na github.com avatar właściwej osoby, nie bota; N |
 | ★U02 | Szkielet `prezentacja/index.html`: 10 slajdów z nagłówkami z sekcji 6, strzałki, pełny ekran, styl z sekcji 6, czcionki systemowe/lokalne, `<!-- SLAJD n: właściciel -->`; `KARTA_PROJEKTU.md` na nagłówkach | — (lokalnie, push po U01) | 45 min | otwiera się dwuklikiem offline; N |
 
 **B. Wiedza i źródła**
@@ -196,7 +195,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 - **9:05–10:00, bez czekania:**
   - **U03** (źródła), potem **U04**;
   - **U02** (szkielet prezentacji i karty), pytania do organizatorów zaniesione;
-  - **U01**, każdy **U01b**, potem przygotowanie U06.
+  - **U01**, potem przygotowanie U06.
 - **10:00–10:30:** **U06**: kierunek na podstawie U03–U04, zamrożenie.
 - **10:30–13:00:** U08 → U08b · U07 → U09 · U11 → U12 · U13.
 - **13:00–16:00:** U09b (czat Mechanika) → U09c · treści makiety · U13, U14 · wszyscy U15.
@@ -206,7 +205,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 - U03 → U08 → U08b → U16 (+ U04; P1 U19)
 - U06 → U07 → U09 → U09b (+ U09c; P0 U10, P2 U20). Najcięższa ścieżka: warto, żeby wzięły ją 2 osoby.
 - U02 → U11 → U12 → U13 (+ P0 U14)
-- wszyscy: U01b, U15
+- wszyscy: U15
 
 ---
 
@@ -300,7 +299,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 ## 11. Harmonogram dnia
 | Godzina | Stan, który ma być prawdziwy | Zadania |
 |---|---|---|
-| 9:30 | repo działa, każdy ma swój commit z avatarem, pytania do organizatorów zadane | U01, U01b |
+| 9:30 | repo działa, każdy ma swój commit z avatarem, pytania do organizatorów zadane | U01 |
 | 10:30 | kierunek zamrożony; 5+ źródeł, szkielet prezentacji na `main` | U02–U06 |
 | 13:00 | persona, ścieżka, treści modułów, lista miejsc, plan realizacji gotowe; aplikacja w połowie | U07, U08, U11 |
 | 15:00 | aplikacja klikalna, czat Mechanika przechodzi 4 rozmowy, budżet i wskaźniki gotowe, slajdy w trakcie | U09, U09b, U12, U13 |
@@ -371,7 +370,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 
 ## 15. Twój pierwszy krok (dla asystenta)
 1. Potwierdź zadanie, streść je w 3–5 punktach, podaj kryterium gotowości z tabeli.
-2. Sprawdź `git config user.name` i `git config user.email`: muszą być danymi tej osoby. Jeśli nie są, **zatrzymaj się** i pomóż je ustawić (U01b).
+2. Sprawdź `git config user.name` i `git config user.email`: muszą być danymi tej osoby. Jeśli nie są, **zatrzymaj się** i pomóż je ustawić.
 3. Pomóż oznaczyć zadanie „w toku” w `docs/ZADANIA.md`. **Osoba sama** commituje i wypycha.
 4. Utwórz gałąź `uNN-krotka-nazwa` od aktualnego `main` (`git switch main`, `git pull`, `git switch -c uNN-…`). Cała praca nad zadaniem idzie na tę gałąź, nie na `main`.
 5. Pracuj małymi krokami: wynik → commit **wykonany przez osobę, pod jej nazwiskiem, bez dopisków AI** → 2–3 zdania wyjaśnienia „co powstało i jak to powiedzieć jury”.
