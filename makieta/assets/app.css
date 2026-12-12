@@ -217,6 +217,7 @@ svg{flex:none}
 .crisis{border-radius:22px;padding:22px;margin-bottom:18px;background:rgba(240,86,91,.1);border:1px solid rgba(240,86,91,.55)}
 .crisis h2{color:#FFB3B5}
 .crisis .phones{display:grid;gap:8px;margin-top:12px}
+.crisis .btn{justify-content:flex-start;text-align:left;min-height:50px;padding:10px 16px;line-height:1.3}
 
 /* ============ mapa ============ */
 .map-wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(360px,1fr);gap:32px;align-items:start}
@@ -243,6 +244,8 @@ svg{flex:none}
 .map-note{position:absolute;right:14px;top:12px;font-size:12.5px;color:var(--text-2);background:rgba(10,17,24,.88);padding:5px 10px;border-radius:8px}
 .places{display:grid;gap:12px}
 .place{border-radius:20px;padding:18px 20px;background:var(--panel);border:1.5px solid var(--line);transition:border-color .2s}
+.place{cursor:pointer;scroll-margin:24px}
+.place:hover{border-color:#3E5A75}
 .place.sel{border-color:var(--orange)}
 .place-top{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start}
 .pno{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:3px solid var(--orange);font-weight:900;font-size:.95rem;font-variant-numeric:tabular-nums}
