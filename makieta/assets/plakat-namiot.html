@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIT STOP Lublin – plakat namiotu (U10)</title>
+<!--
+  U10 – materiał kampanii nr 1: plakat na namiot terenowego PIT STOP-u (boisko, zakład pracy, uczelnia, e-sport).
+  Format: pion A (1240 × 1754 px = proporcje A3/A2), drukuje się na A3 (Ctrl+P → A3, marginesy: brak).
+  Czysty HTML/CSS, czcionki systemowe, bez CDN – działa offline po dwukliku.
+  QR to ATRAPA: w pilotażu podmieniamy na kod z linkiem do aplikacji.
+  Teksty i uzasadnienie: makieta/assets/KAMPANIA.md
+-->
+<style>
+  :root{
+    --asphalt:#0F1720; --panel:#141F2A; --line:#26384A;
+    --text:#F5F5F5; --text-2:#B9C6D3; --text-3:#8FA0B1;
+    --orange:#FF5A1F; --orange-ink:#FF8A5C; --green:#2BB673; --amber:#F5B700; --red:#F0565B;
+    --font: system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#05090D}
+  body{font-family:var(--font);color:var(--text);display:flex;justify-content:center;align-items:flex-start;min-height:100vh}
+  .stage{width:1240px;height:1754px;transform-origin:top center}
+  .page{
+    position:relative;width:1240px;height:1754px;overflow:hidden;
+    background:
+      repeating-linear-gradient(-45deg, transparent 0 46px, rgba(255,255,255,.018) 46px 92px),
+      var(--asphalt);
+    padding:96px 104px 80px;
+    display:flex;flex-direction:column;
+  }
+  /* pas „pit lane” u góry */
+  .kerb{position:absolute;left:0;right:0;top:0;height:28px;
+    background:repeating-linear-gradient(90deg,var(--orange) 0 80px,var(--text) 80px 160px)}
+  .brand{display:flex;align-items:center;gap:22px;color:var(--orange);margin-top:20px}
+  .brand svg{width:84px;height:84px}
+  .brand b{display:block;font-size:46px;font-weight:900;letter-spacing:.03em;color:var(--text);line-height:1}
+  .brand small{display:block;font-size:22px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--text-3);margin-top:8px}
+
+  h1{font-size:112px;line-height:.98;font-weight:900;letter-spacing:-.02em;margin-top:48px}
+  h1 em{font-style:normal;color:var(--orange)}
+  .lead{font-size:40px;line-height:1.28;font-weight:600;color:var(--text-2);margin-top:32px;max-width:1000px}
+  .lead b{color:var(--text)}
+
+  .dash{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+  .light{background:var(--panel);border:2px solid var(--line);border-radius:30px;padding:28px 24px 28px;text-align:center}
+  .lamp{width:104px;height:104px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;
+    border:5px solid currentColor;box-shadow:0 0 0 10px rgba(255,255,255,.03), 0 0 60px -6px currentColor}
+  .lamp svg{width:56px;height:56px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .g{color:var(--green)} .y{color:var(--amber)} .o{color:var(--orange)}
+  .light h2{font-size:42px;font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+  .light p{font-size:28px;line-height:1.3;color:var(--text-2);margin-top:12px}
+
+  .cta{display:flex;gap:56px;align-items:center;margin-top:auto;padding-top:40px}
+  .qr{flex:none;width:290px;height:290px;background:#fff;border-radius:24px;padding:26px;position:relative}
+  .qr i{position:absolute;width:84px;height:84px;border:14px solid var(--asphalt);border-radius:12px}
+  .qr i::after{content:"";position:absolute;inset:12px;background:var(--asphalt);border-radius:4px}
+  .qr .a{top:26px;left:26px} .qr .b{top:26px;right:26px} .qr .c{bottom:26px;left:26px}
+  .qr span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;
+    font-size:24px;font-weight:800;color:var(--asphalt);line-height:1.2;padding:0 110px}
+  .cta h3{font-size:50px;line-height:1.05;font-weight:900}
+  .cta h3 em{font-style:normal;color:var(--orange)}
+  .steps{list-style:none;margin-top:22px;display:grid;gap:10px}
+  .steps li{font-size:28px;line-height:1.25;color:var(--text-2);display:flex;gap:18px;align-items:baseline}
+  .steps li b{flex:none;width:48px;height:48px;border-radius:50%;background:var(--orange);color:var(--asphalt);
+    display:grid;place-items:center;font-size:26px;font-weight:900;transform:translateY(6px)}
+  .steps li strong{color:var(--text)}
+
+  .foot{display:flex;justify-content:space-between;gap:40px;align-items:flex-end;margin-top:40px;
+    padding-top:30px;border-top:2px solid var(--line)}
+  .foot p{font-size:25px;line-height:1.35;color:var(--text-3)}
+  .foot p b{color:var(--green)}
+  .foot .who{text-align:right;flex:none}
+  .foot .who b{color:var(--text-2)}
+
+  @media print{
+    @page{size:A3 portrait;margin:0}
+    html,body{background:none}
+    .stage{transform:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+<div class="page">
+  <div class="kerb" aria-hidden="true"></div>
+
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3.2"/>
+      <circle cx="20" cy="20" r="6.5" fill="none" stroke="currentColor" stroke-width="3.2"/>
+      <path d="M20 3.5v10M20 26.5v10M3.5 20h10M26.5 20h10" stroke="currentColor" stroke-width="3.2"/>
+    </svg>
+    <span><b>PIT STOP</b><small>Lublin</small></span>
+  </div>
+
+  <h1>Auto ma przegląd<br>co rok. <em>A Ty?</em></h1>
+  <p class="lead"><b>10 minut w telefonie.</b> Bez konta, bez nazwiska, bez kolejki. Sprawdzasz trzy kontrolki – i wiesz, czy coś stuka.</p>
+
+  <div class="dash">
+    <div class="light">
+      <div class="lamp g"><svg viewBox="0 0 24 24"><path d="M9.5 20v-2.6c-2.6-.4-4.5-2.6-4.5-5.4a7 7 0 0 1 14 0v.6l1.4 2.4h-1.4V17a2 2 0 0 1-2 2h-1.5V20"/><path d="M10 9.5a2.5 2.5 0 0 1 4.6 1.3c0 1.6-2.1 1.8-2.1 3.2"/></svg></div>
+      <h2>Głowa</h2>
+      <p>Sen, stres, nastrój. Jak się trzymasz?</p>
+    </div>
+    <div class="light">
+      <div class="lamp y"><svg viewBox="0 0 24 24"><path d="M4 20V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15"/><path d="M3 20h12"/><path d="M6.5 7.5h5"/><path d="M14 9h2.2a1.8 1.8 0 0 1 1.8 1.8v5.4a1.4 1.4 0 0 0 2.8 0V8.5L18 5.5"/></svg></div>
+      <h2>Paliwo</h2>
+      <p>Alkohol i inne. Ile tankujesz?</p>
+    </div>
+    <div class="light">
+      <div class="lamp o"><svg viewBox="0 0 24 24"><circle cx="7" cy="16" r="3"/><circle cx="17" cy="16" r="3"/><path d="M4 16H2.5v-3.5l2-4.5h9l3.5 4.5h3.5V16H20"/><path d="M10 16h4"/><path d="M8.5 8v4.5h9"/></svg></div>
+      <h2>Podwozie</h2>
+      <p>Samobadanie jąder krok po kroku.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div class="qr" role="img" aria-label="Kod QR – atrapa, w pilotażu link do aplikacji">
+      <i class="a"></i><i class="b"></i><i class="c"></i>
+      <span>QR<br>atrapa</span>
+    </div>
+    <div>
+      <h3>Zeskanuj.<br>Zrób przegląd.<br><em>Mechanik powie, co dalej.</em></h3>
+      <ol class="steps">
+        <li><b>1</b><span><strong>Przegląd</strong> – 3 kontrolki, ok. 2 min każda</span></li>
+        <li><b>2</b><span><strong>Mechanik</strong> – asystent AI, nie lekarz</span></li>
+        <li><b>3</b><span><strong>Miejsce w Lublinie</strong> + przypomnienie</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="foot">
+    <p><b>To nie diagnoza.</b> Wynik zostaje w Twoim telefonie.<br>Chcesz pogadać na żywo? Edukator jest w namiocie.</p>
+    <p class="who"><b>Za darmo.</b> Prototyp – Urban Lab<br>Challenge 2026.</p>
+  </div>
+</div>
+</div>
+<script>
+  // Skalowanie podglądu do okna (bez wpływu na druk i zrzut 1240×1754).
+  (function(){
+    var s=document.getElementById('stage');
+    function fit(){var k=Math.min(1,window.innerWidth/1240,window.innerHeight/1754);s.style.transform='scale('+k+')';}
+    window.addEventListener('resize',fit);fit();
+  })();
+</script>
+</body>
+</html>
