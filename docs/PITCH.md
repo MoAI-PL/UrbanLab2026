@@ -1,27 +1,70 @@
 # Scenariusz pitchu i pytania jury
 
-**Zadanie:** U17. Zależy od: U15.
-**Kryterium gotowości:** ten plik; próba mieści się z zapasem 20 s.
-**Czas:** 5 min wystąpienia + 3 min pytań jury. Demo maks. 70 s. Odpowiedź na pytanie maks. 30 s.
+**Zadanie:** U17. Zależy od: U15 (treść slajdów: `docs/SLAJDY.md`).
+**Kryterium gotowości:** ten plik; próba mieści się w 4:40 (20 s zapasu).
+**Czas:** 5 min mówimy, potem 3 min pytań jury. Demo maks. 70 s. Odpowiedź na pytanie maks. 30 s.
 
-**Kto mówi:** wpisujemy po pierwszej próbie, każdy bierze to, co mu najlepiej wychodzi.
+**Zespół:** MoAI. **Projekt:** PIT STOP Lublin.
 
-## Scenariusz (wersja z `MASTER_PROMPT.md` 13; poprawiamy pod gotowe slajdy)
+**Zasady:**
+- Idziemy po kolei, slajd 1 → 10. Nie wracamy.
+- Mówimy z głowy, nie czytamy. Tekst niżej to wzór. Można mówić po swojemu, byle w czasie.
+- Krótkie zdania. Po każdej liczbie mała pauza.
+- Mówimy tylko liczby, które są na slajdzie. Nie podajemy z pamięci telefonów ani adresów (poza 112).
 
-**Zasada:** pitch idzie **slajd po slajdzie, w kolejności organizatorów (1→10)**, bez cofania. Suma: 4:40, czyli 20 s zapasu do 5:00.
+## Kto mówi (propozycja, zmieniamy po 1. próbie)
 
-| Czas | Slajd | Ile | Kto (ustalamy na próbie) | Co mówimy / pokazujemy |
-|---|---|---|---|---|
-| 0:00 | 1 | 15 s |     | Tytuł + zdanie: „PIT STOP: przegląd techniczny faceta. 10 minut, bez konta, z Mechanikiem, który mówi, co dalej – konkretnie w Lublinie.” |
-| 0:15 | 2 | 30 s |     | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
-| 0:45 | 3 | 25 s |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. Wie, że powinien się zbadać, ale nie pójdzie – bo to nie jest jego świat.” (przykład ilustracyjny) + 3 bariery ze źródłami |
-| 1:10 | 4 | 15 s |     | Cel główny + 3 cele szczegółowe z liczbami (z U13) |
-| 1:25 | 5 | 30 s |     | Rozwiązanie: 3 moduły, Mechanik, mapa pomocy, przypomnienia. Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie, QR w ligach amatorskich |
-| 1:55 | 6 | 70 s |     | **Demo:** deska rozdzielcza → moduł Paliwo → żółta kontrolka → Mechanik „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. „W kryzysie Mechanik od razu daje telefon i człowieka.” |
-| 3:05 | 7 | 30 s |     | Plan realizacji: właściciel, operator, partnerzy, Q1–Q4 2027, co jest pilotażem |
-| 3:35 | 8 | 30 s |     | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu; budżet: suma i koszt na użytkownika |
-| 4:05 | 9 | 20 s |     | „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
-| 4:25 | 10 | 15 s |     | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby – prosto do jego telefonu.” Koniec: **4:40, zapas 20 s**. |
+| Osoba | Slajdy | Dlaczego |
+|---|---|---|
+| Bianka | 1–4 | zrobiła personę i „co robi Lublin” |
+| Kamson2077 | 5–6 + demo | zbudował aplikację i Mechanika |
+| Bartek | 7 | zrobił plan realizacji |
+| bejcior | 8–10 | zrobił wskaźniki i materiały kampanii |
+
+Przy zmianie osoby nie mówimy „oddaję głos”. Następna osoba od razu zaczyna.
+
+## Scenariusz
+
+| Czas | Slajd | Ile | Kto | Co mówimy | Słów |
+|---|---|---|---|---|---|
+| 0:00 | 1 Tytuł | 15 s | Bianka | „Dzień dobry, jesteśmy zespół MoAI. Nasz projekt to PIT STOP Lublin: przegląd zdrowia dla młodych facetów. Dziesięć minut w telefonie, bez konta. Na końcu jeden konkretny krok w Lublinie.” | 28 |
+| 0:15 | 2 Problem | 30 s | Bianka | „Trzy liczby. W 2025 roku prawie cztery tysiące mężczyzn odebrało sobie życie. To osiem na dziesięć takich śmierci. Prawie co piąty mężczyzna od 15 do 34 lat brał w ostatnim roku narkotyki. A rak jądra to więcej niż co piąty nowotwór u mężczyzn od 20 do 44 lat. Ulotki tego nie zmienią.” | 52 |
+| 0:45 | 3 Grupa docelowa | 25 s | Bianka | „To jest Kuba. To przykład, nie prawdziwa osoba. Ma 23 lata, pracuje na zmiany w magazynie, w weekend gra w piłkę. Wie, że powinien się zbadać. Ale nie pójdzie. Wstydzi się, nie wie gdzie i myśli, że to nie jego problem.” | 41 |
+| 1:10 | 4 Cel | 15 s | Bianka | „Chcemy, żeby po przeglądzie zrobił jeden krok. W 2027 roku: dwa tysiące facetów zrobi przegląd, a co czwarty zadzwoni albo się umówi.” | 22 |
+| 1:25 | 5 Rozwiązanie | 30 s | Kamson2077 | „Są trzy części: Głowa, czyli psychika. Paliwo, czyli alkohol i inne używki. Podwozie, czyli samobadanie. Kontrolka świeci na zielono, żółto albo czerwono. To nie jest diagnoza. Potem Mechanik, czyli asystent AI. Nie leczy. Mówi, gdzie w Lublinie iść. Do tego mapa i przypomnienia. A do chłopaków idziemy sami: na boisko, do pracy, na turnieje gier.” | 54 |
+| 1:55 | 6 Demo | 70 s | Kamson2077 | Patrz „Demo krok po kroku” niżej. | ~60 |
+| 3:05 | 7 Plan | 30 s | Bartek | „Kto to poprowadzi? Właścicielem jest Wydział Zdrowia i Profilaktyki. W terenie działa organizacja pozarządowa, wybrana w konkursie. W 2027 roku najpierw budujemy aplikację. Potem jeździmy z namiotem PIT STOP na boiska i do firm, 10 do 12 razy. Potem włączamy Mechanika z AI. Na koniec roku sprawdzamy wyniki i Miasto decyduje, co dalej.” | 53 |
+| 3:35 | 8 Efekt i koszt | 30 s | bejcior | „Liczymy kroki, a nie rozdane ulotki. Cel: dwa tysiące chłopaków po przeglądzie. Co czwarty klika »zadzwoń«. Pięćset osób ma włączone przypomnienie. Co piąty wraca po miesiącu. Miasto widzi to w panelu. Nie zbieramy żadnych wyników zdrowia. Pilotaż kosztuje około 160 tysięcy złotych. To około 80 złotych na osobę.” | 48 |
+| 4:05 | 9 Co nowego | 20 s | bejcior | „Kampanie raz w roku mówią facetom, co mają robić. My dajemy im dziesięć minut i jeden krok w Lublinie. Nawet o jedenastej w nocy. A po pilotażu aplikacja działa dalej, za około 49 tysięcy złotych rocznie.” | 36 |
+| 4:25 | 10 Koniec | 15 s | bejcior | „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu. Byliśmy zespół MoAI. Dziękujemy.” | 18 |
+| **4:40** | | | | **koniec, 20 s zapasu** | |
+
+**Szacunek z liczby słów (2 słowa na sekundę):** ok. 3 min mówienia na slajdach + 70 s demo = **ok. 4:10**. Zostaje ok. 30 s na przejścia, pauzy i przełączenie na demo. Prawdziwy czas mierzymy na próbie.
+
+### Demo krok po kroku (slajd 6, 70 s)
+
+Przed wystąpieniem: `makieta/index.html` otwarta w przeglądarce, kliknięte „Nowy przegląd” (czysta deska), czat Mechanika pusty. Przejście ze slajdu do przeglądarki: Alt+Tab, przećwiczone.
+
+| Sek. | Co klikamy | Co mówi Kamson2077 |
+|---|---|---|
+| 0–8 | deska z 3 kontrolkami | „Kuba skanuje kod na boisku. Nie zakłada konta. Widzi trzy kontrolki.” |
+| 8–25 | Paliwo, 3 pytania (odpowiedzi na żółty) | „Wybiera Paliwo. Trzy proste pytania o picie.” |
+| 25–32 | wynik: żółta kontrolka | „Wyszło na żółto. To nie diagnoza. To znak: warto coś z tym zrobić.” |
+| 32–50 | Mechanik, podpowiedź „Mam żółtą kontrolkę Paliwo. Co dalej?” | „Kuba pyta Mechanika, co dalej. Dostaje konkret: darmowa rozmowa ze specjalistą, bez zapisów, w Lublinie.” |
+| 50–60 | „Pokaż na mapie” | „Jedno kliknięcie i ma to na mapie.” |
+| 60–70 | „Przypomnij mi w środę” | „Włącza przypomnienie. A gdyby był w kryzysie, Mechanik od razu daje telefon i człowieka.” |
+
+**Odpowiedzi w Paliwie, żeby wyszło na żółto:** ustalamy na 1. próbie i wpisujemy tutaj `[DO UZUPEŁNIENIA po próbie]`.
+**Jeśli demo nie działa:** nie naprawiamy na żywo. Wracamy na slajd 6 i opowiadamy to samo na zrzutach ekranu.
+
+## Za długo? Wyrzucamy po kolei
+
+1. Slajd 5: zdanie „A do chłopaków idziemy sami…”. **−6 s**
+2. Slajd 7: zostaje tylko „W 2027: budujemy, jeździmy, włączamy Mechanika, sprawdzamy wyniki.” **−8 s**
+3. Slajd 3: zdanie „To przykład, nie prawdziwa osoba” zostaje tylko na slajdzie jako podpis. **−2 s**
+4. Demo: bez mapy, od razu przypomnienie. **−10 s**
+
+Nigdy nie wyrzucamy: 3 liczb ze slajdu 2, „to nie diagnoza”, zdania o kryzysie i kosztu.
 
 ## Próby na czas
 
@@ -30,15 +73,31 @@
 | 1 | | | |
 | 2 | | | |
 
-## Pytania jury (maks. 30 s; kto odpowiada – ustalamy na próbie)
+**Zaliczone:** maks. 4:40. Czas mierzy ktoś, kto akurat nie mówi, i zapisuje go po każdym slajdzie.
 
-| # | Pytanie | Kto | Odpowiedź (do uzupełnienia liczbami z U12/U13/U04) |
+## Pytania jury (3 min, odpowiedź maks. 30 s)
+
+**Zasada:** odpowiada **jedna osoba**. Najpierw krótka odpowiedź, potem maks. 2 zdania wyjaśnienia. Jak czegoś nie wiemy, mówimy: „Tego nie sprawdziliśmy. W pilotażu sprawdzimy to tak: …”.
+
+| # | Pytanie | Kto | Odpowiedź |
 |---|---|---|---|
-| 1 | Skąd wiecie, że z tego skorzystają? |     | Nie zgadujemy: bez konta, bez instalacji, w ich języku, a pierwsze wejście robią w terenie razem z kumplami. Pilotaż startuje od terenowych PIT STOP-ów i po 2 miesiącach liczniki pokazują, czy kanał działa. Jeśli zrobimy ankietę U19: „Na miejscu zapytaliśmy 10 mężczyzn – X z 10 przyszłoby” (ankieta własna, n=10). Nie mówimy o rozmowach – nie robiliśmy ich. |
-| 2 | Ile kosztuje, kto płaci, kto utrzyma? |     | [kwota z U12]: [jednorazowo] + [rocznie]. Właścicielem jest Miasto, finansowanie z programów profilaktyki `[DO SPRAWDZENIA]` + partnerzy. |
-| 3 | Czy AI nie powie czegoś groźnego? |     | Mechanik nie diagnozuje i odpowiada tylko z bazy treści zatwierdzonej przez specjalistów. Sygnały kryzysu przerywają rozmowę i dają telefon i człowieka. Dziś pokazaliśmy prototyp ze scenariuszami. |
-| 4 | Co z danymi? |     | Bez konta i nazwiska, wyniki zostają w jego przeglądarce. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA. |
-| 5 | Czym to się różni od tego, co Miasto robi? |     | [z U04]: obecne działania informują. My prowadzimy od wyniku do konkretnego kroku i przypominamy. |
-| 6 | Jak zmierzycie efekt? |     | Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty po 1 i 3 mies. (anonimowy identyfikator w przeglądarce, bez konta), ankieta po 3 mies. |
-| 7 | Co, jeśli nikt nie otworzy? |     | Wejście przez partnerów (kluby, pracodawcy, e-sport) i ambasadorów. Po 2 miesiącach patrzymy na liczniki i zmieniamy kanał. |
-| 8 | Kto to poprowadzi po hackathonie? |     | Wydział Zdrowia i Profilaktyki jako właściciel, NGO jako operator terenowy, a zespół wspiera pilotaż. |
+| 1 | Skąd wiecie, że z tego skorzystają? | Bianka | Nie wiemy na pewno. Dlatego zaczynamy od pilotażu. Pierwszy raz robią przegląd razem z kumplami na boisku, bez konta. Po dwóch miesiącach widzimy w liczbach, co działa. *(Jeśli zrobimy U19: „Zapytaliśmy 10 mężczyzn, X by przyszło”, ankieta własna, n=10.)* Nie mówimy o rozmowach, bo ich nie robiliśmy. |
+| 2 | Ile to kosztuje i kto płaci? | Bianka | Pilotaż to około 160 tysięcy złotych. 111 tysięcy na start i około 49 tysięcy co roku. Wychodzi około 80 złotych na osobę, później około 24 złote. Płaci Miasto, z programów zdrowotnych, na przykład z programu przeciw uzależnieniom. Te kwoty to nasz szacunek. |
+| 3 | Czy AI nie powie czegoś groźnego? | Kamson2077 | Mechanik nie stawia diagnoz. Odpowiada tylko z tekstów sprawdzonych przez specjalistów. Jak ktoś pisze, że jest w kryzysie, Mechanik przerywa i daje telefony pomocy, 112 i człowieka. Dziś pokazaliśmy wersję z gotowymi rozmowami. Prawdziwe AI włączamy dopiero po testach. |
+| 4 | Co z danymi o zdrowiu? | bejcior | Nie zbieramy ich. Wyniki zostają w telefonie Kuby. Nie ma konta ani nazwiska. Miasto widzi tylko ogólne liczby, na przykład „300 osób zrobiło przegląd”. Przed startem prawnik sprawdza ochronę danych. |
+| 5 | Czym to się różni od tego, co już robi Miasto? | Bianka | Miasto ma poradnie, pomoc w kryzysie i kampanie. NFZ ma bilans zdrowia. Ale trzeba o nich wiedzieć i tam pójść. My prowadzimy Kubę do tych miejsc i przypominamy mu. Nie zastępujemy ich, tylko do nich kierujemy. |
+| 6 | Jak zmierzycie efekt? | bejcior | Aplikacja liczy, ile osób zrobiło przegląd, ile kliknęło „zadzwoń”, ile ma przypomnienie i ile wraca. Po trzech miesiącach pytamy krótko: „zrobiłeś ten krok?”. Nie zbieramy przy tym żadnych danych o zdrowiu. |
+| 7 | A jak nikt tego nie otworzy? | bejcior | To nasze największe ryzyko. Dlatego idziemy do nich sami: kluby, ligi, firmy, turnieje gier. Po dwóch miesiącach patrzymy, gdzie było najwięcej wejść, i tam jeździmy częściej. |
+| 8 | Kto to poprowadzi po ideathonie? | Bartek | Wydział Zdrowia i Profilaktyki jako właściciel. Organizacja pozarządowa z konkursu w terenie. To nasza propozycja, nikt jeszcze tego nie potwierdził. Jako zespół możemy pomóc w pilotażu. |
+| 9 | Skąd wzięliście dwa tysiące osób? | bejcior | Policzyliśmy: około 12 wyjazdów po około 80 osób. Drugie tyle z kodów na boiskach i w klubach. To nasze założenie. Po dwóch miesiącach porównamy je z prawdziwymi liczbami. |
+| 10 | Jest już bilans NFZ „Moje Zdrowie”. Po co to? | Bianka | Bilans jest, ale Kuba o nim nie wie i nie pójdzie. Mechanik może mu go podpowiedzieć jako następny krok. Więc to nie konkurencja, tylko droga do bilansu. |
+| 11 | Ktoś jest w kryzysie o trzeciej w nocy. Co wtedy? | Kamson2077 | Mechanik od razu pokazuje telefony pomocy, które działają całą dobę, i 112. Rozmowa z człowiekiem jest w stałych godzinach. W nocy zawsze kierujemy do telefonów całodobowych. |
+| 12 | Czy „przegląd faceta” to nie stereotyp? | Bianka | Mówimy językiem, który oni znają. Ale nie mówimy „prawdziwy facet” i nikogo nie straszymy. Przegląd auta robi się regularnie i bez wstydu. Tak chcemy, żeby myśleli o zdrowiu. |
+
+## Przed wyjściem (checklista)
+
+- [ ] Prezentacja na pełnym ekranie, aplikacja otwarta w drugiej karcie, kliknięte „Nowy przegląd”.
+- [ ] Wszystko działa bez internetu (sprawdzone w trybie samolotowym).
+- [ ] Zrzuty ekranu z demo są w prezentacji na wszelki wypadek.
+- [ ] Każdy wie, kiedy mówi.
+- [ ] Ktoś, kto nie mówi, trzyma stoper i daje znak ręką przy 4:30.
