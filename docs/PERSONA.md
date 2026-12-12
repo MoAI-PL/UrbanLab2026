@@ -1,6 +1,6 @@
 # Persona i ścieżka użytkownika
 
-**Zadanie:** U07. Zależy od: U05 (rozmowy), U06 (kierunek).
+**Zadanie:** U07. Zależy od: U06 (kierunek). U05 (rozmowy) wycofane: persona i cytaty są **przykładowe** i tak je oznaczamy na slajdach.
 **Kryterium gotowości:** persona poprawiona po rozmowach, ścieżka 5 kroków, w każdym kroku: co robi / co czuje / co mu proponujemy; 3 główne bariery.
 
 ## Persona
