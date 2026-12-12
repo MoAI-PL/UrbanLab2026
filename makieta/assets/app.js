@@ -1,0 +1,477 @@
+/* PIT STOP Lublin – aplikacja webowa (makieta). Czysty JS, działa offline po dwukliku.
+   Dane: dane/moduly.js, dane/miejsca.js, dane/mechanik.js. Wyniki zostają w tej przeglądarce (localStorage).
+   Czat Mechanika dokłada assets/mechanik-chat.js (U09b) przez window.MechanikView. */
+(function () {
+  "use strict";
+
+  var M = window.MODULY, P = window.MIEJSCA, T = window.TELEFONY, MECH = window.MECHANIK;
+  var KEY = "pitstop-lublin-v1";
+  var ORDER = ["glowa", "paliwo", "podwozie"];
+
+  var S = load() || fresh();
+  var quiz = null;          // { modul, i, odp: [] }
+  var powered = null;       // moduł, którego kontrolka właśnie się zapaliła
+  var prevCount = null;     // do animacji wskazówki
+
+  function fresh() {
+    return { wyniki: {}, log: [], przyp: {}, kanal: "push", kontakt: "", zgoda: false, zapisane: null };
+  }
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* tryb prywatny – trudno */ } }
+
+  var view = document.getElementById("view");
+
+  /* ---------- ikony (jedna grubość kreski) ---------- */
+  var ICO = {
+    glowa: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M26.5 7C18.5 7 12.5 13 12.5 20.6c0 4 1.6 7.3 4 9.6V41h11v-4.5H32a3 3 0 0 0 3-3V29h3.6l-3.5-7C35 13.4 31.6 7 26.5 7z"/><path d="M19 21.5c2.2-3.2 5.3-3.2 7.4 0s5.3 3.2 7.4 0"/></svg>',
+    paliwo: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 41V10.5A3.5 3.5 0 0 1 13.5 7h12A3.5 3.5 0 0 1 29 10.5V41"/><path d="M6.5 41h26"/><path d="M14.5 15.5h10"/><path d="M29 19.5h3.5a3 3 0 0 1 3 3V33a2.75 2.75 0 0 0 5.5 0V17.5L36 12"/></svg>',
+    podwozie: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="16.5"/><circle cx="24" cy="24" r="5.5"/><path d="M24 7.5v11M24 29.5v11M7.5 24h11M29.5 24h11"/></svg>',
+    back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
+    arrow: '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    phone: '<svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 5.9 5.9l1.5-2.3L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>',
+    pin: '<svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>',
+    bell: '<svg viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.6 2H4.4z"/><path d="M10 21a2.1 2.1 0 0 0 4 0"/></svg>',
+    wrench: '<svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3.6 17.4a1.8 1.8 0 0 0 2.6 2.6l5.7-5.7a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.3-.6-.6-2.3z"/></svg>',
+    info: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
+    person: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>',
+    link: '<svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M17 14v5H5V7h5"/></svg>',
+    check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    calendar: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
+    chat: '<svg viewBox="0 0 24 24"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 17h-8l-5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 5 5z"/></svg>'
+  };
+
+  var KOLOR = {
+    zielony: { slowo: "w normie", stamp: "OK" },
+    zolty: { slowo: "warto sprawdzić", stamp: "Sprawdź" },
+    czerwony: { slowo: "pilne", stamp: "Pilne" }
+  };
+
+  /* po wyniku: które miejsca i którą rozmowę Mechanika polecamy */
+  var POLEC = {
+    glowa: { zielony: [], zolty: ["czp-excordis", "cik"], czerwony: ["czp-viamed", "cik"], rozmowa: "sen" },
+    paliwo: { zielony: [], zolty: ["feniks", "owi"], czerwony: ["abramowicka", "owi"], rozmowa: "paliwo-zolta" },
+    podwozie: { zielony: [], zolty: ["poz", "cozl"], rozmowa: "guzek" }
+  };
+
+  var PRZYP = [
+    { id: "samobadanie", tytul: "Samobadanie – co miesiąc", opis: "1. dnia miesiąca, 20:00 · 3 minuty pod prysznicem", stale: true },
+    { id: "przeglad", tytul: "Przegląd PIT STOP – co 12 miesięcy", opis: "wszystkie 3 kontrolki od nowa", stale: true },
+    { id: "mechanik", tytul: "Wróć do Mechanika – za tydzień", opis: "sprawdzimy, czy krok się udał", stale: true },
+    { id: "sroda", tytul: "Rozmowa w FENIKS – środa 17:00", opis: "ul. Środkowa 13/9 · bez zapisów, za darmo" },
+    { id: "jutro", tytul: "Zadzwoń do przychodni – jutro 9:00", opis: "umów wizytę u lekarza rodzinnego" },
+    { id: "miesiac", tytul: "Wróć do tematu – za miesiąc", opis: "bez presji, tylko przypomnienie" }
+  ];
+
+  /* ---------- pomocnicze ---------- */
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function place(id) { for (var i = 0; i < P.length; i++) if (P[i].id === id) return P[i]; return null; }
+  function pinned() { return P.filter(function (p) { return p.pin; }); }
+  function pinNo(id) { var l = pinned(); for (var i = 0; i < l.length; i++) if (l[i].id === id) return i + 1; return null; }
+  function count() { return ORDER.filter(function (k) { return S.wyniki[k]; }).length; }
+  function today() { var d = new Date(); return ("0" + d.getDate()).slice(-2) + "." + ("0" + (d.getMonth() + 1)).slice(-2) + "." + d.getFullYear(); }
+  function tel(n) { return "tel:" + String(n).replace(/\s/g, ""); }
+  function go(h) { if (location.hash === "#" + h) route(); else location.hash = h; }
+
+  /* ---------- router ---------- */
+  function route() {
+    closeSheet();
+    var h = decodeURIComponent(location.hash.replace(/^#/, "")) || "deska";
+    var parts = h.split("/"), name = parts[0], arg = parts[1] || null;
+    var nav = name === "modul" || name === "wynik" ? "deska" : name;
+    document.querySelectorAll("[data-nav]").forEach(function (a) {
+      var on = a.getAttribute("data-nav") === nav;
+      a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    if (name !== "modul") quiz = null;
+    if (name === "modul" && M[arg]) renderModul(arg);
+    else if (name === "wynik" && S.wyniki[arg]) renderWynik(arg);
+    else if (name === "mapa") renderMapa(arg);
+    else if (name === "przypomnienia") renderPrzyp(arg);
+    else if (name === "mechanik") renderMechanik(arg);
+    else renderDeska();
+    window.scrollTo(0, 0);
+    view.focus({ preventScroll: true });
+  }
+
+  /* ================= 1. DESKA ROZDZIELCZA ================= */
+  function dial(value) {
+    var cx = 150, cy = 150, r = 116, a0 = -100, a1 = 100;
+    function pt(a, rr) { var t = a * Math.PI / 180; return [(cx + rr * Math.sin(t)).toFixed(1), (cy - rr * Math.cos(t)).toFixed(1)]; }
+    var s = pt(a0, r), e = pt(a1, r);
+    var len = (r * (a1 - a0) * Math.PI / 180);
+    var ticks = "";
+    for (var i = 0; i <= 12; i++) {
+      var a = a0 + (a1 - a0) * i / 12, major = i % 4 === 0;
+      var p1 = pt(a, major ? 90 : 97), p2 = pt(a, 105);
+      ticks += '<line class="tick' + (major ? " major" : "") + '" x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '"/>';
+      if (major) { var pn = pt(a, 136); ticks += '<text class="tick-num" x="' + pn[0] + '" y="' + (+pn[1] + 6) + '">' + (i / 4) + "</text>"; }
+    }
+    var ang = a0 + (a1 - a0) * value / 3;
+    return '<svg class="dial" viewBox="-10 0 320 192" role="img" aria-label="Sprawdzone kontrolki: ' + value + ' z 3">' +
+      '<path class="arc" d="M' + s[0] + " " + s[1] + " A" + r + " " + r + " 0 1 1 " + e[0] + " " + e[1] + '"/>' +
+      '<path class="arc-fill" id="arcFill" d="M' + s[0] + " " + s[1] + " A" + r + " " + r + " 0 1 1 " + e[0] + " " + e[1] + '" stroke-dasharray="' + len.toFixed(1) + '" stroke-dashoffset="' + (len * (1 - value / 3)).toFixed(1) + '" data-len="' + len.toFixed(1) + '"' + (value ? "" : ' style="opacity:0"') + '/>' +
+      ticks +
+      '<line class="needle" id="needle" x1="150" y1="150" x2="150" y2="62" style="transform:rotate(' + ang + 'deg)"/>' +
+      '<circle class="hub" cx="150" cy="150" r="10"/>' +
+      '<text class="dial-val" x="150" y="118">' + value + "/3</text>" +
+      '<text class="dial-lbl" x="150" y="188">SPRAWDZONE</text></svg>';
+  }
+  function setDial(value) {
+    var n = document.getElementById("needle"), a = document.getElementById("arcFill");
+    if (!n || !a) return;
+    n.style.transform = "rotate(" + (-100 + 200 * value / 3) + "deg)";
+    var len = +a.getAttribute("data-len");
+    a.setAttribute("stroke-dashoffset", (len * (1 - value / 3)).toFixed(1)); a.style.opacity = value ? 1 : 0;
+  }
+
+  function lamp(k) {
+    var m = M[k], w = S.wyniki[k];
+    var stan = w ? KOLOR[w.kolor].slowo : "nie sprawdzono";
+    return '<button type="button" class="lamp' + (w ? " s-" + w.kolor : "") + (powered === k ? " power" : "") + '" data-go="' + (w ? "wynik/" : "modul/") + k + '">' +
+      '<span class="lamp-ico" aria-hidden="true">' + ICO[k] + "</span>" +
+      '<span class="lamp-txt"><span class="lamp-name">' + m.nazwa + '<span class="lamp-time">' + m.czas + '</span></span><span class="lamp-sub">' + m.podtytul + "</span>" +
+      '<span class="lamp-state"><i></i>' + stan + "</span></span></button>";
+  }
+
+  function renderDeska() {
+    var c = count();
+    var startFrom = powered && prevCount !== null ? prevCount : c;
+    var next = ORDER.filter(function (k) { return !S.wyniki[k]; })[0];
+    var cta = next
+      ? '<a class="btn primary big" href="#modul/' + next + '">' + (c ? "Dalej: " + M[next].nazwa : "Zacznij przegląd – 10 min") + ICO.arrow + "</a>"
+      : '<a class="btn primary big" href="#mechanik">Zapytaj Mechanika, co dalej' + ICO.arrow + "</a>";
+
+    var log = S.log.length ? S.log.slice().reverse().map(function (e) {
+      return '<div class="log-row"><span class="when">' + esc(e.data) + '</span><span><b>' + esc(M[e.modul].nazwa) + " – " + esc(e.tytul) + "</b><span>" + esc(e.krok) + '</span></span><span class="stamp ' + e.kolor + '">' + KOLOR[e.kolor].stamp + "</span></div>";
+    }).join("") : '<p class="log-empty">Pusto. Pierwszy wpis pojawi się po pierwszej kontrolce.</p>';
+
+    var chips = MECH.rozmowy.filter(function (r) { return !r.kryzys; }).map(function (r) {
+      return '<button type="button" class="chip" data-go="mechanik/' + r.id + '">' + esc(r.pytanie) + "</button>";
+    }).join("");
+
+    view.innerHTML =
+      '<header class="head"><div><h1 class="h1">Przegląd techniczny faceta</h1>' +
+      '<p class="lead">Trzy kontrolki: Głowa, Paliwo, Podwozie. Każda pokazuje, czy coś warto sprawdzić – a Mechanik mówi, gdzie w Lublinie to załatwić.</p></div></header>' +
+      '<section class="cluster" aria-label="Deska rozdzielcza">' +
+        '<div class="cluster-top">' +
+          '<div class="cluster-side"><span class="label">Czas przeglądu</span><span class="big">10<small>min</small></span><span class="muted">3 moduły po 2–3 minuty</span></div>' +
+          dial(startFrom) +
+          '<div class="cluster-side right"><span class="label">Konto</span><span class="big">Brak</span><span class="muted">bez nazwiska · wyniki tylko tutaj</span></div>' +
+        "</div>" +
+        '<div class="lamps">' + ORDER.map(lamp).join("") + "</div>" +
+      "</section>" +
+      '<div class="start">' + cta + "<p>Za darmo. To nie diagnoza – to sygnał, czy warto coś sprawdzić.</p></div>" +
+      '<div class="below">' +
+        '<section><div class="sec-title"><h2 class="h2">Książka serwisowa</h2><span class="label">zostaje w tej przeglądarce</span></div><div class="log">' + log + "</div></section>" +
+        '<section class="mech-teaser"><div class="who"><span class="avatar">' + ICO.wrench + '</span><div><h2 class="h2">Mechanik</h2><span class="muted">asystent AI · odpowiada z bazy treści Miasta</span></div></div>' +
+          '<p class="muted">Zapytaj, co zrobić z wynikiem. Dostaniesz jeden konkretny krok w Lublinie.</p><div class="chips">' + chips + "</div></section>" +
+      "</div>";
+
+    if (startFrom !== c) requestAnimationFrame(function () { requestAnimationFrame(function () { setDial(c); }); });
+    powered = null; prevCount = null;
+  }
+
+  /* ================= 2. MODUŁ ================= */
+  function renderModul(k) {
+    var m = M[k];
+    if (m.typ === "instrukcja") return renderPodwozie(k);
+    if (!quiz || quiz.modul !== k) quiz = { modul: k, i: 0, odp: [] };
+    var q = m.pytania[quiz.i], opts = q.odpowiedzi || m.odpowiedzi, n = m.pytania.length;
+
+    var bars = m.pytania.map(function (_, i) { return "<i class=\"" + (i < quiz.i ? "done" : i === quiz.i ? "now" : "") + "\"></i>"; }).join("");
+    var steps = m.pytania.map(function (p, i) { return '<li class="' + (i < quiz.i ? "done" : i === quiz.i ? "now" : "") + '">' + esc(p.tekst) + "</li>"; }).join("");
+
+    view.innerHTML =
+      '<a class="crumb" href="#deska" data-back>' + ICO.back + (quiz.i ? "Poprzednie pytanie" : "Deska rozdzielcza") + "</a>" +
+      '<div class="module"><section>' +
+        '<span class="label">' + m.nazwa + " · pytanie <span class=\"q-count\">" + (quiz.i + 1) + " z " + n + "</span></span>" +
+        '<div class="progress" aria-hidden="true">' + bars + "</div>" +
+        '<p class="q-intro">' + esc(m.wstep) + "</p>" +
+        '<h1 class="q-text" id="qText">' + esc(q.tekst) + "</h1>" +
+        (q.bezPunktow ? '<p class="muted">To pytanie nie wpływa na kolor kontrolki. Pomaga Mechanikowi dobrać rozmowę.</p>' : "") +
+        '<div class="answers" role="radiogroup" aria-labelledby="qText">' + opts.map(function (o, i) {
+          return '<button type="button" class="ans' + (quiz.odp[quiz.i] === i ? " sel" : "") + '" role="radio" aria-checked="' + (quiz.odp[quiz.i] === i) + '" data-ans="' + i + '"><kbd>' + (i + 1) + "</kbd><span>" + esc(o) + "</span></button>";
+        }).join("") + "</div>" +
+      "</section>" +
+      '<aside class="side">' +
+        '<div class="side-box"><span class="label">Narzędzie</span><p style="color:var(--text);margin-top:6px">' + esc(m.narzedzie) + '</p><ol class="steps-list">' + steps + "</ol></div>" +
+        '<div class="note">' + ICO.info.replace("<svg", '<svg aria-hidden="true"') + "<span><b>To nie diagnoza.</b> Kolor kontrolki mówi tylko, czy warto coś sprawdzić. Odpowiedzi nie wychodzą z tej przeglądarki.</span></div>" +
+        '<p class="muted" style="font-size:.9rem">Skrót: naciśnij cyfrę 1–' + opts.length + ".</p>" +
+      "</aside></div>";
+  }
+
+  function answer(i) {
+    var m = M[quiz.modul];
+    quiz.odp[quiz.i] = i;
+    var btns = view.querySelectorAll(".ans");
+    btns.forEach(function (b, j) { b.classList.toggle("sel", j === i); b.setAttribute("aria-checked", j === i); });
+    setTimeout(function () {
+      if (!quiz) return;
+      if (quiz.i < m.pytania.length - 1) { quiz.i++; renderModul(quiz.modul); view.focus({ preventScroll: true }); }
+      else finishTest();
+    }, 240);
+  }
+
+  function finishTest() {
+    var k = quiz.modul, m = M[k], score = 0, max = 0;
+    m.pytania.forEach(function (q, i) {
+      if (q.bezPunktow) return;
+      var opts = q.odpowiedzi || m.odpowiedzi;
+      max += opts.length - 1; score += quiz.odp[i] || 0;
+    });
+    var prog = m.progi.filter(function (p) { return score <= p.do; })[0];
+    setWynik(k, { kolor: prog.kolor, tytul: prog.tytul, opis: prog.opis, kryzys: !!prog.kryzys, score: score, max: max });
+  }
+
+  function setWynik(k, w) {
+    prevCount = count() - (S.wyniki[k] ? 1 : 0);
+    w.data = today();
+    S.wyniki[k] = w;
+    var polec = (POLEC[k][w.kolor] || []).map(place).filter(Boolean)[0];
+    S.log.push({ modul: k, kolor: w.kolor, tytul: w.tytul, data: w.data, krok: polec ? "Krok: " + polec.nazwa : "Krok: przypomnienie o kolejnym przeglądzie" });
+    save();
+    powered = k; quiz = null;
+    go("wynik/" + k);
+  }
+
+  function renderPodwozie(k) {
+    var m = M[k];
+    view.innerHTML =
+      '<a class="crumb" href="#deska">' + ICO.back + "Deska rozdzielcza</a>" +
+      '<div class="module"><section>' +
+        '<span class="label">' + m.nazwa + " · " + m.czas + "</span>" +
+        '<h1 class="q-text">Samobadanie jąder: 4 kroki, raz w miesiącu</h1>' +
+        '<p class="q-intro">' + esc(m.wstep) + "</p>" +
+        '<div class="howto">' + m.kroki.map(function (s, i) {
+          return '<div class="howto-row"><span class="n">' + (i + 1) + "</span><div><b>" + esc(s.tytul) + "</b><p>" + esc(s.opis) + "</p></div></div>";
+        }).join("") + "</div>" +
+        '<div class="flags"><b>Z tym idź do lekarza:</b><ul>' + m.objawy.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>" +
+        '<p class="urgent">' + esc(m.pilne) + "</p></div>" +
+        '<h2 class="h2" style="margin-top:34px">Jak poszło?</h2>' +
+        '<div class="row" style="margin-top:14px"><button type="button" class="btn primary big" data-pod="ok">Wszystko jak zwykle</button>' +
+        '<button type="button" class="btn big" data-pod="niepokoi">Coś mnie niepokoi</button></div>' +
+      "</section>" +
+      '<aside class="side"><div class="side-box"><span class="label">Dlaczego</span><p style="color:var(--text)">' + esc(m.narzedzie) + '</p><p>Moduł uczy i mówi, kiedy iść do lekarza. Nie ocenia, co wyczułeś.</p></div>' +
+      '<div class="note">' + ICO.info + "<span><b>To nie diagnoza.</b> Nic, co tu zaznaczysz, nie wychodzi z tej przeglądarki.</span></div></aside></div>";
+  }
+
+  /* ================= 3. WYNIK ================= */
+  function renderWynik(k) {
+    var m = M[k], w = S.wyniki[k];
+    var ids = (POLEC[k][w.kolor] || []);
+    var places = ids.map(place).filter(Boolean);
+    var rozmowa = POLEC[k].rozmowa;
+
+    var crisis = w.kryzys ? '<section class="crisis" aria-label="Pomoc teraz"><h2 class="h2">Porozmawiaj z kimś jeszcze dziś</h2><p class="muted">Psycholog odbiera całą dobę, za darmo, bez nazwiska.</p><div class="phones">' +
+      T.slice(0, 3).map(function (t) { return '<a class="btn ' + (t.numer === "112" ? "danger" : "call") + '" href="' + tel(t.numer) + '" data-call="' + esc(t.numer) + '" data-label="' + esc(t.opis) + '">' + ICO.phone + esc(t.numer) + " · " + esc(t.opis) + "</a>"; }).join("") +
+      '<button type="button" class="btn" data-human>' + ICO.person + "Porozmawiaj z człowiekiem</button></div></section>" : "";
+
+    var next = places.length
+      ? places.map(function (p) {
+          return '<div class="place-mini"><b>' + esc(p.nazwa) + '</b><p class="meta">' + esc(p.adres) + " · " + esc(p.godziny) + (p.darmowe ? " · za darmo" : "") + "</p>" +
+            '<div class="row">' + (p.telefon ? '<a class="btn call" href="' + tel(p.telefon) + '" data-call="' + esc(p.telefon) + '" data-label="' + esc(p.nazwa) + '">' + ICO.phone + "Zadzwoń</a>" : "") +
+            '<a class="btn" href="#mapa/' + p.id + '">' + ICO.pin + "Na mapie</a></div></div>";
+        }).join("")
+      : '<div class="place-mini"><b>Nic nie trzeba załatwiać.</b><p class="meta">Ustaw przypomnienie – wrócisz na przegląd, zanim zapomnisz.</p><div class="row"><a class="btn" href="#przypomnienia/' + (k === "podwozie" ? "samobadanie" : "przeglad") + '">' + ICO.bell + "Ustaw przypomnienie</a></div></div>";
+
+    view.innerHTML =
+      '<a class="crumb" href="#deska">' + ICO.back + "Deska rozdzielcza</a>" +
+      '<div class="result">' +
+        '<section class="result-main" aria-live="polite">' +
+          '<div class="result-head"><span class="big-lamp ' + w.kolor + (powered === k ? " power" : "") + '" aria-hidden="true">' + ICO[k] + "</span>" +
+          "<div><span class=\"verdict " + w.kolor + "\">" + m.nazwa + " · " + KOLOR[w.kolor].slowo + "</span>" +
+          "<h1>" + esc(w.tytul) + "</h1></div></div>" +
+          '<div><p class="lead">' + esc(w.opis) + "</p>" +
+          (w.max ? '<p class="score num">Wynik: ' + w.score + " z " + w.max + " pkt · " + esc(m.narzedzie.split(" – ")[0]) + "</p>" : "") +
+          '<div class="note">' + ICO.info + "<span><b>To nie diagnoza.</b> Kolor mówi tylko, czy warto coś sprawdzić. Diagnozę stawia lekarz albo psycholog.</span></div>" +
+          '<div class="row"><a class="btn primary big" href="#mechanik/' + rozmowa + '">' + ICO.wrench + "Zapytaj Mechanika, co dalej</a>" +
+          '<a class="btn big" href="#mapa/' + k + '">' + ICO.pin + "Pomoc na mapie</a></div></div>" +
+        "</section>" +
+        "<aside>" + crisis + '<section class="next"><span class="label">Następny krok w Lublinie</span>' + next + "</section></aside>" +
+      "</div>";
+    powered = null;
+  }
+
+  /* ================= 4. MAPA POMOCY ================= */
+  function mapSvg(filter, sel) {
+    var W = 800, H = 560;
+    var pins = pinned().map(function (p, i) {
+      var x = p.pin[0] / 100 * W, y = p.pin[1] / 100 * H;
+      var dim = filter && filter !== "wszystkie" && p.modul.indexOf(filter) < 0;
+      var on = sel === p.id;
+      return '<g class="pin' + (dim ? " dim" : "") + (on ? " sel" : "") + '" data-pin="' + p.id + '" tabindex="0" role="button" aria-label="' + esc(p.nazwa) + '">' +
+        (on ? '<circle class="ring" cx="' + x + '" cy="' + y + '" r="20"/>' : "") +
+        '<circle cx="' + x + '" cy="' + y + '" r="18"/><text x="' + x + '" y="' + y + '">' + (i + 1) + "</text></g>";
+    }).join("");
+    return '<svg viewBox="0 0 800 560" role="img" aria-label="Schematyczna mapa Lublina z punktami pomocy">' +
+      '<rect width="800" height="560" fill="#0D1720"/>' +
+      '<path class="district" d="M120 70 L330 40 L420 120 L380 230 L250 250 L130 200 Z"/>' +
+      '<path class="district" d="M470 60 L690 50 L740 200 L600 250 L520 200 Z"/>' +
+      '<path class="district" d="M90 260 L250 260 L330 330 L300 450 L120 440 L60 340 Z"/>' +
+      '<path class="district" d="M560 300 L720 280 L760 420 L620 450 L550 390 Z"/>' +
+      '<path class="district" d="M370 420 L560 420 L600 540 L380 545 Z"/>' +
+      '<ellipse class="water" cx="250" cy="560" rx="130" ry="42"/>' +
+      '<path class="river" d="M300 560 C 340 470, 430 430, 470 360 S 540 250, 590 190 S 680 70, 720 0"/>' +
+      '<path class="river" style="stroke-width:6" d="M0 205 C 120 215, 250 250, 330 262 S 440 300, 480 335"/>' +
+      '<path class="road main" d="M0 318 C 150 312, 300 300, 440 292"/>' +
+      '<path class="road main" d="M215 0 C 260 90, 330 190, 420 270"/>' +
+      '<path class="road" d="M440 292 C 520 300, 640 330, 800 330"/>' +
+      '<path class="road" d="M470 300 C 480 380, 470 460, 450 560"/>' +
+      '<path class="road" d="M420 270 C 500 220, 560 150, 640 0"/>' +
+      '<rect x="440" y="268" width="26" height="22" rx="4" fill="#3A5168"/>' +
+      '<text class="lbl old" x="474" y="285">Stare Miasto</text>' +
+      '<text class="lbl" x="180" y="130">Czechów</text>' +
+      '<text class="lbl" x="560" y="120">Kalinowszczyzna</text>' +
+      '<text class="lbl" x="300" y="355">Śródmieście</text>' +
+      '<text class="lbl" x="110" y="400">Czuby · LSM</text>' +
+      '<text class="lbl" x="610" y="410">Bronowice</text>' +
+      '<text class="lbl" x="430" y="520">Abramowice</text>' +
+      '<text class="lbl" x="120" y="545" style="fill:#5E89A8">Zalew Zemborzycki</text>' +
+      pins + "</svg>";
+  }
+
+  function renderMapa(arg) {
+    var filter = M[arg] ? arg : (arg && place(arg) ? null : null);
+    var sel = arg && place(arg) ? arg : null;
+    if (!filter) filter = "wszystkie";
+    var list = P.filter(function (p) { return filter === "wszystkie" || p.modul.indexOf(filter) >= 0; });
+    if (sel) list.sort(function (a, b) { return (b.id === sel) - (a.id === sel); });
+
+    var filters = [["wszystkie", "Wszystkie"]].concat(ORDER.map(function (k) { return [k, M[k].nazwa]; })).map(function (f) {
+      return '<button type="button" class="filter' + (filter === f[0] ? " on" : "") + '" aria-pressed="' + (filter === f[0]) + '" data-go="mapa' + (f[0] === "wszystkie" ? "" : "/" + f[0]) + '">' + f[1] + "</button>";
+    }).join("");
+
+    var cards = list.map(function (p) {
+      var no = pinNo(p.id);
+      return '<article class="place' + (sel === p.id ? " sel" : "") + '" id="p-' + p.id + '">' +
+        '<div class="place-top"><span class="pno' + (no ? "" : " none") + '" aria-hidden="true">' + (no || "–") + "</span><div>" +
+        "<h3>" + esc(p.nazwa) + "</h3><p>" + esc(p.opis) + "</p>" +
+        '<dl class="facts"><dt>Adres</dt><dd>' + esc(p.adres) + "</dd><dt>Kiedy</dt><dd>" + esc(p.godziny) + "</dd>" + (p.telefon ? "<dt>Telefon</dt><dd class=\"num\">" + esc(p.telefon) + "</dd>" : "") + "</dl>" +
+        '<div class="row">' + (p.darmowe ? '<span class="tag free">za darmo</span>' : "") +
+        (p.telefon ? '<a class="btn call" href="' + tel(p.telefon) + '" data-call="' + esc(p.telefon) + '" data-label="' + esc(p.nazwa) + '">' + ICO.phone + "Zadzwoń</a>" : "") +
+        '<a class="btn" href="' + esc(p.link) + '" target="_blank" rel="noopener">' + ICO.link + "Źródło</a>" +
+        (p.id === "feniks" ? '<a class="btn" href="#przypomnienia/sroda">' + ICO.bell + "Przypomnij w środę</a>" : "") +
+        "</div></div></div></article>";
+    }).join("");
+
+    view.innerHTML =
+      '<header class="head"><div><h1 class="h1">Mapa pomocy w Lublinie</h1><p class="lead">Miejsca, w których zrobisz następny krok. Większość bez skierowania i za darmo.</p></div></header>' +
+      '<div class="filters" role="group" aria-label="Filtr modułu">' + filters + "</div>" +
+      '<div class="map-wrap"><div class="map">' + mapSvg(filter, sel) + '<span class="map-note">Mapa schematyczna, nie w skali · dane z oficjalnych stron, do weryfikacji</span></div>' +
+      '<div class="places">' + cards + "</div></div>";
+  }
+
+  /* ================= 5. PRZYPOMNIENIA ================= */
+  function renderPrzyp(arg) {
+    if (arg && PRZYP.some(function (p) { return p.id === arg; })) { S.przyp[arg] = true; S.zapisane = null; save(); }
+    var items = PRZYP.filter(function (p) { return p.stale || S.przyp[p.id]; });
+    var on = items.filter(function (p) { return S.przyp[p.id]; });
+
+    var toggles = items.map(function (p) {
+      return '<button type="button" class="tog" role="switch" aria-checked="' + !!S.przyp[p.id] + '" data-tog="' + p.id + '">' +
+        '<span class="ti">' + (p.id === "samobadanie" ? ICO.calendar : p.id === "mechanik" ? ICO.wrench : ICO.bell) + "</span>" +
+        "<span><b>" + esc(p.tytul) + "</b><span>" + esc(p.opis) + '</span></span><span class="switch" aria-hidden="true"></span></button>';
+    }).join("");
+
+    var right;
+    if (S.zapisane) {
+      right = '<section class="saved" aria-live="polite"><span class="stamp zielony">Zapisane</span><h2 class="h2">Przypomnimy Ci</h2><p class="muted">' +
+        (S.kanal === "push" ? "Powiadomieniem w tej przeglądarce." : S.kanal === "sms" ? "SMS-em." : "E-mailem.") + "</p><ul>" +
+        on.map(function (p) { return "<li>" + esc(p.tytul) + "</li>"; }).join("") +
+        '</ul><div class="row" style="margin-top:20px"><button type="button" class="btn" data-edit>Zmień</button><a class="btn" href="#deska">Wróć do deski</a></div></section>';
+    } else {
+      var needContact = S.kanal !== "push";
+      var ok = on.length && S.zgoda && (!needContact || S.kontakt.trim().length > 4);
+      right = '<section class="form-box"><h2 class="h2">Jak mamy przypominać?</h2>' +
+        '<div class="seg" role="group" aria-label="Kanał">' + [["push", "Przeglądarka"], ["sms", "SMS"], ["email", "E-mail"]].map(function (c) {
+          return '<button type="button" aria-pressed="' + (S.kanal === c[0]) + '" data-kanal="' + c[0] + '">' + c[1] + "</button>";
+        }).join("") + "</div>" +
+        (needContact ? '<div class="field"><label for="kontakt">' + (S.kanal === "sms" ? "Numer telefonu" : "Adres e-mail") + '</label><input id="kontakt" autocomplete="off" value="' + esc(S.kontakt) + '" placeholder="' + (S.kanal === "sms" ? "np. 600 000 000 (fikcyjny na pokaz)" : "np. kuba@example.com (fikcyjny na pokaz)") + '"><small>Tylko do przypomnień. Bez imienia i nazwiska.</small></div>' : "") +
+        '<div class="sms-preview"><b>Tak wygląda przypomnienie</b>PIT STOP: czas na przegląd. Szczegóły w aplikacji.</div>' +
+        '<button type="button" class="consent" role="checkbox" aria-checked="' + S.zgoda + '" data-zgoda><span class="box">' + ICO.check.replace("<svg", '<svg aria-hidden="true"') + "</span>" +
+        "<span><b>Zgadzam się na przypomnienia.</b> Zapisujemy tylko kontakt i termin – żadnych wyników ani informacji o zdrowiu. Treść nie mówi, czego dotyczy. Zgodę wycofasz jednym kliknięciem. Administrator: Miasto Lublin (do potwierdzenia w DPIA).</span></button>" +
+        '<button type="button" class="btn primary big" data-save' + (ok ? "" : " disabled") + ">Zapisz przypomnienia</button>" +
+        (on.length ? "" : '<p class="muted" style="font-size:.9rem">Włącz co najmniej jedno przypomnienie po lewej.</p>') +
+        "</section>";
+    }
+
+    view.innerHTML =
+      '<header class="head"><div><h1 class="h1">Przypomnienia</h1><p class="lead">Jak przegląd auta: ktoś musi przypomnieć. Wybierz, o czym, i jak.</p></div></header>' +
+      '<div class="rem"><section><div class="toggles">' + toggles + "</div></section>" + right + "</div>";
+  }
+
+  /* ================= 6. MECHANIK ================= */
+  function renderMechanik(arg) {
+    if (window.MechanikView) return window.MechanikView.render(view, arg, api);
+    view.innerHTML = '<header class="head"><div><h1 class="h1">Mechanik</h1><p class="lead">Czat z asystentem AI – w budowie (zadanie U09b).</p></div></header>' +
+      '<div class="placeholder"><p class="muted">Tu pojawi się czat. Rozmowy są już przygotowane w <code>dane/mechanik.js</code>.</p><div class="chips">' +
+      MECH.rozmowy.map(function (r) { return '<span class="chip">' + esc(r.pytanie) + "</span>"; }).join("") + "</div></div>";
+  }
+
+  /* ---------- arkusz: zadzwoń / człowiek ---------- */
+  var sheet = document.getElementById("sheet"), card = document.getElementById("sheetCard"), lastFocus = null;
+  function openSheet(html) {
+    lastFocus = document.activeElement;
+    card.innerHTML = html; sheet.hidden = false;
+    var f = card.querySelector("a,button"); if (f) f.focus();
+  }
+  function closeSheet() { if (sheet.hidden) return; sheet.hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+  function openCall(num, label) {
+    openSheet('<h2 id="sheetTitle">Zadzwoń</h2><p>' + esc(label || "") + '</p><p class="number">' + esc(num) + "</p>" +
+      '<p>Na komputerze? Wybierz ten numer na telefonie. Połączenie jest bezpłatne' + (num === "112" ? "" : " lub w cenie zwykłego połączenia") + ".</p>" +
+      '<div class="row"><a class="btn call big" href="' + tel(num) + '">' + ICO.phone + "Połącz</a><button type=\"button\" class=\"btn big\" data-close>Zamknij</button></div>");
+  }
+  function openHuman() {
+    var c = MECH.czlowiek;
+    openSheet('<h2 id="sheetTitle">' + esc(c.tytul) + "</h2><p>" + esc(c.opis) + '</p><p class="muted" style="margin-top:12px"><b style="color:var(--text)">Dyżur:</b> ' + esc(c.dyzur) + "</p>" +
+      '<div class="row"><a class="btn call big" href="tel:800702222">' + ICO.phone + "800 70 2222 (24/7)</a>" +
+      '<button type="button" class="btn big" data-callback>Poproś o kontakt</button></div>');
+  }
+  var toastEl = document.getElementById("toast"), toastT;
+  function toast(msg) { toastEl.textContent = msg; toastEl.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { toastEl.hidden = true; }, 3200); }
+
+  var api = { go: go, openCall: openCall, openHuman: openHuman, toast: toast, place: place, icons: ICO, esc: esc, state: S, save: save };
+
+  /* ---------- zdarzenia ---------- */
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back]");
+    if (!t) return;
+    if (t.hasAttribute("data-call")) { e.preventDefault(); openCall(t.getAttribute("data-call"), t.getAttribute("data-label")); return; }
+    if (t.hasAttribute("data-back") && quiz && quiz.i > 0) { e.preventDefault(); quiz.i--; renderModul(quiz.modul); return; }
+    if (t.hasAttribute("data-go")) { e.preventDefault(); go(t.getAttribute("data-go")); return; }
+    if (t.hasAttribute("data-human")) { openHuman(); return; }
+    if (t.hasAttribute("data-close")) { closeSheet(); return; }
+    if (t.hasAttribute("data-callback")) { closeSheet(); toast("Prośba wysłana (prototyp). Konsultant oddzwoni w godzinach dyżuru."); return; }
+    if (t.hasAttribute("data-reset")) { try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
+    if (t.hasAttribute("data-ans")) { answer(+t.getAttribute("data-ans")); return; }
+    if (t.hasAttribute("data-pod")) { var r = M.podwozie.wyniki[t.getAttribute("data-pod")]; setWynik("podwozie", { kolor: r.kolor, tytul: r.tytul, opis: r.opis, score: 0, max: 0 }); return; }
+    if (t.hasAttribute("data-pin")) { go("mapa/" + t.getAttribute("data-pin")); return; }
+    if (t.hasAttribute("data-tog")) { var id = t.getAttribute("data-tog"); S.przyp[id] = !S.przyp[id]; S.zapisane = null; save(); renderPrzyp(); focusSel('[data-tog="' + id + '"]'); return; }
+    if (t.hasAttribute("data-kanal")) { S.kanal = t.getAttribute("data-kanal"); save(); renderPrzyp(); focusSel('[data-kanal="' + S.kanal + '"]'); return; }
+    if (t.hasAttribute("data-zgoda")) { S.zgoda = !S.zgoda; save(); renderPrzyp(); focusSel("[data-zgoda]"); return; }
+    if (t.hasAttribute("data-save")) { S.zapisane = Date.now(); save(); renderPrzyp(); toast("Przypomnienia zapisane."); return; }
+    if (t.hasAttribute("data-edit")) { S.zapisane = null; save(); renderPrzyp(); return; }
+  });
+  function focusSel(sel) { var el = view.querySelector(sel); if (el) el.focus(); }
+
+  document.addEventListener("input", function (e) {
+    if (e.target.id === "kontakt") {
+      S.kontakt = e.target.value; save();
+      var b = view.querySelector("[data-save]");
+      if (b) b.disabled = !(PRZYP.some(function (p) { return S.przyp[p.id]; }) && S.zgoda && S.kontakt.trim().length > 4);
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { closeSheet(); return; }
+    if (quiz && sheet.hidden && /^[1-9]$/.test(e.key) && !e.target.closest("input,textarea")) {
+      var n = +e.key - 1, m = M[quiz.modul], q = m.pytania[quiz.i], opts = q.odpowiedzi || m.odpowiedzi;
+      if (n < opts.length) answer(n);
+    }
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-pin]")) { e.preventDefault(); go("mapa/" + e.target.getAttribute("data-pin")); }
+  });
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
