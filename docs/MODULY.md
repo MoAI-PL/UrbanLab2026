@@ -99,4 +99,4 @@ W `makieta/dane/miejsca.js` jako `window.TELEFONY`. Wszystkie mają status „ka
 | 112 | numer alarmowy |
 | 800 70 2222 | Centrum Wsparcia dla osób w kryzysie psychicznym, całą dobę |
 | 733 588 900 | Telefon zaufania CIK Lublin, całą dobę |
-| 116 123 | telefon zaufania dla dorosłych w kryzysie emocjonalnym (godziny do sprawdzenia) |
+| 116 123 | telefon zaufania dla dorosłych w kryzysie emocjonalnym (całą dobę) |

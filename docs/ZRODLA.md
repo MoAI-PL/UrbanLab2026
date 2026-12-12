@@ -47,7 +47,7 @@ Każdą tezę zamieniamy na `[ŹRÓDŁO: Px/Ux/Nx]` albo skreślamy.
 | Ryzykowne picie i używki są częstsze u młodych mężczyzn | → U1 (narkotyki, 15–34), U2 (alkohol, mężczyźni ogółem) |
 | Miasto ma gminny program profilaktyki uzależnień | → L1 |
 | Lublin ma miejskie programy zdrowotne i punkty pomocy psychologicznej | → L2, M1–M3 |
-| NFZ/MZ nie mają dedykowanego bilansu zdrowia dla młodych mężczyzn | `[DO SPRAWDZENIA]` |
+| NFZ/MZ nie mają dedykowanego bilansu zdrowia dla młodych mężczyzn | **Nieprawda.** Bilans „Moje Zdrowie” działa od 5.05.2025 (wiek 20+). Teza usunięta; luką jest brak kroku w Lublinie po wyniku, nie brak bilansu |
 
 ### 1.5 Trzy liczby na slajd 2
 
@@ -74,7 +74,7 @@ Sprawdzone wyszukiwaniem 12.12.2026, status `kandydat`: **każdy link kliknąć 
 | N2. Mosznowładcy: USG jąder 18–40 lat i PSA 40+, mobilny gabinet w galeriach i firmach; bez dokumentacji i późniejszego dostępu do wyników | Fundacja Nie Warto (Katowice) | mężczyźni | Wydarzenie jednorazowe, bez „co dalej” i przypomnień; obecność w Lublinie `[DO SPRAWDZENIA]` | https://mosznowladcy.pl · https://zdrowy.wroclaw.pl/mosznowladcy-wroclaw-dominikanska-usg-psa-listopad-2026 |
 | N3. Movember Polska (listopad: samobadanie jąder, psychika, prostata) | m.in. Fundacja Nie Warto, partnerzy | mężczyźni | Raz w roku; informuje, nie prowadzi do konkretnego miejsca w Lublinie | https://www.zwrotnikraka.pl/movember-wasopad-w-polsce |
 
-**Luka (roboczo do slajdu 9):** Lublin i NFZ mają leczenie, pomoc kryzysową i bilans zdrowia; kampanie informują raz w roku. Brakuje „mostu”: czegoś, co o 23:00 w telefonie, bez wstydu i bez konta wskaże konkretny krok i potem o nim przypomni. Nie znaleziono programu skierowanego wprost do mężczyzn 18–30 (hipoteza, nie fakt) `[DO SPRAWDZENIA u mentora]`.
+**Luka (roboczo do slajdu 9):** Lublin i NFZ mają leczenie, pomoc kryzysową i bilans zdrowia; kampanie i badania w terenie odbywają się raz w roku, w określone dni. Brakuje „mostu”: czegoś, co o 23:00 w telefonie, bez wstydu i bez konta wskaże konkretny krok i potem o nim przypomni. Nie znaleziono programu skierowanego wprost do mężczyzn 18–30 (hipoteza, nie fakt) `[DO SPRAWDZENIA u mentora]`.
 
 **Z czego Miasto mogłoby finansować projekt** `[DO SPRAWDZENIA u mentora]`:
 
@@ -98,7 +98,7 @@ Kandydaci znalezieni na oficjalnych stronach 12.12.2026. **Do ręcznego sprawdze
 |---|---|---|---|---|---|---|---|---|
 | M1 | Centrum Interwencji Kryzysowej w Lublinie (jednostka Miasta) | Głowa | ul. Probostwo 6a | 81 466 55 46; całodobowy telefon zaufania 733 588 900 | pn–pt 7–19, sob 7–15 | tak | https://bip.lublin.eu/jednostki-organizacyjne-miasta-lublin/jednostki-budzetowe-opieki-spolecznej-i-pracy/centrum-interwencji-kryzysowej-w-lublinie,17,23660,2.html · https://cik.lublin.eu/o-nas/poznaj-nas | kandydat |
 | M2 | Centrum Zdrowia Psychicznego „EX Cordis”, punkt zgłoszeniowo-koordynacyjny | Głowa | ul. Lwowska 12 | 783 703 500 lub 783 403 200 | `[DO SPRAWDZENIA]` | tak, NFZ, bez skierowania | https://lublin.eu/mieszkancy/zdrowie/aktualnosci/ogolnopolski-dzien-walki-z-depresja,735,1345,1.html | kandydat |
-| M3 | Centrum Zdrowia Psychicznego VIAMED, punkt zgłoszeniowo-koordynacyjny | Głowa | ul. Szewska 4/7 (wg lublin.eu: Szewska 6a) `[DO SPRAWDZENIA]` | 81 506 58 58 | całodobowo | tak, NFZ, bez skierowania | https://czp.viamed.pl | kandydat |
+| M3 | Centrum Zdrowia Psychicznego VIAMED, punkt zgłoszeniowo-koordynacyjny | Głowa | ul. Szewska 4/7 (wg lublin.eu: Szewska 6a) `[DO SPRAWDZENIA]` | 690 212 312 (całodobowy dyżur psychologa) | całodobowo | tak, NFZ, bez skierowania | https://czp.viamed.pl | kandydat |
 | M4 | Ośrodek Wczesnej Interwencji dla Osób z Problemem Alkoholowym i ich Rodzin (CIK) | Paliwo | `[DO SPRAWDZENIA]` | 81 466 54 23 | `[DO SPRAWDZENIA]` | tak | https://cik.lublin.eu/o-nas/poznaj-nas | kandydat |
 | M5 | FENIKS Profilaktyka i Terapia Uzależnień: rozmowa motywująca / terapia (program Miasta 2026, bez zapisów) | Paliwo | ul. Środkowa 13/9 | — | śr 17–19, czw 13–16 (wybrane daty) | tak | https://lublin.eu/mieszkancy/zdrowie/aktualnosci/bezplatna-pomoc-specjalistyczna-dla-osob-zmagajacych-sie-z-uzaleznieniem,754,1345,1.html | kandydat |
 | M6 | Stowarzyszenie „OdNowa” Centrum Wsparcia i Leczenia Uzależnień (program Miasta 2026) | Paliwo | ul. Głęboka 17 | — | śr 17–19 (wybrane daty) | tak | jw. | kandydat |
@@ -138,19 +138,19 @@ Liczby, adresy i telefony ze slajdów (`docs/SLAJDY.md`, gałąź `u15-slajdy`),
 | Slajd / karta | Teza | Źródło | OK? | Kto sprawdził |
 |---|---|---|---|---|
 | 9 slajd | „Kampanie (Movember, Mosznowładcy) informują raz w roku” | https://mosznowladcy.pl · https://www.zwrotnikraka.pl/movember-wasopad-w-polsce | **BŁĄD:** Mosznowładcy robią bezpłatne USG jąder (w Lublinie był 8.10.2026). Propozycja: „Kampanie i badania w terenie są raz w roku, w określone dni.” | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
-| 6 slajd / demo / aplikacja | FENIKS i OdNowa: „śr 17:00–19:00”, przypomnienie „w środę” | artykuł lublin.eu (FENIKS, OdNowa 2026) | **BŁĄD:** terminy w artykule kończą się 28.10.2026, latem jest przerwa. Nie mówić, że spotkanie jest „w środę”. OdNowa: rozmowa motywująca 14–17, terapia 17–19. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
-| mapa | VIAMED, całodobowo, tel. 81 506 58 58 | https://czp.viamed.pl | **DO POPRAWY:** adres Szewska 4/7 OK; całodobowy dyżur psychologa to **690 212 312**. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
-| mapa | Ośrodek Wczesnej Interwencji: „adres podają przy zapisie” | https://cik.lublin.eu/o-nas/poznaj-nas | **DO POPRAWY:** ul. Północna 3. Telefon 81 466 54 23 OK. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 6 slajd / demo / aplikacja | FENIKS i OdNowa: „śr 17:00–19:00”, przypomnienie „w środę” | artykuł lublin.eu (FENIKS, OdNowa 2026) | poprawione 12.12: makieta i pitch nie obiecują konkretnej środy (terminy kończą się 28.10.2026). OdNowa: rozmowa motywująca 14–17, terapia 17–19. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | VIAMED, całodobowo, tel. 81 506 58 58 | https://czp.viamed.pl | poprawione 12.12 w `makieta/dane/miejsca.js` (690 212 312). | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| mapa | Ośrodek Wczesnej Interwencji: „adres podają przy zapisie” | https://cik.lublin.eu/o-nas/poznaj-nas | poprawione 12.12 (ul. Północna 3). Telefon 81 466 54 23 OK. | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | mapa | CIK, ul. Probostwo 6a, 81 466 55 46; całodobowy 733 588 900 | https://cik.lublin.eu/o-nas/poznaj-nas · BIP lublin.eu | OK (godziny pn–pt 7–19, sob 7–15 niepotwierdzone) | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | mapa | EX Cordis, ul. Lwowska 12, 783 703 500 | lublin.eu (Dzień walki z depresją) | OK | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | mapa | Poradnia uzależnień, ul. Abramowicka 4b, 81 728 63 73, pn–pt 8–20 | https://www.snzoz.lublin.pl/index.php?s=2&l=10 | OK (rejestracja telefoniczna 7:15–14:35) | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | mapa | COZL, ul. Jaczewskiego 7, rejestracja 81 454 15 00 | https://cozl.pl | telefon OK (pn–pt 7–18); adres i wymóg skierowania niepotwierdzone | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | telefony | 800 70 2222, całą dobę, bezpłatnie | https://centrumwsparcia.pl | OK | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
-| telefony | 116 123: „godziny do sprawdzenia” | https://116sos.pl | **DO POPRAWY:** działa całą dobę (24/7). | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| telefony | 116 123: „godziny do sprawdzenia” | https://116sos.pl | poprawione 12.12 (całą dobę). | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | 2 slajd, karta | 3975 i 801 (ok. 8 na 10); 18,7% i 5,3%; 22,8% | sekcja 1.5 (P1, U1, N1) | OK: otwarte i potwierdzone wcześniej przy U03 | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | 8 slajd, karta | 111 000 + 48 870 = 159 870; ok. 80 zł; ok. 49 tys. rocznie | `docs/BUDZET.md` | OK: sumy się zgadzają; stawki to założenia zespołu | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | 4, 8 slajd, karta | 2 000; 25%; 500; 20% | `docs/WSKAZNIKI.md` | OK: zgodne; to cele `[ZAŁOŻENIE]` | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
-| 5, 8 slajd | panel Miasta „na żywo” | `docs/ZADANIA.md` U09c | **UWAGA:** U09c w toku; bez panelu nie mówić, że jest | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
-| karta | partner „Klaster Lubelska Medycyna” | brak w tym pliku | **DO SPRAWDZENIA** albo usunąć | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| 5, 8 slajd | panel Miasta „na żywo” | `docs/ZADANIA.md` U09c | panel jest gotowy (U09c), ale na danych przykładowych: mówić „dane przykładowe” | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+| karta | partner „Klaster Lubelska Medycyna” | brak w tym pliku | usunięty z karty 12.12 (brak potwierdzenia; zostaje jako pomysł w `docs/PLAN.md`) | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 
-**Ponowne sprawdzenie `prezentacja/index.html` (12.12, ok. 11:50):** liczby na slajdach 2, 4 i 8 zgodne ze źródłami, `WSKAZNIKI.md` i `BUDZET.md`; slajd 9 (Mosznowładcy) poprawiony. Otwarte: slajd 9 „Pomoc na miejscu zwykle w godzinach pracy” bez źródła (CIK i VIAMED działają całą dobę); `docs/PITCH.md` mówi „Przypomnij w środę”.
+**Ponowne sprawdzenie `prezentacja/index.html` (12.12, ok. 11:50):** liczby na slajdach 2, 4 i 8 zgodne ze źródłami, `WSKAZNIKI.md` i `BUDZET.md`; slajd 9 (Mosznowładcy) poprawiony. Poprawione 12.12: slajd 9 „Pomoc na miejscu zwykle w godzinach pracy” (telefony kryzysowe działają całą dobę, na slajdzie nie obiecujemy godzin); pitch i makieta bez „w środę”.

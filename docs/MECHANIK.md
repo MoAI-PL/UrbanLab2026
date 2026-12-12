@@ -33,8 +33,8 @@ Każda odpowiedź: prosty język, bez oceny objawów, **kończy się konkretnym 
 Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony przed jury.
 
 ### 1. „Mam żółtą kontrolkę Paliwo. Co dalej?”
-- **Odpowiedź:** żółta kontrolka to nie wyrok ani diagnoza; picie zaczyna kosztować (sen, forma, kasa). Najprostszy krok: jedna bezpłatna rozmowa ze specjalistą bez zapisów (FENIKS, śr 17–19) albo telefon do OWI CIK.
-- **Akcje:** pokaż na mapie (FENIKS) · zadzwoń 81 466 54 23 · przypomnij w środę
+- **Odpowiedź:** żółta kontrolka to nie wyrok ani diagnoza; picie zaczyna kosztować (sen, forma, kasa). Najprostszy krok: jedna bezpłatna rozmowa ze specjalistą bez zapisów (FENIKS; aktualny termin sprawdzić na lublin.eu) albo telefon do OWI CIK.
+- **Akcje:** pokaż na mapie (FENIKS) · zadzwoń 81 466 54 23 · przypomnij o spotkaniu
 - **Źródła:** `ZRODLA.md` M4, M5
 
 ### 2. „Wyczułem guzek na jądrze.”

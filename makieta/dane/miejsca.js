@@ -35,7 +35,7 @@ window.MIEJSCA = [
     "adres": "ul. Szewska 4/7",
     "godziny": "całodobowo",
     "darmowe": true,
-    "telefon": "81 506 58 58",
+    "telefon": "690 212 312",
     "link": "https://czp.viamed.pl",
     "geo": [51.25062, 22.56516]
   },
@@ -117,5 +117,5 @@ window.TELEFONY = [
   { "numer": "800 70 2222", "opis": "Centrum Wsparcia dla osób w kryzysie psychicznym", "kiedy": "całą dobę, bezpłatnie" },
   { "numer": "733 588 900", "opis": "Telefon Zaufania CIK Lublin – dyżur psychologa", "kiedy": "całą dobę" },
   { "numer": "112", "opis": "Zagrożenie życia – numer alarmowy", "kiedy": "całą dobę" },
-  { "numer": "116 123", "opis": "Telefon zaufania dla dorosłych w kryzysie emocjonalnym", "kiedy": "godziny: do sprawdzenia" }
+  { "numer": "116 123", "opis": "Telefon zaufania dla dorosłych w kryzysie emocjonalnym", "kiedy": "całą dobę" }
 ];
