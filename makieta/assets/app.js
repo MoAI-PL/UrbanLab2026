@@ -59,7 +59,7 @@
     { id: "samobadanie", tytul: "Samobadanie – co miesiąc", opis: "1. dnia miesiąca, 20:00 · 3 minuty pod prysznicem", stale: true },
     { id: "przeglad", tytul: "Przegląd PIT STOP – co 12 miesięcy", opis: "wszystkie 3 kontrolki od nowa", stale: true },
     { id: "mechanik", tytul: "Wróć do Mechanika – za tydzień", opis: "sprawdzimy, czy krok się udał", stale: true },
-    { id: "sroda", tytul: "Rozmowa w FENIKS – środa 17:00", opis: "ul. Środkowa 13/9 · bez zapisów, za darmo" },
+    { id: "sroda", tytul: "Rozmowa w FENIKS – sprawdź termin", opis: "ul. Środkowa 13/9 · bez zapisów, za darmo" },
     { id: "jutro", tytul: "Zadzwoń do przychodni – jutro 9:00", opis: "umów wizytę u lekarza rodzinnego" },
     { id: "miesiac", tytul: "Wróć do tematu – za miesiąc", opis: "bez presji, tylko przypomnienie" }
   ];
@@ -447,7 +447,7 @@
         '<div class="row">' + (p.darmowe ? '<span class="tag free">za darmo</span>' : "") +
         (p.telefon ? '<a class="btn call" href="' + tel(p.telefon) + '" data-call="' + esc(p.telefon) + '" data-label="' + esc(p.nazwa) + '">' + ICO.phone + "Zadzwoń</a>" : "") +
         '<a class="btn" href="' + esc(p.link) + '" target="_blank" rel="noopener">' + ICO.link + "Źródło</a>" +
-        (p.id === "feniks" ? '<a class="btn" href="#przypomnienia/sroda">' + ICO.bell + "Przypomnij w środę</a>" : "") +
+        (p.id === "feniks" ? '<a class="btn" href="#przypomnienia/sroda">' + ICO.bell + "Przypomnij o spotkaniu</a>" : "") +
         "</div></div></div></article>";
     }).join("");
 

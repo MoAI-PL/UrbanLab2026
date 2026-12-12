@@ -16,13 +16,13 @@ window.MECHANIK = {
       "slowa": ["paliwo", "żółt", "zolt", "pij", "pić", "pici", "alkohol", "chlam", "kac", "piwo", "wódk", "wodk", "co dalej"],
       "odpowiedz": [
         "Żółta kontrolka to nie wyrok i nie diagnoza. Znaczy tyle: pijesz w sposób, który z czasem zaczyna kosztować – sen, formę, kasę, czasem relacje.",
-        "Najprostszy krok: jedna rozmowa ze specjalistą, za darmo i bez zapisów. W środy 17:00–19:00 przy ul. Środkowej 13/9. Przychodzisz, gadasz, nikt Cię nigdzie nie zapisuje.",
+        "Najprostszy krok: jedna rozmowa ze specjalistą, za darmo i bez zapisów. Zwykle w środy po południu, przy ul. Środkowej 13/9 (aktualny termin sprawdź na lublin.eu). Przychodzisz, gadasz, nikt Cię nigdzie nie zapisuje.",
         "Wolisz najpierw zadzwonić? Ośrodek Wczesnej Interwencji przy CIK: 81 466 54 23."
       ],
       "akcje": [
         { "typ": "map", "etykieta": "Pokaż na mapie", "cel": "feniks" },
         { "typ": "call", "etykieta": "Zadzwoń: 81 466 54 23", "cel": "81 466 54 23" },
-        { "typ": "reminder", "etykieta": "Przypomnij mi w środę", "cel": "sroda" }
+        { "typ": "reminder", "etykieta": "Przypomnij mi o spotkaniu", "cel": "sroda" }
       ]
     },
     {
