@@ -152,3 +152,5 @@ Liczby, adresy i telefony ze slajdów (`docs/SLAJDY.md`, gałąź `u15-slajdy`),
 | 4, 8 slajd, karta | 2 000; 25%; 500; 20% | `docs/WSKAZNIKI.md` | OK: zgodne; to cele `[ZAŁOŻENIE]` | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | 5, 8 slajd | panel Miasta „na żywo” | `docs/ZADANIA.md` U09c | **UWAGA:** U09c w toku; bez panelu nie mówić, że jest | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
 | karta | partner „Klaster Lubelska Medycyna” | brak w tym pliku | **DO SPRAWDZENIA** albo usunąć | Claude (na zlecenie bartektymochowicz-collab), 12.12 |
+
+**Ponowne sprawdzenie `prezentacja/index.html` (12.12, ok. 11:50):** liczby na slajdach 2, 4 i 8 zgodne ze źródłami, `WSKAZNIKI.md` i `BUDZET.md`; slajd 9 (Mosznowładcy) poprawiony. Otwarte: slajd 9 „Pomoc na miejscu zwykle w godzinach pracy” bez źródła (CIK i VIAMED działają całą dobę); `docs/PITCH.md` mówi „Przypomnij w środę”.
