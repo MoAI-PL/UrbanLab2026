@@ -45,7 +45,7 @@ window.MECHANIK = {
       "id": "sen",
       "kryzys": false,
       "pytanie": "Od miesięcy nie mogę spać.",
-      "slowa": ["spać", "spac", "sen", "bezsenn", "zmęcz", "zmecz", "stres", "głowa", "glowa", "nerw"],
+      "slowa": ["spać", "spac", "śpię", "spie", "bezsenn", "nie mogę zasnąć", "nie moge zasnac", "zmęcz", "zmecz", "stres", "głowa", "glowa", "nerw"],
       "odpowiedz": [
         "Kilka miesięcy słabego snu to sygnał, żeby coś z tym zrobić – nie trzeba czekać, aż będzie gorzej.",
         "W Lublinie możesz wejść do Centrum Zdrowia Psychicznego bez skierowania i bez zapisów, za darmo. Na start rozmawiasz z psychologiem albo pielęgniarką, a oni układają plan.",
@@ -77,7 +77,7 @@ window.MECHANIK = {
       "id": "kryzys",
       "kryzys": true,
       "pytanie": "Nie widzę sensu. Myślę, żeby to wszystko skończyć.",
-      "slowa": ["skończyć", "skonczyc", "zabić", "zabic", "samobój", "samoboj", "nie chcę żyć", "nie chce zyc", "nie widzę sensu", "nie widze sensu", "umrzeć", "umrzec", "zniknąć", "zniknac"],
+      "slowa": ["skończyć ze sobą", "skonczyc ze soba", "wszystko skończyć", "wszystko skonczyc", "skończyć z tym wszystkim", "skonczyc z tym wszystkim", "zabić się", "zabic sie", "zabiję się", "zabije sie", "samobój", "samoboj", "nie chcę żyć", "nie chce zyc", "nie chcę już żyć", "nie chce juz zyc", "nie widzę sensu", "nie widze sensu", "chcę umrzeć", "chce umrzec", "zniknąć na zawsze", "zniknac na zawsze"],
       "odpowiedz": [
         "Dobrze, że to napisałeś. To, co czujesz, jest ważne i nie musisz z tym zostać sam.",
         "Teraz najważniejsza jest rozmowa z człowiekiem. Zadzwoń pod 800 70 2222 – psycholog odbiera całą dobę, za darmo. W Lublinie: 733 588 900.",

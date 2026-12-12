@@ -87,7 +87,7 @@
     if (name !== "modul") quiz = null;
     if (name === "modul" && M[arg]) renderModul(arg);
     else if (name === "wynik" && S.wyniki[arg]) renderWynik(arg);
-    else if (name === "mapa") renderMapa(arg);
+    else if (name === "mapa") renderMapa(parts.slice(1));
     else if (name === "przypomnienia") renderPrzyp(arg);
     else if (name === "mechanik") renderMechanik(arg);
     else renderDeska();
@@ -143,7 +143,7 @@
       ? '<a class="btn primary big" href="#modul/' + next + '">' + (c ? "Dalej: " + M[next].nazwa : "Zacznij przegląd – 10 min") + ICO.arrow + "</a>"
       : '<a class="btn primary big" href="#mechanik">Zapytaj Mechanika, co dalej' + ICO.arrow + "</a>";
 
-    var log = S.log.length ? S.log.slice().reverse().map(function (e) {
+    var log = S.log.length ? S.log.slice(-5).reverse().map(function (e) {
       return '<div class="log-row"><span class="when">' + esc(e.data) + '</span><span><b>' + esc(M[e.modul].nazwa) + " – " + esc(e.tytul) + "</b><span>" + esc(e.krok) + '</span></span><span class="stamp ' + e.kolor + '">' + KOLOR[e.kolor].stamp + "</span></div>";
     }).join("") : '<p class="log-empty">Pusto. Pierwszy wpis pojawi się po pierwszej kontrolce.</p>';
 
@@ -203,12 +203,16 @@
       "</aside></div>";
   }
 
+  var answering = false;
   function answer(i) {
+    if (answering || !quiz) return;
+    answering = true;
     var m = M[quiz.modul];
     quiz.odp[quiz.i] = i;
     var btns = view.querySelectorAll(".ans");
     btns.forEach(function (b, j) { b.classList.toggle("sel", j === i); b.setAttribute("aria-checked", j === i); });
     setTimeout(function () {
+      answering = false;
       if (!quiz) return;
       if (quiz.i < m.pytania.length - 1) { quiz.i++; renderModul(quiz.modul); view.focus({ preventScroll: true }); }
       else finishTest();
@@ -334,20 +338,24 @@
       pins + "</svg>";
   }
 
-  function renderMapa(arg) {
-    var filter = M[arg] ? arg : (arg && place(arg) ? null : null);
-    var sel = arg && place(arg) ? arg : null;
-    if (!filter) filter = "wszystkie";
+  var mapFilter = "wszystkie";
+  function mapHash(filter, id) { return "mapa" + (filter && filter !== "wszystkie" ? "/" + filter : "") + (id ? "/" + id : ""); }
+  function renderMapa(args) {
+    var filter = null, sel = null;
+    (args || []).forEach(function (a) { if (M[a]) filter = a; else if (a && place(a)) sel = a; });
+    if (!filter) filter = sel ? mapFilter : "wszystkie";
+    /* wybrane miejsce spoza filtra: pokaż je, przełączając na „Wszystkie” */
+    if (sel && filter !== "wszystkie" && place(sel).modul.indexOf(filter) < 0) filter = "wszystkie";
+    mapFilter = filter;
     var list = P.filter(function (p) { return filter === "wszystkie" || p.modul.indexOf(filter) >= 0; });
-    if (sel) list.sort(function (a, b) { return (b.id === sel) - (a.id === sel); });
 
     var filters = [["wszystkie", "Wszystkie"]].concat(ORDER.map(function (k) { return [k, M[k].nazwa]; })).map(function (f) {
-      return '<button type="button" class="filter' + (filter === f[0] ? " on" : "") + '" aria-pressed="' + (filter === f[0]) + '" data-go="mapa' + (f[0] === "wszystkie" ? "" : "/" + f[0]) + '">' + f[1] + "</button>";
+      return '<button type="button" class="filter' + (filter === f[0] ? " on" : "") + '" aria-pressed="' + (filter === f[0]) + '" data-go="' + mapHash(f[0], null) + '">' + f[1] + "</button>";
     }).join("");
 
     var cards = list.map(function (p) {
       var no = pinNo(p.id);
-      return '<article class="place' + (sel === p.id ? " sel" : "") + '" id="p-' + p.id + '">' +
+      return '<article class="place' + (sel === p.id ? " sel" : "") + '" id="p-' + p.id + '" data-place="' + p.id + '" aria-current="' + (sel === p.id) + '">' +
         '<div class="place-top"><span class="pno' + (no ? "" : " none") + '" aria-hidden="true">' + (no || "–") + "</span><div>" +
         "<h3>" + esc(p.nazwa) + "</h3><p>" + esc(p.opis) + "</p>" +
         '<dl class="facts"><dt>Adres</dt><dd>' + esc(p.adres) + "</dd><dt>Kiedy</dt><dd>" + esc(p.godziny) + "</dd>" + (p.telefon ? "<dt>Telefon</dt><dd class=\"num\">" + esc(p.telefon) + "</dd>" : "") + "</dl>" +
@@ -363,11 +371,18 @@
       '<div class="filters" role="group" aria-label="Filtr modułu">' + filters + "</div>" +
       '<div class="map-wrap"><div class="map">' + mapSvg(filter, sel) + '<span class="map-note">Mapa schematyczna, nie w skali · dane z oficjalnych stron, do weryfikacji</span></div>' +
       '<div class="places">' + cards + "</div></div>";
+    if (sel) {
+      var el = document.getElementById("p-" + sel);
+      if (el) requestAnimationFrame(function () { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); });
+    }
   }
 
   /* ================= 5. PRZYPOMNIENIA ================= */
   function renderPrzyp(arg) {
-    if (arg && PRZYP.some(function (p) { return p.id === arg; })) { S.przyp[arg] = true; S.zapisane = null; save(); }
+    if (arg && PRZYP.some(function (p) { return p.id === arg; })) {
+      S.przyp[arg] = true; S.zapisane = null; save();
+      try { window.history.replaceState(null, "", "#przypomnienia"); } catch (e) { /* bez znaczenia */ }
+    }
     var items = PRZYP.filter(function (p) { return p.stale || S.przyp[p.id]; });
     var on = items.filter(function (p) { return S.przyp[p.id]; });
 
@@ -422,7 +437,7 @@
   function closeSheet() { if (sheet.hidden) return; sheet.hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   function openCall(num, label) {
     openSheet('<h2 id="sheetTitle">Zadzwoń</h2><p>' + esc(label || "") + '</p><p class="number">' + esc(num) + "</p>" +
-      '<p>Na komputerze? Wybierz ten numer na telefonie. Połączenie jest bezpłatne' + (num === "112" ? "" : " lub w cenie zwykłego połączenia") + ".</p>" +
+      '<p>Na komputerze? Wybierz ten numer na telefonie. ' + (/^(112|800)/.test(String(num).replace(/\s/g, "")) ? "Połączenie jest bezpłatne." : "Połączenie w cenie zwykłej rozmowy.") + "</p>" +
       '<div class="row"><a class="btn call big" href="' + tel(num) + '">' + ICO.phone + "Połącz</a><button type=\"button\" class=\"btn big\" data-close>Zamknij</button></div>");
   }
   function openHuman() {
@@ -438,7 +453,7 @@
 
   /* ---------- zdarzenia ---------- */
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again]");
+    var t = e.target.closest("[data-go],[data-call],[data-human],[data-close],[data-reset],[data-ans],[data-pod],[data-pin],[data-tog],[data-kanal],[data-zgoda],[data-save],[data-edit],[data-callback],[data-back],[data-restart],[data-again],[data-place]");
     if (!t) return;
     if (t.hasAttribute("data-call")) { e.preventDefault(); openCall(t.getAttribute("data-call"), t.getAttribute("data-label")); return; }
     if (t.hasAttribute("data-back") && quiz && quiz.i > 0) { e.preventDefault(); quiz.i--; renderModul(quiz.modul); return; }
@@ -446,12 +461,13 @@
     if (t.hasAttribute("data-human")) { openHuman(); return; }
     if (t.hasAttribute("data-close")) { closeSheet(); return; }
     if (t.hasAttribute("data-callback")) { closeSheet(); toast("Prośba wysłana (prototyp). Konsultant oddzwoni w godzinach dyżuru."); return; }
-    if (t.hasAttribute("data-reset")) { try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
+    if (t.hasAttribute("data-reset")) { try { localStorage.removeItem(KEY); } catch (err) { /* brak dostępu do pamięci */ } S = fresh(); api.state = S; quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Wyczyszczone. Na tym urządzeniu nie ma już żadnych Twoich danych."); go("deska"); return; }
     if (t.hasAttribute("data-restart")) { prevCount = count(); S.wyniki = {}; save(); quiz = null; if (window.MechanikView && window.MechanikView.reset) window.MechanikView.reset(); toast("Kontrolki wyzerowane. Książka serwisowa zostaje."); go("deska"); return; }
     if (t.hasAttribute("data-again")) { quiz = null; go("modul/" + t.getAttribute("data-again")); return; }
     if (t.hasAttribute("data-ans")) { answer(+t.getAttribute("data-ans")); return; }
     if (t.hasAttribute("data-pod")) { var r = M.podwozie.wyniki[t.getAttribute("data-pod")]; setWynik("podwozie", { kolor: r.kolor, tytul: r.tytul, opis: r.opis, score: 0, max: 0 }); return; }
-    if (t.hasAttribute("data-pin")) { go("mapa/" + t.getAttribute("data-pin")); return; }
+    if (t.hasAttribute("data-pin")) { go(mapHash(mapFilter, t.getAttribute("data-pin"))); return; }
+    if (t.hasAttribute("data-place")) { if (e.target.closest("a,button")) return; go(mapHash(mapFilter, t.getAttribute("data-place"))); return; }
     if (t.hasAttribute("data-tog")) { var id = t.getAttribute("data-tog"); S.przyp[id] = !S.przyp[id]; S.zapisane = null; save(); renderPrzyp(); focusSel('[data-tog="' + id + '"]'); return; }
     if (t.hasAttribute("data-kanal")) { S.kanal = t.getAttribute("data-kanal"); save(); renderPrzyp(); focusSel('[data-kanal="' + S.kanal + '"]'); return; }
     if (t.hasAttribute("data-zgoda")) { S.zgoda = !S.zgoda; save(); renderPrzyp(); focusSel("[data-zgoda]"); return; }
@@ -474,7 +490,7 @@
       var n = +e.key - 1, m = M[quiz.modul], q = m.pytania[quiz.i], opts = q.odpowiedzi || m.odpowiedzi;
       if (n < opts.length) answer(n);
     }
-    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-pin]")) { e.preventDefault(); go("mapa/" + e.target.getAttribute("data-pin")); }
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-pin]")) { e.preventDefault(); go(mapHash(mapFilter, e.target.getAttribute("data-pin"))); }
   });
 
   window.addEventListener("hashchange", route);
