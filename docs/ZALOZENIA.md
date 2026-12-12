@@ -51,6 +51,7 @@ Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
 
 | Kiedy | Decyzja | Kto | Uzasadnienie |
 |---|---|---|---|
+| 12.12 | U05 (rozmowy) wycofane. Persona, cytaty i dane bez źródła są przykładowe i podpisane „przykład ilustracyjny” / „dane przykładowe”. Liczby o rzeczywistości tylko ze źródeł | zespół | brak czasu na rozmowy; uczciwiej niż udawać badanie |
 | | Kierunek zamrożony (U06): | zespół | |
 | | Nazwa projektu: | zespół | |
 
