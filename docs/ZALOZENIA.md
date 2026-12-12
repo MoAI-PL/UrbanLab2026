@@ -20,7 +20,7 @@ Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzje podejmujemy
 
 | # | Pytanie | Odpowiedź | Kto / kiedy |
 |---|---|---|---|
-| M1 | Czy Miasto może zlecić prowadzenie projektu NGO w otwartym konkursie ofert? | | |
+| M1 | Czy Miasto może zlecić prowadzenie projektu NGO w otwartym konkursie ofert? | Nieaktualne: zespół przyjął 12.12, że właścicielem i operatorem jest Urząd Miasta Lublin | zespół, 12.12 |
 | M2 | Czy gminny program profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii może finansować moduł Paliwo i terenowe PIT STOP-y? | | |
 | M3 | Kto może być właścicielem aplikacji i administratorem danych (Wydział Zdrowia i Profilaktyki? jednostka miejska?)? | | |
 | M4 | Czy Miasto utrzyma aplikację po pilotażu i kto aktualizuje treści oraz mapę? | | |
@@ -56,6 +56,7 @@ Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
 |---|---|---|---|
 | 12.12 | U05 (rozmowy) wycofane. Persona, cytaty i dane bez źródła są przykładowe i podpisane „przykład ilustracyjny” / „dane przykładowe”. Liczby o rzeczywistości tylko ze źródeł | zespół | brak czasu na rozmowy; uczciwiej niż udawać badanie |
 | 12.12 | Kierunek zamrożony (U06): aplikacja webowa PIT STOP + Mechanik + terenowe PIT STOP-y. | bartektymochowicz-collab | porównanie niżej; makieta (U09) już na tym stoi |
+| 12.12 | Właścicielem i operatorem pilotażu jest Urząd Miasta Lublin (Wydział Zdrowia i Profilaktyki); NGO tylko jako możliwi partnerzy w terenie | zespół | jeden gospodarz aplikacji, treści i danych |
 | 12.12 | Nazwa projektu: PIT STOP Lublin | bartektymochowicz-collab | pasuje do „przeglądu technicznego”, używa jej makieta i dokumenty |
 
 ### Porównanie 3 kierunków (U06)
