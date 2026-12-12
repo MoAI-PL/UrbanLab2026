@@ -30,7 +30,7 @@ Pilotaż liczymy ostrożnie jako pełny rok kosztów B (w rzeczywistości start 
 | Utrzymanie i hosting aplikacji (miesięcy) | 12 | 300 | 3 600 | Założenie: hosting statyczny + monitoring + drobne poprawki `[DO SPRAWDZENIA]` |
 | Model AI (zapytania miesięcznie × stawka × 12; 5 000 × 0,02 zł × 12) | 12 | 100 | 1 200 | Założenie: 5 000 zapytań mies., 0,02 zł/zapytanie; stawkę sprawdzić w cenniku dostawcy `[DO SPRAWDZENIA]` |
 | Dyżury konsultanta „porozmawiaj z człowiekiem” (3 godz./tydz. × 48 tyg.) | 144 | 80 | 11 520 | Założenie: 80 zł/godz. `[DO SPRAWDZENIA – kto prowadzi dyżur]` |
-| Terenowe PIT STOP-y (11 wyjazdów × [edukator 400 + psycholog 500 + transport i materiały 150]) | 11 | 1 050 | 11 550 | Założenie zespołu; liczba wyjazdów z `PLAN.md` (10–12) `[DO SPRAWDZENIA]` |
+| Terenowe PIT STOP-y (11 wyjazdów × [edukator 400 + psycholog 500 + transport i materiały 150]) | 11 | 1 050 | 11 550 | Założenie zespołu; liczba wyjazdów z `PLAN.md` (11) `[DO SPRAWDZENIA]` |
 | Promocja w klubach, ligach, e-sporcie (koszulki, banery, QR) | 1 | 8 000 | 8 000 | Założenie zespołu `[DO SPRAWDZENIA]` |
 | Aktualizacja treści i mapy (4 kwartały) | 4 | 1 500 | 6 000 | Założenie zespołu; operator aktualizuje mapę co kwartał (`PLAN.md`) |
 | Ewaluacja (ankieta po 3 mies., raport) | 1 | 7 000 | 7 000 | Założenie zespołu `[DO SPRAWDZENIA]` |

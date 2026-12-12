@@ -11,10 +11,10 @@
 -->
 <style>
 :root{
-  --bg:#0d1218; --bg2:#121922; --panel:#161e29; --panel2:#1b2532; --line:#27323f;
-  --text:#e9e6df; --muted:#8c97a4; --dim:#5d6875;
-  --copper:#c8723a; --copper-s:#c8723a22;
-  --green:#4f9d7a; --amber:#c9a14a; --red:#b9544c;
+  --bg:#0F1720; --bg2:#121922; --panel:#161e29; --panel2:#1b2532; --line:#27323f;
+  --text:#F5F5F5; --muted:#8c97a4; --dim:#5d6875;
+  --copper:#FF5A1F; --copper-s:#FF5A1F22;
+  --green:#2BB673; --amber:#F5B700; --red:#F0565B;
   --ease:cubic-bezier(.2,.7,.2,1);
   --font:Bahnschrift,"Segoe UI",system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
 }
@@ -54,14 +54,14 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 
 /* animacje wejścia */
 .a{opacity:0}
-.slide.active .a{animation:rise .8s var(--ease) both;animation-delay:calc(var(--d,0)*1ms)}
-.slide.active .f{animation:fade 1s ease both;animation-delay:calc(var(--d,0)*1ms)}
+.slide.active .a{animation:rise .5s var(--ease) both;animation-delay:calc(var(--d,0)*.4ms)}
+.slide.active .f{animation:fade .6s ease both;animation-delay:calc(var(--d,0)*.4ms)}
 .f{opacity:0}
 @keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes pop{0%{opacity:0;transform:scale(.7)}70%{transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 var(--glow,#c9a14a55)}50%{box-shadow:0 0 0 18px #0000}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 var(--glow,#F5B70055)}50%{box-shadow:0 0 0 18px #0000}}
 @keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
 
 .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1.5px solid var(--line);border-radius:10px;padding:34px 38px;position:relative}
@@ -72,12 +72,12 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 /* ---- slajd 1 ---- */
 #s1 h1{font-size:176px;letter-spacing:-.025em;line-height:.95;margin-top:40px}
 #s1 .line{width:140px;height:8px;background:var(--copper);margin:44px 0;transform-origin:left;animation:none}
-.slide.active#s1 .line{animation:grow .9s var(--ease) both;animation-delay:.5s}
+.slide.active#s1 .line{animation:grow .6s var(--ease) both;animation-delay:.25s}
 #s1 .lead{font-size:44px;color:var(--text);max-width:900px;line-height:1.3}
 .dash{position:absolute;right:96px;top:170px;width:780px;height:760px}
 .gauge{position:absolute;left:0;top:0;width:780px;height:470px}
 .needle{transform-origin:390px 400px;transform:rotate(-100deg)}
-.slide.active .needle{animation:sweep 2.6s cubic-bezier(.3,1.4,.4,1) .6s both}
+.slide.active .needle{animation:sweep 1.4s cubic-bezier(.3,1.4,.4,1) .3s both}
 @keyframes sweep{0%{transform:rotate(-100deg)}55%{transform:rotate(58deg)}75%{transform:rotate(22deg)}100%{transform:rotate(-8deg)}}
 .lights{position:absolute;left:0;right:0;bottom:30px;display:flex;gap:26px}
 .light{flex:1;background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:26px 22px;text-align:center}
@@ -95,12 +95,12 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 .bars .track{flex:1;height:26px;background:#ffffff0c;border-radius:3px;overflow:hidden}
 .bars .track i{display:block;height:100%;width:var(--w);background:var(--copper);transform-origin:left;transform:scaleX(0)}
 .bars .track i.w{background:#6a7482}
-.slide.active .bars .track i{animation:grow 1.3s var(--ease) both;animation-delay:calc(var(--d,0)*1ms)}
+.slide.active .bars .track i{animation:grow .8s var(--ease) both;animation-delay:calc(var(--d,0)*.4ms)}
 .ring{width:240px;height:240px;margin:6px 0 0}
 .ring circle{fill:none;stroke-width:22}
 .ring .bgc{stroke:#ffffff10}
 .ring .fg{stroke:var(--copper);stroke-linecap:butt;stroke-dasharray:565.5;stroke-dashoffset:565.5;transform:rotate(-90deg);transform-origin:center}
-.slide.active .ring .fg{animation:dash 1.8s var(--ease) 1.2s both}
+.slide.active .ring .fg{animation:dash 1s var(--ease) .5s both}
 @keyframes dash{to{stroke-dashoffset:436.6}}
 
 /* ---- slajd 3 ---- */
@@ -140,7 +140,12 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 .field span{font-size:28px;padding:12px 24px;background:var(--copper-s);border:1.5px solid var(--copper);color:var(--text);border-radius:4px}
 
 /* ---- slajd 6: demo ---- */
-.demo{display:grid;grid-template-columns:480px 1fr;gap:80px;margin-top:20px;align-items:start}
+.demo{display:grid;grid-template-columns:1000px 1fr;gap:64px;margin-top:20px;align-items:start}
+.clip{margin:0;width:1000px}
+.clip video{display:block;width:100%;height:auto;border-radius:14px;border:1.5px solid var(--line);background:#0a0e13;box-shadow:0 30px 80px #000a}
+.clip figcaption{font-size:24px;color:var(--muted);margin-top:14px}
+#s6 .step{font-size:34px;gap:20px}
+#s6 .step .dot{width:52px;height:52px;font-size:26px}
 .phone{width:440px;height:760px;border-radius:44px;background:#0a0e13;border:3px solid #2c3948;padding:22px 20px;box-shadow:0 30px 80px #000a;position:relative;overflow:hidden}
 .phone::before{content:"";position:absolute;left:50%;top:10px;width:130px;height:12px;border-radius:8px;background:#1d2733;transform:translateX(-50%)}
 .ph-h{margin-top:22px;font-size:24px;letter-spacing:.3em;font-weight:700;color:var(--copper);text-align:center}
@@ -170,7 +175,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 .tl{position:relative;margin-top:70px;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
 .tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:var(--line)}
 .tl .fill{position:absolute;left:0;top:27px;height:4px;background:var(--copper);width:100%;transform-origin:left;transform:scaleX(0)}
-.slide.active .tl .fill{animation:grow 2.2s var(--ease) .6s both}
+.slide.active .tl .fill{animation:grow 1.2s var(--ease) .3s both}
 .q{position:relative;padding-top:78px}
 .q::before{content:"";position:absolute;left:0;top:10px;width:36px;height:36px;border-radius:50%;background:var(--bg);border:4px solid var(--copper)}
 .q b{display:block;font-size:44px;color:var(--copper);margin-bottom:8px}
@@ -185,6 +190,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 .budget .hd{display:flex;flex-direction:column;justify-content:center}
 .budget .hd .kicker{margin:0 0 8px;font-size:24px}
 .budget .hd div:last-child{font-size:26px;color:var(--muted);line-height:1.3}
+.budget .lnk{color:var(--copper);text-decoration:none;font-weight:700}
 .budget .b{background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:22px 26px}
 .budget .b strong{display:block;white-space:nowrap;font-size:46px;color:var(--text);font-variant-numeric:tabular-nums}
 .budget .b span{font-size:26px;color:var(--muted)}
@@ -255,20 +261,20 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 
     <div class="dash f" style="--d:500">
       <svg class="gauge" viewBox="0 0 780 470">
-        <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#4f9d7a"/><stop offset=".55" stop-color="#c9a14a"/><stop offset="1" stop-color="#b9544c"/></linearGradient></defs>
+        <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#2BB673"/><stop offset=".55" stop-color="#F5B700"/><stop offset="1" stop-color="#F0565B"/></linearGradient></defs>
         <path d="M 60 400 A 330 330 0 0 1 720 400" fill="none" stroke="#ffffff10" stroke-width="30"/>
         <path d="M 60 400 A 330 330 0 0 1 720 400" fill="none" stroke="url(#gg)" stroke-width="30" opacity=".9" stroke-dasharray="3 14"/>
         <g stroke="#5d6875" stroke-width="3">
           <line x1="390" y1="64" x2="390" y2="92"/><line x1="156" y1="161" x2="177" y2="182"/><line x1="624" y1="161" x2="603" y2="182"/>
         </g>
-        <g class="needle"><polygon points="384,404 396,404 390,92" fill="#c8723a"/></g>
-        <circle cx="390" cy="400" r="26" fill="#1b2532" stroke="#c8723a" stroke-width="5"/>
+        <g class="needle"><polygon points="384,404 396,404 390,92" fill="#FF5A1F"/></g>
+        <circle cx="390" cy="400" r="26" fill="#1b2532" stroke="#FF5A1F" stroke-width="5"/>
         <text x="390" y="458" text-anchor="middle" fill="#8c97a4" font-size="24" letter-spacing="6">PRZEGLĄD TECHNICZNY</text>
       </svg>
       <div class="lights">
-        <div class="light" style="--c:#4f9d7a"><i></i><span>Głowa</span></div>
-        <div class="light warn" style="--c:#c9a14a"><i></i><span>Paliwo</span></div>
-        <div class="light" style="--c:#4f9d7a"><i></i><span>Podwozie</span></div>
+        <div class="light" style="--c:#2BB673"><i></i><span>Głowa</span></div>
+        <div class="light warn" style="--c:#F5B700"><i></i><span>Paliwo</span></div>
+        <div class="light" style="--c:#2BB673"><i></i><span>Podwozie</span></div>
       </div>
     </div>
   </section>
@@ -353,9 +359,9 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
     <div class="sol">
       <div>
         <div class="mods">
-          <div class="mod a" style="--d:400;--c:#4f9d7a"><i></i><b>Głowa</b><span>psychika</span></div>
-          <div class="mod a" style="--d:550;--c:#c9a14a"><i></i><b>Paliwo</b><span>używki</span></div>
-          <div class="mod a" style="--d:700;--c:#4f9d7a"><i></i><b>Podwozie</b><span>nowotwory</span></div>
+          <div class="mod a" style="--d:400;--c:#2BB673"><i></i><b>Głowa</b><span>psychika</span></div>
+          <div class="mod a" style="--d:550;--c:#F5B700"><i></i><b>Paliwo</b><span>używki</span></div>
+          <div class="mod a" style="--d:700;--c:#2BB673"><i></i><b>Podwozie</b><span>nowotwory</span></div>
         </div>
         <p class="sub a" style="--d:900;font-size:32px;margin-top:30px"><b style="color:var(--text)">To nie diagnoza</b>, tylko sygnał.</p>
       </div>
@@ -367,7 +373,6 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
       </div>
     </div>
     <div class="field a" style="--d:1250"><span>Boisko</span><span>Zakład pracy</span><span>E-sport</span></div>
-    <div class="foot"><span class="safe">Nie jestem lekarzem. W kryzysie: 112 · 800 70 2222</span><span></span></div>
   </section>
 
   <!-- 6 · DEMO -->
@@ -375,21 +380,12 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
     <!-- SLAJD 6: Bianka. Demo na żywo: ../makieta/index.html -->
     <div class="kicker a" style="--d:0">Jak to wygląda · demo na żywo</div>
     <div class="demo">
-      <div class="phone f" style="--d:200">
-        <div class="ph-h">PIT STOP</div>
-        <div class="ph-l a" style="--d:600">
-          <div style="--c:#4f9d7a"><i></i>Głowa</div>
-          <div style="--c:#c9a14a"><i></i>Paliwo</div>
-          <div style="--c:#4f9d7a"><i></i>Podwozie</div>
-        </div>
-        <div class="bub u a" style="--d:1800">Co mam z tym zrobić?</div>
-        <div class="typing a" style="--d:2500"><i></i><i></i><i></i></div>
-        <div class="bub m a" style="--d:3600">To sygnał, nie diagnoza. Doradca: bezpłatnie, bez skierowania.</div>
-        <div class="act a" style="--d:4400"><span>ZADZWOŃ</span><span>NA MAPIE</span></div>
-        <div class="bub m a" style="--d:5300">Przypomnieć za miesiąc?</div>
-      </div>
+      <figure class="clip f" style="--d:150">
+        <video src="assets/demo/mechanik.webm" poster="assets/demo/05-mechanik-rozmowa.png" muted loop playsinline preload="auto"></video>
+        <figcaption>Nagranie z aplikacji: wynik → Mechanik → mapa Lublina</figcaption>
+      </figure>
       <div>
-        <h2 class="a" style="--d:200;font-size:72px">Deska rozdzielcza → <em>Mechanik</em> → krok</h2>
+        <h2 class="a" style="--d:200;font-size:60px">Wynik → <em>Mechanik</em> → krok</h2>
         <div class="steps" style="margin-top:46px">
           <div class="step a" style="--d:500"><div class="dot">1</div><div>Przegląd w 3 modułach</div></div>
           <div class="step a" style="--d:700"><div class="dot">2</div><div>Pytanie do Mechanika</div></div>
@@ -419,7 +415,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
       <div class="q a" style="--d:1600"><b>Q3</b><span>Mechanik z AI</span></div>
       <div class="q a" style="--d:1950"><b>Q4</b><span>Ocena</span></div>
     </div>
-    <div class="a" style="--d:2300;margin-top:50px;display:flex;gap:24px;align-items:center"><span class="tag c">10–12 wyjazdów w terenie</span><span class="tag">Propozycja zespołu</span></div>
+    <div class="a" style="--d:2300;margin-top:50px;display:flex;gap:24px;align-items:center"><span class="tag c">11 wyjazdów w terenie</span><span class="tag">Propozycja zespołu</span></div>
   </section>
 
   <!-- 8 · EFEKT + BUDŻET -->
@@ -434,7 +430,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
       <div class="card a" style="--d:850"><div class="big" data-count="20" data-suf="%">0</div><div class="lbl">wraca po miesiącu</div></div>
     </div>
     <div class="budget">
-      <div class="hd a" style="--d:1100"><div class="kicker">Budżet pilotażu (szacunek)</div><div>Dane anonimowe. Panel Miasta: dane przykładowe.</div></div>
+      <div class="hd a" style="--d:1100"><div class="kicker">Budżet pilotażu (szacunek)</div><div><a class="lnk" href="../makieta/panel.html" target="_blank" rel="noopener">Panel Miasta →</a><br>dane przykładowe</div></div>
       <div class="b a" style="--d:1250"><strong>ok. 160 tys. zł</strong><span>pilotaż 2027</span></div>
       <div class="b a" style="--d:1400"><strong>ok. 49 tys. zł</strong><span>rocznie potem</span></div>
       <div class="b a" style="--d:1550"><strong>ok. 80 zł</strong><span>na użytkownika</span></div>
@@ -453,7 +449,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
         <ul>
           <li>Kampanie i badania raz w roku</li>
           <li>Bilans „Moje Zdrowie” trzeba znać</li>
-          <li>Pomoc na miejscu zwykle w godzinach pracy</li>
+          <li>Trzeba wiedzieć, gdzie iść</li>
         </ul>
       </div>
       <div class="arrow f" style="--d:800">→</div>
@@ -509,7 +505,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
   }
   function countUp(el){
     var to=parseFloat(el.getAttribute('data-count')), dec=parseInt(el.getAttribute('data-dec')||'0',10), suf=el.getAttribute('data-suf')||'';
-    var delay=700, dur=1500, t0=null;
+    var delay=300, dur=900, t0=null;
     cancelAnimationFrame(el._raf);
     el.textContent=fmt(0,dec)+suf;
     function step(ts){
@@ -529,6 +525,7 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
     counter.textContent=('0'+(n+1)).slice(-2)+' / '+('0'+slides.length).slice(-2);
     progress.style.width=((n+1)/slides.length*100)+'%';
     [].forEach.call(slides[n].querySelectorAll('[data-count]'),countUp);
+    [].forEach.call(document.querySelectorAll('video'),function(v){ if(slides[n].contains(v)){ try{v.currentTime=0;v.play()}catch(e){} } else v.pause(); });
     if(location.hash!=='#'+(n+1)) history.replaceState(null,'','#'+(n+1));
     hint.classList.add('gone');
   }

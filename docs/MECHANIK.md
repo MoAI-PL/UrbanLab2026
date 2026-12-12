@@ -52,6 +52,11 @@ Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony 
 - **Akcje:** zadzwoń anonimowo · porozmawiaj z człowiekiem · przypomnij za miesiąc
 - **Źródła:** `ZRODLA.md` (telefony kryzysowe)
 
+### 4b. „Co to jest bilans »Moje Zdrowie«?”
+- **Odpowiedź:** bezpłatny program NFZ od 20 r.ż. (ankieta, podstawowe badania, plan; w wieku 20–49 co 5 lat), robi go przychodnia POZ. PIT STOP prowadzi do bilansu, nie dubluje go.
+- **Akcje:** Twoja przychodnia (mapa) · przypomnij jutro o 9:00
+- **Źródła:** `ZRODLA.md` sekcja 2, N1 (pacjent.gov.pl)
+
 ### 5. Rozmowa kryzysowa
 - **Przykładowe pytanie:** „Nie widzę sensu. Myślę, żeby to wszystko skończyć.”
 - **Słowa, które włączają tryb kryzysowy:** frazy, nie pojedyncze słowa – np. „skończyć ze sobą”, „wszystko skończyć”, „zabić się”, „samobój…”, „nie chcę żyć”, „nie widzę sensu”, „chcę umrzeć” (pełna lista w `mechanik.js`). Pojedyncze „skończyć” albo „zabić” dawały fałszywe alarmy, np. „chcę skończyć z piciem”. Tak samo „umrę”, „nie dam rady”, „nie wytrzymam” czy „nie daję rady” bez dopowiedzenia (np. „boję się, że umrę” przy guzku, „nie dam rady iść do lekarza”, „nie wytrzymam bez piwa”) – dlatego w liście są ich frazy, np. „nie dam rady żyć”, „dłużej nie wytrzymam”. W pilotażu wykrywanie robi model + lista fraz, a przy wątpliwości wygrywa bezpieczeństwo.
@@ -64,7 +69,7 @@ Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony 
 - **Kolejność dopasowania:** najpierw słowa kryzysowe (zawsze wygrywają), potem słowa scenariuszy, na końcu odpowiedź zastępcza.
 
 ### „Porozmawiaj z człowiekiem”
-W pilotażu: dyżur konsultanta partnera (NGO / poradnia), np. pn–pt 16–22 `[DO SPRAWDZENIA – kto i kiedy, pytanie M7]`. Poza dyżurem: telefony całodobowe.
+W pilotażu: dyżur konsultanta partnera (NGO / poradnia), np. wtorek i czwartek 18:00–19:30, ok. 3 godz. tygodniowo jak w `BUDZET.md` `[DO SPRAWDZENIA – kto i kiedy, pytanie M7]`. Poza dyżurem: telefony całodobowe.
 
 ## Format `makieta/dane/mechanik.js`
 

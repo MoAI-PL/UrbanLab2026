@@ -43,12 +43,12 @@
 | **Q3** | PIT STOP-y; Mechanik z modelem AI ograniczonym do bazy treści | Mechanik z AI | testy bezpieczeństwa (w tym kryzysowe) zaliczone; inaczej zostaje wersja skryptowana |
 | **Q4** | ewaluacja, decyzja o skalowaniu | raport i rekomendacja na 2028 | — |
 
-Łącznie **10–12 terenowych PIT STOP-ów** w Q2–Q4 (założenie zespołu).
+Łącznie **11 terenowych PIT STOP-ów** w Q2–Q4 (założenie zespołu; tyle liczy `BUDZET.md`).
 
 ## Co jest pilotażem
 
 - **Kto:** mężczyźni 18–30 lat w Lublinie.
-- **Co:** aplikacja z 3 modułami, mapą i przypomnieniami oraz 10–12 PIT STOP-ów.
+- **Co:** aplikacja z 3 modułami, mapą i przypomnieniami oraz 11 PIT STOP-ów.
 - **Jak długo:** Q2–Q4 2027.
 - **Co sprawdzamy:** czy chłopaki kończą przegląd, czy robią następny krok i które miejsca działają (wskaźniki: U13).
 - **Czego pilotaż nie obejmuje:** kont użytkowników, przechowywania wyników, diagnozowania.

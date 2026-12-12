@@ -89,6 +89,7 @@ Plik: `makieta/dane/miejsca.js`. Źródła i statusy: `docs/ZRODLA.md`, sekcja 3
 | `abramowicka` | Poradnia Terapii Uzależnień, ul. Abramowicka 4b | Paliwo |
 | `poz` | Twój lekarz rodzinny (POZ) | Podwozie (i pierwszy krok w pozostałych) |
 | `cozl` | Centrum Onkologii Ziemi Lubelskiej – Poradnia Urologiczna, ul. Jaczewskiego 7 | Podwozie |
+| `mosznowladcy` | Mosznowładcy – bezpłatne USG jąder (mobilny gabinet, terminy na stronie akcji) | Podwozie |
 
 ## Telefony kryzysowe
 

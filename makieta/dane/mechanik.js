@@ -74,6 +74,21 @@ window.MECHANIK = {
       ]
     },
     {
+      "id": "moje-zdrowie",
+      "kryzys": false,
+      "pytanie": "Co to jest bilans „Moje Zdrowie”?",
+      "slowa": ["moje zdrowie", "bilans", "badania okresowe", "przebadać", "ogólne badania", "przegląd u lekarza", "morfologi"],
+      "odpowiedz": [
+        "To bezpłatny program NFZ dla dorosłych od 20 lat: krótka ankieta online albo w przychodni, potem podstawowe badania i plan, co dalej. W wieku 20–49 lat można z niego skorzystać co 5 lat.",
+        "Robi go Twoja przychodnia POZ. Najprostszy krok: zadzwoń do rejestracji i powiedz „chcę zrobić bilans Moje Zdrowie”. Ankietę możesz też zacząć na pacjent.gov.pl.",
+        "PIT STOP nie zastępuje bilansu – pomaga do niego dojść."
+      ],
+      "akcje": [
+        { "typ": "map", "etykieta": "Twoja przychodnia", "cel": "poz" },
+        { "typ": "reminder", "etykieta": "Przypomnij jutro o 9:00", "cel": "jutro" }
+      ]
+    },
+    {
       "id": "kryzys",
       "kryzys": true,
       "pytanie": "Nie widzę sensu. Myślę, żeby to wszystko skończyć.",
@@ -104,7 +119,7 @@ window.MECHANIK = {
   "czlowiek": {
     "tytul": "Porozmawiaj z człowiekiem",
     "opis": "W pilotażu: dyżur konsultanta partnera (NGO / poradnia) w wybranych godzinach. Poza dyżurem – telefony całodobowe.",
-    "dyzur": "pn–pt 16:00–22:00 (przykładowo, do ustalenia z partnerem)"
+    "dyzur": "wtorek i czwartek 18:00–19:30 (przykładowo, do ustalenia z partnerem)"
   },
   "stopka": "Jestem asystentem AI, nie lekarzem. W kryzysie: 800 70 2222 (24/7) · 112"
 };
