@@ -1,6 +1,6 @@
 # Persona i ścieżka użytkownika
 
-**Zadanie:** U07 (pas 🎨). Zależy od: U05 (rozmowy), U06 (kierunek).
+**Zadanie:** U07. Zależy od: U05 (rozmowy), U06 (kierunek).
 **Kryterium gotowości:** persona poprawiona po rozmowach, ścieżka 5 kroków, w każdym kroku: co robi / co czuje / co mu proponujemy; 3 główne bariery.
 
 ## Persona

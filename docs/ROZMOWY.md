@@ -1,6 +1,6 @@
 # Rozmowy z grupą docelową
 
-**Zadania:** U05 (5 rozmów), U19 (mini-ankieta, n=10). Pas 🎨 / 🔬.
+**Zadania:** U05 (5 rozmów), U19 (mini-ankieta, n=10).
 
 **Zasady:**
 - Rozmawiamy z mężczyznami 18–30 lat. Na miejscu albo przez komunikator.

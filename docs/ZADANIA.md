@@ -3,33 +3,33 @@
 Status: wolne / w toku / do przeglądu / gotowe. Biorąc zadanie: wpisz nick + „w toku” i od razu commit + push.
 Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadanie kończy się commitem osoby, która je zrobiła.
 
-**Pasy:** 🧭 Rdzeń (kapitanka) · 🔬 Wiedza i grupa docelowa · 🎨 Produkt i makieta · 📣 Wdrożenie i pitch.
-**Kolejność brania:** 1) wolne ★ z Twojego pasa → 2) dowolne wolne ★ → 3) P0 → 4) P1 → 5) P2.
+**Bez podziału na role:** każdy bierze to, co może zrobić. Decyzje (kierunek, nazwa, zmiany stylu) podejmujemy wspólnie.
+**Kolejność brania:** 1) dowolne wolne ★, którego zależności są gotowe → 2) P0 → 3) P1 → 4) P2.
 **Gałąź:** `uNN-krotka-nazwa` (np. `u03-zrodla`), na koniec PR do `main`. **Zasada 10 minut:** czekasz dłużej? Pracuj na atrapie albo weź inne zadanie.
 
-| ID | Pas | Zadanie | Zależy od | Status | Kto (nick GitHub) | Gałąź | Notatka przekazania |
-|---|---|---|---|---|---|---|---|
-| ★U01 | 🧭 | Repo, struktura, tablica, zaproszenia, pytania do organizatorów | — | wolne | | | |
-| ★U01b | wszyscy | Tożsamość w gicie + pierwszy commit (siebie do README) | U01 | wolne | | | |
-| ★U02 | 📣 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | wolne | | | |
-| ★U03 | 🔬 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | wolne | | | |
-| ★U04 | 🔬 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |
-| ★U05 | 🎨 | 5 rozmów z mężczyznami 18–30 | — | wolne | | | |
-| ★U06 | 🧭 | Kierunek zamrożony, jedno zdanie, nazwa, mentor (do 10:30) | U03–U05 | wolne | | | |
-| ★U07 | 🎨 | Persona + ścieżka 5 kroków + bariery | U05, U06 | wolne | | | |
-| ★U08 | 🔬 | Treści 3 modułów (Głowa, Paliwo, Podwozie) + lista miejsc pomocy w Lublinie | U06 | wolne | | | |
-| ★U08b | 🔬 | Scenariusz Mechanika: 4–5 rozmów + granice asystenta | U08 | wolne | | | |
-| ★U09 | 🎨 | Klikalna aplikacja webowa, 5 ekranów | U07 | wolne | | | |
-| ★U09b | 🎨 | Czat Mechanika, który wygląda, że działa | U09, U08b | wolne | | | |
-| ★U09c | 🎨 | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
-| U10 (P0) | 🎨 | 2 materiały kampanii | U06 | wolne | | | |
-| ★U11 | 📣 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | wolne | | | |
-| ★U12 | 📣 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | wolne | | | |
-| ★U13 | 📣 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
-| U14 (P0) | 📣 | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
-| ★U15 | wszyscy | Każdy uzupełnia swoje slajdy (do 16:00) | U03–U13 | wolne | | | |
-| ★U16 | 🔬 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | wolne | | | |
-| ★U17 | 🧭 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
-| ★U18 | 🧭 | Kontrola końcowa: Pages, offline, PDF, autorzy commitów | U15, U16 | wolne | | | |
-| U19 (P1) | 🔬 | Mini-ankieta na miejscu (n=10) | U06 | wolne | | | |
-| U20 (P2) | 🎨 | Ekran „Jak działa Mechanik i co z Twoimi danymi” | U09b | wolne | | | |
+| ID | Zadanie | Zależy od | Status | Kto (nick GitHub) | Gałąź | Notatka przekazania |
+|---|---|---|---|---|---|---|
+| ★U01 | Repo, struktura, tablica, zaproszenia, pytania do organizatorów | — | wolne | | | |
+| ★U01b | Tożsamość w gicie + pierwszy commit (siebie do README) | U01 | wolne | | | |
+| ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | wolne | | | |
+| ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | wolne | | | |
+| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |
+| ★U05 | 5 rozmów z mężczyznami 18–30 | — | wolne | | | |
+| ★U06 | Kierunek zamrożony, jedno zdanie, nazwa, mentor (do 10:30) | U03–U05 | wolne | | | |
+| ★U07 | Persona + ścieżka 5 kroków + bariery | U05, U06 | wolne | | | |
+| ★U08 | Treści 3 modułów (Głowa, Paliwo, Podwozie) + lista miejsc pomocy w Lublinie | U06 | wolne | | | |
+| ★U08b | Scenariusz Mechanika: 4–5 rozmów + granice asystenta | U08 | wolne | | | |
+| ★U09 | Klikalna aplikacja webowa, 5 ekranów | U07 | wolne | | | |
+| ★U09b | Czat Mechanika, który wygląda, że działa | U09, U08b | wolne | | | |
+| ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
+| U10 (P0) | 2 materiały kampanii | U06 | wolne | | | |
+| ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | wolne | | | |
+| ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | wolne | | | |
+| ★U13 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
+| U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
+| ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | wolne | | | |
+| ★U16 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | wolne | | | |
+| ★U17 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
+| ★U18 | Kontrola końcowa: Pages, offline, PDF, autorzy commitów | U15, U16 | wolne | | | |
+| U19 (P1) | Mini-ankieta na miejscu (n=10) | U06 | wolne | | | |
+| U20 (P2) | Ekran „Jak działa Mechanik i co z Twoimi danymi” | U09b | wolne | | | |

@@ -1,6 +1,6 @@
 # Treści modułów aplikacji
 
-**Zadanie:** U08 (pas 🔬). Zależy od: U06 (wcześniej: kierunek z `MASTER_PROMPT.md` 4.4).
+**Zadanie:** U08. Zależy od: U06 (wcześniej: kierunek z `MASTER_PROMPT.md` 4.4).
 **Kryterium gotowości:** ten plik + `makieta/dane/miejsca.json`; każde miejsce i narzędzie ma źródło w `docs/ZRODLA.md`.
 
 **Zasady:**

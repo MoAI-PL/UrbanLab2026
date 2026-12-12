@@ -1,6 +1,6 @@
 # Plan realizacji 2027
 
-**Zadanie:** U11 (pas 📣). Zależy od: U06.
+**Zadanie:** U11. Zależy od: U06.
 **Kryterium gotowości:** ten plik + skrót w `KARTA_PROJEKTU.md`.
 
 ## Kto za co odpowiada

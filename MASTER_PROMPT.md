@@ -6,7 +6,7 @@
 > 2. Wklej **cały ten plik** jako pierwszą wiadomość.
 > 3. Dopisz pod spodem jedno z dwóch:
 >    - **„Biorę zadanie Uxx”**, albo
->    - **„Zaproponuj mi następne wolne zadanie z pasa 🔬 / 🎨 / 📣 / 🧭”**.
+>    - **„Zaproponuj mi następne wolne zadanie”**.
 > 4. Jeśli zaczynasz z gitem i terminalem: dopisz **„tryb krok po kroku”**.
 >
 > **Zasada nr 1: commity robią tylko osoby, nie bot.** Autor commita to Twoje imię i nazwisko i e-mail przypięty do Twojego konta GitHub. Nie commitujemy z kont botów ani z cudzego komputera i nie dopisujemy `Co-Authored-By` z AI. Jeśli agent dopisuje współautora sam, wyłącz to w jego ustawieniach.
@@ -120,90 +120,90 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 ## 5. Lista zadań i zasady brania zadań
 
 ### 5.1 Zasady
-- Jedna tablica: `docs/ZADANIA.md` (`ID | Pas | Zadanie | Zależy od | Status | Kto (nick) | Gałąź | Notatka przekazania`). Status: wolne / w toku / do przeglądu / gotowe.
-- **Kolejność:** 1) wolne ★ z Twojego pasa startowego; 2) dowolne wolne ★; 3) P0; 4) P1.
+- Jedna tablica: `docs/ZADANIA.md` (`ID | Zadanie | Zależy od | Status | Kto (nick) | Gałąź | Notatka przekazania`). Status: wolne / w toku / do przeglądu / gotowe.
+- **Kolejność:** 1) dowolne wolne ★, którego zależności są gotowe; 2) P0; 3) P1; 4) P2.
 - Biorąc zadanie: wpisz nick + „w toku”, **od razu commit i push**.
 - Gałąź `uNN-krotka-nazwa` → PR do `main`. **Zadanie jest „gotowe” dopiero z commitem od osoby, która je zrobiła.** Zadanie bez kodu kończy się notatką w `docs/`.
 - **Zasada 10 minut:** czekasz dłużej niż 10 min? Pracuj na atrapie albo weź inne zadanie.
 - **Synchronizacja co 2 h przez 5 min** (11:00, 13:00, 15:00, 17:00).
-- Pasy: 🧭 Rdzeń (Nadia) · 🔬 Wiedza i grupa docelowa · 🎨 Produkt i makieta · 📣 Wdrożenie i pitch. Przy 2 osobach: Nadia 🧭+📣, druga osoba 🔬+🎨. Przy 3: 📣 do Nadii.
+- **Bez podziału na role.** Każdy bierze to zadanie, które może zrobić. Decyzje (kierunek, nazwa, styl, zmiany po 12:00) podejmujemy wspólnie.
 
 ### 5.2 Tabela zadań
 **N** = commit od osoby, która zrobiła zadanie, widoczny na `main` z jej avatarem.
 
 **A. Fundament**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U01 | 🧭 | Publiczne repo, struktura z sekcji 6, `docs/ZADANIA.md` z tego pliku, zaproszenie zespołu; pytania z sekcji 3 („Nadal nieznane”) zadane organizatorom | — | 20 min | wszyscy sklonowali; odpowiedzi w `docs/ZALOZENIA.md`; N (kapitanka) |
-| ★U01b | wszyscy | `git config user.name/email` = własne dane, `gh auth login`, wyłączone dopisywanie współautora AI; pierwszy commit: siebie do `README.md` | U01 | 10 min | na github.com avatar właściwej osoby, nie bota; N |
-| ★U02 | 📣 | Szkielet `prezentacja/index.html`: 10 slajdów z nagłówkami z sekcji 6, strzałki, pełny ekran, styl z sekcji 6, czcionki systemowe/lokalne, `<!-- SLAJD n: właściciel -->`; `KARTA_PROJEKTU.md` na nagłówkach | — (lokalnie, push po U01) | 45 min | otwiera się dwuklikiem offline; N |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U01 | Publiczne repo, struktura z sekcji 6, `docs/ZADANIA.md` z tego pliku, zaproszenie zespołu; pytania z sekcji 3 („Nadal nieznane”) zadane organizatorom | — | 20 min | wszyscy sklonowali; odpowiedzi w `docs/ZALOZENIA.md`; N |
+| ★U01b | `git config user.name/email` = własne dane, `gh auth login`, wyłączone dopisywanie współautora AI; pierwszy commit: siebie do `README.md` | U01 | 10 min | na github.com avatar właściwej osoby, nie bota; N |
+| ★U02 | Szkielet `prezentacja/index.html`: 10 slajdów z nagłówkami z sekcji 6, strzałki, pełny ekran, styl z sekcji 6, czcionki systemowe/lokalne, `<!-- SLAJD n: właściciel -->`; `KARTA_PROJEKTU.md` na nagłówkach | — (lokalnie, push po U01) | 45 min | otwiera się dwuklikiem offline; N |
 
 **B. Wiedza i źródła**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U03 | 🔬 | 6–9 wiarygodnych źródeł, **po 2–3 na obszar** (uzależnienia, psychika, nowotwory u młodych mężczyzn): link, rok, zdanie „co z tego wynika”. Dane dla Polski, jeśli są, dla Lublina/woj. lubelskiego | — (start teraz) | 1 h | `docs/ZRODLA.md`; 3 liczby oznaczone „na slajd”; tezy z 4.3 zamienione na `[ŹRÓDŁO]` albo skreślone; N |
-| ★U04 | 🔬 | Co już robi Lublin i inni (Wydział Zdrowia i Profilaktyki, punkty pomocy, gminny program profilaktyki uzależnień, NGO, kampanie typu Movember, programy NFZ) **+ z jakich pieniędzy Miasto mogłoby to finansować** | — (start teraz) | 45 min | tabela „działanie / kto / dla kogo / czego brakuje młodym mężczyznom” (min. 5 wierszy) + 3 pytania do mentora o finansowanie w `docs/ZRODLA.md`; N |
-| ★U08 | 🔬 | Zawartość 3 modułów aplikacji (Głowa, Paliwo, Podwozie) oparta na źródłach: pytania, narzędzie przesiewowe (nazwa, czy jest bezpłatne i zwalidowane po polsku), co oznacza kolor kontrolki, **lista 6–10 prawdziwych miejsc pomocy w Lublinie** do mapy (adres, godziny, czy za darmo, link), telefony kryzysowe sprawdzone na stronach oficjalnych | U06 (wcześniej: na kierunku z 4.4) | 1 h | `docs/MODULY.md` + `makieta/dane/miejsca.json`; każde miejsce i narzędzie ma źródło; N |
-| ★U08b | 🔬 | **Scenariusz Mechanika:** 4–5 skryptowanych rozmów do pokazu (np. „żółta kontrolka Paliwo, co dalej?”, „wyczułem guzek”, „od miesięcy nie mogę spać”, „nie chcę iść do lekarza”, **jedna rozmowa kryzysowa** → telefony + człowiek). Do tego granice asystenta: czego nie robi, kiedy przekazuje człowiekowi, dane | U08 (wcześniej: na 4.5) | 45 min | `docs/MECHANIK.md` + `makieta/dane/mechanik.json` (pytanie → odpowiedź → przyciski akcji); każda odpowiedź kończy się konkretnym krokiem; N |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U03 | 6–9 wiarygodnych źródeł, **po 2–3 na obszar** (uzależnienia, psychika, nowotwory u młodych mężczyzn): link, rok, zdanie „co z tego wynika”. Dane dla Polski, jeśli są, dla Lublina/woj. lubelskiego | — (start teraz) | 1 h | `docs/ZRODLA.md`; 3 liczby oznaczone „na slajd”; tezy z 4.3 zamienione na `[ŹRÓDŁO]` albo skreślone; N |
+| ★U04 | Co już robi Lublin i inni (Wydział Zdrowia i Profilaktyki, punkty pomocy, gminny program profilaktyki uzależnień, NGO, kampanie typu Movember, programy NFZ) **+ z jakich pieniędzy Miasto mogłoby to finansować** | — (start teraz) | 45 min | tabela „działanie / kto / dla kogo / czego brakuje młodym mężczyznom” (min. 5 wierszy) + 3 pytania do mentora o finansowanie w `docs/ZRODLA.md`; N |
+| ★U08 | Zawartość 3 modułów aplikacji (Głowa, Paliwo, Podwozie) oparta na źródłach: pytania, narzędzie przesiewowe (nazwa, czy jest bezpłatne i zwalidowane po polsku), co oznacza kolor kontrolki, **lista 6–10 prawdziwych miejsc pomocy w Lublinie** do mapy (adres, godziny, czy za darmo, link), telefony kryzysowe sprawdzone na stronach oficjalnych | U06 (wcześniej: na kierunku z 4.4) | 1 h | `docs/MODULY.md` + `makieta/dane/miejsca.json`; każde miejsce i narzędzie ma źródło; N |
+| ★U08b | **Scenariusz Mechanika:** 4–5 skryptowanych rozmów do pokazu (np. „żółta kontrolka Paliwo, co dalej?”, „wyczułem guzek”, „od miesięcy nie mogę spać”, „nie chcę iść do lekarza”, **jedna rozmowa kryzysowa** → telefony + człowiek). Do tego granice asystenta: czego nie robi, kiedy przekazuje człowiekowi, dane | U08 (wcześniej: na 4.5) | 45 min | `docs/MECHANIK.md` + `makieta/dane/mechanik.json` (pytanie → odpowiedź → przyciski akcji); każda odpowiedź kończy się konkretnym krokiem; N |
 
 **C. Grupa docelowa**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U05 | 🎨 | 5 krótkich rozmów z mężczyznami 18–30 (na miejscu, przez komunikator): 1) kiedy ostatnio coś zrobiłeś dla zdrowia i co Cię powstrzymuje? 2) gdzie spędzasz czas / komu ufasz? 3) poszedłbyś na 20-min „przegląd” na boisku/w pracy, gdyby był? | — (start teraz) | 1 h | `docs/ROZMOWY.md`: 5 notatek × 3 zdania + 2 cytaty na slajd, bez nazwisk, za zgodą; N |
-| ★U07 | 🎨 | Persona Kuba (poprawiona po rozmowach) + ścieżka 5 kroków z 4.5 + 3 główne bariery | U05, U06 | 40 min | `docs/PERSONA.md`, każdy krok: co robi / co czuje / co mu proponujemy; N |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U05 | 5 krótkich rozmów z mężczyznami 18–30 (na miejscu, przez komunikator): 1) kiedy ostatnio coś zrobiłeś dla zdrowia i co Cię powstrzymuje? 2) gdzie spędzasz czas / komu ufasz? 3) poszedłbyś na 20-min „przegląd” na boisku/w pracy, gdyby był? | — (start teraz) | 1 h | `docs/ROZMOWY.md`: 5 notatek × 3 zdania + 2 cytaty na slajd, bez nazwisk, za zgodą; N |
+| ★U07 | Persona Kuba (poprawiona po rozmowach) + ścieżka 5 kroków z 4.5 + 3 główne bariery | U05, U06 | 40 min | `docs/PERSONA.md`, każdy krok: co robi / co czuje / co mu proponujemy; N |
 
 **D. Rozwiązanie**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U06 | 🧭 | Potwierdzenie kierunku (porównanie 3 kierunków z analizy) na podstawie U03–U05, jedno zdanie projektu, nazwa, rozmowa z mentorem (wiek? czy Miasto utrzyma aplikację i kto aktualizuje treści?) | U03, U04, U05 (wcześniej: kierunek z 4.4) | 45 min | decyzja i zdanie w sekcji 6 tego pliku, ogłoszone **do 10:30**; N (kapitanka) |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U06 | Potwierdzenie kierunku (porównanie 3 kierunków z analizy) na podstawie U03–U05, jedno zdanie projektu, nazwa, rozmowa z mentorem (wiek? czy Miasto utrzyma aplikację i kto aktualizuje treści?) | U03, U04, U05 (wcześniej: kierunek z 4.4) | 45 min | decyzja i zdanie w sekcji 6 tego pliku, ogłoszone **do 10:30**; N |
 
 **E. Makieta i materiały**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U09 | 🎨 | Klikalna aplikacja webowa w `makieta/` (widok telefonu, czysty HTML/CSS/JS, bez frameworków z CDN): ① start: „deska rozdzielcza” z 3 kontrolkami → ② moduł z pytaniami (wystarczy 1 w pełni klikalny, np. Paliwo, reszta na atrapie) → ③ wynik: kolor kontrolki + „to nie diagnoza” → ④ **mapa pomocy w Lublinie** (statyczna mapa/obraz + lista z `miejsca.json`) → ⑤ przypomnienia (zgoda RODO) | U07 (wcześniej: teksty zastępcze z 4.5) | 1,5 h | działa offline po dwukliku, przejścia klikiem, podlinkowana ze slajdu 6; N |
-| ★U09b | 🎨 | **Czat Mechanika, który wygląda, że działa:** okno czatu w aplikacji. Podpowiedzi pytań do kliknięcia, odpowiedź pisana „na żywo” (efekt pisania + 1 s „Mechanik myśli…”), przyciski akcji (zadzwoń / pokaż na mapie / porozmawiaj z człowiekiem), stała stopka „Nie jestem lekarzem. W kryzysie: [telefony]”. Odpowiedzi z `mechanik.json`; na pytanie spoza skryptu grzeczna odpowiedź zastępcza + przekierowanie | U09 (ekran), U08b (wcześniej: 2 rozmowy zastępcze) | 1,5 h | 4–5 rozmów przechodzi bez błędu offline; rozmowa kryzysowa pokazuje telefony i człowieka; N |
-| ★U09c | 🎨 | Panel Miasta (1 ekran, desktop): zanonimizowane liczniki na danych fikcyjnych (przeglądy na moduł, kliknięcia „zadzwoń / umów”, aktywne przypomnienia, punkty terenowe), wyraźny napis „dane przykładowe” | U13 (wcześniej: wskaźniki z 5.2) | 40 min | ekran w `makieta/panel.html`, podlinkowany ze slajdu 8; N |
-| U10 (P0) | 🎨 | 2 materiały kampanii w języku grupy: plakat namiotu + post/rolka dla klubu sportowego; zero moralizowania, zero straszenia | U06 | 45 min | `makieta/assets/` (PNG/HTML) + 1 materiał na slajdzie 6; N |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U09 | Klikalna aplikacja webowa w `makieta/` (aplikacja webowa w przeglądarce, czysty HTML/CSS/JS, bez frameworków z CDN): ① start: „deska rozdzielcza” z 3 kontrolkami → ② moduł z pytaniami (wystarczy 1 w pełni klikalny, np. Paliwo, reszta na atrapie) → ③ wynik: kolor kontrolki + „to nie diagnoza” → ④ **mapa pomocy w Lublinie** (statyczna mapa/obraz + lista z `miejsca.json`) → ⑤ przypomnienia (zgoda RODO) | U07 (wcześniej: teksty zastępcze z 4.5) | 1,5 h | działa offline po dwukliku, przejścia klikiem, podlinkowana ze slajdu 6; N |
+| ★U09b | **Czat Mechanika, który wygląda, że działa:** okno czatu w aplikacji. Podpowiedzi pytań do kliknięcia, odpowiedź pisana „na żywo” (efekt pisania + 1 s „Mechanik myśli…”), przyciski akcji (zadzwoń / pokaż na mapie / porozmawiaj z człowiekiem), stała stopka „Nie jestem lekarzem. W kryzysie: [telefony]”. Odpowiedzi z `mechanik.json`; na pytanie spoza skryptu grzeczna odpowiedź zastępcza + przekierowanie | U09 (ekran), U08b (wcześniej: 2 rozmowy zastępcze) | 1,5 h | 4–5 rozmów przechodzi bez błędu offline; rozmowa kryzysowa pokazuje telefony i człowieka; N |
+| ★U09c | Panel Miasta (1 ekran, desktop): zanonimizowane liczniki na danych fikcyjnych (przeglądy na moduł, kliknięcia „zadzwoń / umów”, aktywne przypomnienia, punkty terenowe), wyraźny napis „dane przykładowe” | U13 (wcześniej: wskaźniki z 5.2) | 40 min | ekran w `makieta/panel.html`, podlinkowany ze slajdu 8; N |
+| U10 (P0) | 2 materiały kampanii w języku grupy: plakat namiotu + post/rolka dla klubu sportowego; zero moralizowania, zero straszenia | U06 | 45 min | `makieta/assets/` (PNG/HTML) + 1 materiał na slajdzie 6; N |
 
 **F. Wdrożenie**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U11 | 📣 | Plan realizacji: kto prowadzi (operator: NGO w otwartym konkursie Miasta? `[DO SPRAWDZENIA]`), partnerzy (kluby, ligi amatorskie, uczelnie, pracodawcy, poradnie, Klaster Lubelska Medycyna), właściciel aplikacji i treści (Wydział Zdrowia i Profilaktyki?), wykonawca techniczny (zamówienie lub uczelnia, np. Politechnika Lubelska `[DO SPRAWDZENIA]`), harmonogram 2027 kwartałami: Q1 budowa aplikacji (wersja bez AI), baza treści i miejsc, szkolenie ambasadorów; Q2 start + terenowe PIT STOP-y (np. 10–12 wyjazdów); Q3 włączenie Mechanika z modelem AI ograniczonym do bazy treści; Q4 ewaluacja i decyzja o skalowaniu | U06 | 45 min | `docs/PLAN.md` + skrót w `KARTA_PROJEKTU.md`; N |
-| ★U12 | 📣 | Budżet pilotażu 2027: budowa aplikacji webowej, utrzymanie i hosting, koszt modelu AI (zapytania miesięcznie × stawka), przygotowanie i weryfikacja treści przez specjalistów, DPIA i obsługa prawna RODO, dyżury konsultanta „porozmawiaj z człowiekiem”, terenowe PIT STOP-y (namiot, modele do samobadania, edukator/psycholog za wyjazd), promocja w klubach, ewaluacja; każda pozycja: ilość × stawka + podstawa lub `[DO SPRAWDZENIA]` | U11 (wcześniej: lista pozycji) | 1 h | `docs/BUDZET.md` z sumą, podziałem na jednorazowe i roczne (trwałość!) i kosztem na 1 użytkownika; skrót w karcie; N |
-| ★U13 | 📣 | Przewidywany efekt + mierzalność: 4–5 wskaźników zbieranych anonimowo przez aplikację (liczba ukończonych przeglądów na moduł; % użytkowników, którzy kliknęli „zadzwoń / umów / pokaż na mapie”; aktywne przypomnienia; powroty po 1 i 12 mies.; % zrealizowanych kroków z anonimowej ankiety w aplikacji po 3 mies.), cel na pilotaż, skąd dane, bez danych zdrowotnych | U06 | 40 min | lista w `KARTA_PROJEKTU.md` + slajd 8; każdy wskaźnik da się zmierzyć bez zbierania danych o zdrowiu; N |
-| U14 (P0) | 📣 | Ryzyka (nikt nie otworzy aplikacji, AI powie coś szkodliwego, kryzys psychiczny w czacie, RODO, brak właściciela aplikacji, przestarzałe dane na mapie) z odpowiedziami + trwałość (aplikacja działa 24/7, roczny koszt utrzymania, kto aktualizuje mapę, terenowe PIT STOP-y w corocznym programie) + uzupełnienie całej `KARTA_PROJEKTU.md` (1 strona A4) | U11–U13 | 40 min | karta kompletna, mieści się na A4; N |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U11 | Plan realizacji: kto prowadzi (operator: NGO w otwartym konkursie Miasta? `[DO SPRAWDZENIA]`), partnerzy (kluby, ligi amatorskie, uczelnie, pracodawcy, poradnie, Klaster Lubelska Medycyna), właściciel aplikacji i treści (Wydział Zdrowia i Profilaktyki?), wykonawca techniczny (zamówienie lub uczelnia, np. Politechnika Lubelska `[DO SPRAWDZENIA]`), harmonogram 2027 kwartałami: Q1 budowa aplikacji (wersja bez AI), baza treści i miejsc, szkolenie ambasadorów; Q2 start + terenowe PIT STOP-y (np. 10–12 wyjazdów); Q3 włączenie Mechanika z modelem AI ograniczonym do bazy treści; Q4 ewaluacja i decyzja o skalowaniu | U06 | 45 min | `docs/PLAN.md` + skrót w `KARTA_PROJEKTU.md`; N |
+| ★U12 | Budżet pilotażu 2027: budowa aplikacji webowej, utrzymanie i hosting, koszt modelu AI (zapytania miesięcznie × stawka), przygotowanie i weryfikacja treści przez specjalistów, DPIA i obsługa prawna RODO, dyżury konsultanta „porozmawiaj z człowiekiem”, terenowe PIT STOP-y (namiot, modele do samobadania, edukator/psycholog za wyjazd), promocja w klubach, ewaluacja; każda pozycja: ilość × stawka + podstawa lub `[DO SPRAWDZENIA]` | U11 (wcześniej: lista pozycji) | 1 h | `docs/BUDZET.md` z sumą, podziałem na jednorazowe i roczne (trwałość!) i kosztem na 1 użytkownika; skrót w karcie; N |
+| ★U13 | Przewidywany efekt + mierzalność: 4–5 wskaźników zbieranych anonimowo przez aplikację (liczba ukończonych przeglądów na moduł; % użytkowników, którzy kliknęli „zadzwoń / umów / pokaż na mapie”; aktywne przypomnienia; powroty po 1 i 12 mies.; % zrealizowanych kroków z anonimowej ankiety w aplikacji po 3 mies.), cel na pilotaż, skąd dane, bez danych zdrowotnych | U06 | 40 min | lista w `KARTA_PROJEKTU.md` + slajd 8; każdy wskaźnik da się zmierzyć bez zbierania danych o zdrowiu; N |
+| U14 (P0) | Ryzyka (nikt nie otworzy aplikacji, AI powie coś szkodliwego, kryzys psychiczny w czacie, RODO, brak właściciela aplikacji, przestarzałe dane na mapie) z odpowiedziami + trwałość (aplikacja działa 24/7, roczny koszt utrzymania, kto aktualizuje mapę, terenowe PIT STOP-y w corocznym programie) + uzupełnienie całej `KARTA_PROJEKTU.md` (1 strona A4) | U11–U13 | 40 min | karta kompletna, mieści się na A4; N |
 
 **G. Prezentacja i pitch**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| ★U15 | wszyscy | Każdy uzupełnia **swoje** slajdy wg sekcji 6 | U03–U13 | 1,5 h (do 16:00) | 10 slajdów z treścią, każdy zacommitowany przez właściciela; N |
-| ★U16 | 🔬 | Weryfikacja każdej liczby, nazwy programu, adresu i numeru telefonu na slajdach i w karcie, klikając linki | U15 | 30 min | lista „slajd / teza / źródło / OK?” w `docs/ZRODLA.md`, zero tez bez źródła; N |
-| ★U17 | 🧭 | Scenariusz pitchu (sekcja 13) pod czas z regulaminu, 2 próby na czas, odpowiedzi na pytania jury rozdzielone między osoby | U15 | 1 h | `docs/PITCH.md`; próba mieści się z zapasem 20 s; N (kapitanka) |
-| ★U18 | 🧭 | Kontrola końcowa: GitHub Pages działa w incognito; prezentacja działa offline na laptopie do prezentacji; `prezentacja/prezentacja.pdf` + pendrive; `git log --format='%an <%ae>' \| sort \| uniq -c` = tylko zespół | U15, U16 | 20 min | wynik polecenia w `docs/ZALOZENIA.md`, zero bota i `Co-Authored-By` z AI; N (kapitanka) |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| ★U15 | Slajdy uzupełnione treścią z zadań wg sekcji 6 | U03–U13 | 1,5 h (do 16:00) | 10 slajdów z treścią, każdy zacommitowany przez osobę, która go zrobiła; N |
+| ★U16 | Weryfikacja każdej liczby, nazwy programu, adresu i numeru telefonu na slajdach i w karcie, klikając linki | U15 | 30 min | lista „slajd / teza / źródło / OK?” w `docs/ZRODLA.md`, zero tez bez źródła; N |
+| ★U17 | Scenariusz pitchu (sekcja 13) pod czas z regulaminu, 2 próby na czas, odpowiedzi na pytania jury rozdzielone między osoby | U15 | 1 h | `docs/PITCH.md`; próba mieści się z zapasem 20 s; N |
+| ★U18 | Kontrola końcowa: GitHub Pages działa w incognito; prezentacja działa offline na laptopie do prezentacji; `prezentacja/prezentacja.pdf` + pendrive; `git log --format='%an <%ae>' \| sort \| uniq -c` = tylko zespół | U15, U16 | 20 min | wynik polecenia w `docs/ZALOZENIA.md`, zero bota i `Co-Authored-By` z AI; N |
 
 **H. Rozszerzenia (tylko po zamknięciu ★)**
-| ID | Pas | Zadanie | Zależy od | Czas | Kryterium gotowości |
-|---|---|---|---|---|---|
-| U19 (P1) | 🔬 | Mini-ankieta na miejscu: 10 mężczyzn 18–30 („przyszedłbyś? gdzie? o której?”), wyniki jako dowód popytu | U06 | 45 min | wyniki w `docs/ROZMOWY.md` + 1 liczba na slajd 3 z dopiskiem „ankieta własna, n=10”; N |
-| U20 (P2) | 🎨 | Ekran „Jak działa Mechanik i co dzieje się z Twoimi danymi” (3 zdania + ikonki) w aplikacji | U09b | 30 min | ekran w makiecie, link z czatu; N |
+| ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
+|---|---|---|---|---|
+| U19 (P1) | Mini-ankieta na miejscu: 10 mężczyzn 18–30 („przyszedłbyś? gdzie? o której?”), wyniki jako dowód popytu | U06 | 45 min | wyniki w `docs/ROZMOWY.md` + 1 liczba na slajd 3 z dopiskiem „ankieta własna, n=10”; N |
+| U20 (P2) | Ekran „Jak działa Mechanik i co dzieje się z Twoimi danymi” (3 zdania + ikonki) w aplikacji | U09b | 30 min | ekran w makiecie, link z czatu; N |
 
 **Zespół 2-osobowy:** wypadają U19, U20; U10 robimy w 20 min (1 plakat); U14 łączymy z U13; U09c robimy jako zrzut ekranu z 3 liczbami na slajdzie 8.
 
 ### 5.3 Start (przesunięty – jest 9:05)
 - **9:05–10:00, bez czekania:**
-  - 🔬 **U03** (źródła), potem **U04**;
-  - 🎨 **U05** (5 rozmów; wiadomości wysłać w pierwszych 10 min, odpowiedzi spływają w tle);
-  - 📣 **U02** (szkielet prezentacji i karty), pytania do organizatorów zaniesione;
-  - 🧭 **U01**, wszyscy **U01b**, potem przygotowanie U06.
+  - **U03** (źródła), potem **U04**;
+  - **U05** (5 rozmów; wiadomości wysłać w pierwszych 10 min, odpowiedzi spływają w tle);
+  - **U02** (szkielet prezentacji i karty), pytania do organizatorów zaniesione;
+  - **U01**, każdy **U01b**, potem przygotowanie U06.
 - **10:00–10:30:** **U06**: kierunek na podstawie U03–U05, rozmowa z mentorem, zamrożenie.
-- **10:30–13:00:** 🔬 U08 → U08b · 🎨 U07 → U09 · 📣 U11 → U12 · 🧭 przegląd + U13 jeśli 📣 nie nadąża.
-- **13:00–16:00:** 🎨 U09b (czat Mechanika) → U09c · 🔬 pomaga w treściach makiety · 📣 U13, U14 · wszyscy U15.
+- **10:30–13:00:** U08 → U08b · U07 → U09 · U11 → U12 · U13.
+- **13:00–16:00:** U09b (czat Mechanika) → U09c · treści makiety · U13, U14 · wszyscy U15.
 
 ### 5.4 Ścieżki krytyczne
-- 🧭: U01 → U06 → U17 → U18 (4 zadania na pas)
-- 🔬: U03 → U08 → U08b → U16 (+ U04; P1 U19)
-- 🎨: U05 → U07 → U09 → U09b (+ U09c; P0 U10, P2 U20). To najcięższy pas: przy 3–4 osobach 🧭 lub 📣 bierze U09c.
-- 📣: U02 → U11 → U12 → U13 (4 + P0 U14)
+- U01 → U06 → U17 → U18
+- U03 → U08 → U08b → U16 (+ U04; P1 U19)
+- U05 → U07 → U09 → U09b (+ U09c; P0 U10, P2 U20). Najcięższa ścieżka: warto, żeby wzięły ją 2 osoby.
+- U02 → U11 → U12 → U13 (+ P0 U14)
 - wszyscy: U01b, U15
 
 ---
@@ -216,18 +216,18 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 - **Ścieżka:** QR na boisku → aplikacja bez konta → przegląd 3 kontrolek → Mechanik + mapa Lublina → zrobił krok + przypomnienie (4.5).
 
 **Slajdy (zgodnie ze strukturą organizatorów):**
-| # | Slajd | Właściciel (pas) |
-|---|---|---|
-| 1 | Tytuł + jedno zdanie | 🧭 |
-| 2 | Opis problemu: 3 liczby (po jednej na obszar) ze źródłem | 🔬 |
-| 3 | Grupa docelowa: persona Kuba + cytat z rozmowy + bariery | 🎨 |
-| 4 | Cel projektu: 1 cel główny + 3 cele szczegółowe (mierzalne) | 🧭 |
-| 5 | Opis rozwiązania: aplikacja PIT STOP, 3 moduły, Mechanik, mapa, przypomnienia + terenowe PIT STOP-y | 🔬 |
-| 6 | Jak to wygląda: **demo na żywo** (deska → moduł → wynik → Mechanik → mapa), zapas: zrzuty ekranu | 🎨 |
-| 7 | Plan realizacji: operator, partnerzy, harmonogram 2027, pilotaż | 📣 |
-| 8 | Przewidywany efekt i jak go zmierzymy + budżet (suma, koszt na przegląd) | 📣 |
-| 9 | Dlaczego innowacyjny + trwałość (więcej niż kampania; zestaw PIT STOP) | 🧭 |
-| 10 | Zdanie na koniec, zespół, podziękowanie | 🧭 |
+| # | Slajd |
+|---|---|
+| 1 | Tytuł + jedno zdanie |
+| 2 | Opis problemu: 3 liczby (po jednej na obszar) ze źródłem |
+| 3 | Grupa docelowa: persona Kuba + cytat z rozmowy + bariery |
+| 4 | Cel projektu: 1 cel główny + 3 cele szczegółowe (mierzalne) |
+| 5 | Opis rozwiązania: aplikacja PIT STOP, 3 moduły, Mechanik, mapa, przypomnienia + terenowe PIT STOP-y |
+| 6 | Jak to wygląda: **demo na żywo** (deska → moduł → wynik → Mechanik → mapa), zapas: zrzuty ekranu |
+| 7 | Plan realizacji: operator, partnerzy, harmonogram 2027, pilotaż |
+| 8 | Przewidywany efekt i jak go zmierzymy + budżet (suma, koszt na przegląd) |
+| 9 | Dlaczego innowacyjny + trwałość (więcej niż kampania; zestaw PIT STOP) |
+| 10 | Zdanie na koniec, zespół, podziękowanie |
 
 **Karta projektu (1 A4):** Tytuł · Problem · Grupa docelowa · Cel · Rozwiązanie · Kanały i miejsca · Partnerzy · Plan realizacji 2027 · Budżet pilotażu · Wskaźniki i przewidywany efekt · Innowacyjność · Trwałość · Ryzyka.
 
@@ -242,7 +242,7 @@ makieta/index.html     # aplikacja (widok telefonu), makieta/panel.html, makieta
 docs/ZADANIA.md, ZALOZENIA.md, ZRODLA.md, ROZMOWY.md, PERSONA.md, MODULY.md, MECHANIK.md, PLAN.md, BUDZET.md, PITCH.md
 ```
 
-**Styl prezentacji (zmienia tylko 🧭):** 16:9 (1920×1080, skalowane), tło `#0F1720` (asfalt), akcent `#FF5A1F` (pomarańcz pit stopu), drugi akcent `#2BB673` (zielony „gotowe”), tekst `#F5F5F5`. Czcionka systemowa (`system-ui, "Segoe UI", Roboto, sans-serif`), żadnych CDN. Nagłówek min. 56 px, tekst min. 28 px, maks. 25 słów na slajd poza liczbami.
+**Styl prezentacji (zmiany tylko po wspólnej decyzji):** 16:9 (1920×1080, skalowane), tło `#0F1720` (asfalt), akcent `#FF5A1F` (pomarańcz pit stopu), drugi akcent `#2BB673` (zielony „gotowe”), tekst `#F5F5F5`. Czcionka systemowa (`system-ui, "Segoe UI", Roboto, sans-serif`), żadnych CDN. Nagłówek min. 56 px, tekst min. 28 px, maks. 25 słów na slajd poza liczbami.
 
 ---
 
@@ -265,7 +265,7 @@ Najpierw wszystkie **★**: one dają kompletną, spójną prezentację z makiet
 
 ## 9. Zasady pracy z AI
 - **Używamy AI do:** szukania źródeł (z linkiem!), porządkowania notatek, szkiców tekstów slajdów i karty, wariantów nazw, HTML-a makiety i prezentacji, przygotowania pytań jury.
-- **Nie używamy AI do:** bycia źródłem liczby, nazwy programu, adresu lub telefonu; ostatecznych decyzji (podejmuje 🧭 z zespołem); pisania cytatów „od grupy docelowej”.
+- **Nie używamy AI do:** bycia źródłem liczby, nazwy programu, adresu lub telefonu; ostatecznych decyzji (podejmuje zespół); pisania cytatów „od grupy docelowej”.
 - **Sprawdzanie źródeł:** każde źródło klikamy ręcznie i sprawdzamy, czy liczba naprawdę tam jest, w jakim roku i dla jakiej grupy wiekowej. Wolimy GUS, NFZ, PZH-NIZP, KRN, KCPU, raporty Miasta. Artykuł prasowy tylko z odnośnikiem do danych.
 - **Asystent AI „Mechanik” w aplikacji: granice (wpisać do `docs/MECHANIK.md` i na slajd 5):**
   1. **Nawigator, nie lekarz.** Tłumaczy, uspokaja i wskazuje konkretne miejsce pomocy w Lublinie. Nie diagnozuje, nie dobiera leków ani dawek, nie ocenia objawów („to nic groźnego”).
@@ -321,27 +321,27 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 ---
 
 ## 13. Scenariusz pitchu (5 min + 3 min pytań)
-| Czas | Kto | Co mówimy / pokazujemy |
+| Czas | Kto (ustalamy na próbie) | Co mówimy / pokazujemy |
 |---|---|---|
-| 0:00 | 🧭 | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. U lekarza był ostatnio po L4. Kuba wie, że powinien się zbadać, ale nie pójdzie. Nie dlatego, że nie wie, tylko dlatego, że to nie jest jego świat.” + cytat z rozmowy |
-| 0:35 | 🔬 | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
-| 1:05 | 🧭 | Zdanie projektu: „PIT STOP: przegląd techniczny faceta w telefonie, w 10 minut, z Mechanikiem, który mówi, co dalej.” |
-| 1:20 | 🎨 | **Demo (70 s):** QR → deska rozdzielcza → moduł Paliwo → żółta kontrolka → pytanie do Mechanika „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. Jedno zdanie: „W kryzysie Mechanik od razu daje telefon i człowieka.” |
-| 2:30 | 🔬 | Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie; QR w ligach amatorskich |
-| 3:00 | 📣 | Plan realizacji: właściciel, partnerzy, Q1–Q4 2027, budżet, koszt na użytkownika |
-| 3:40 | 📣 | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu |
-| 4:10 | 🧭 | Innowacyjność i trwałość: „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
-| 4:40 | 🧭 | Zdanie na koniec: „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu.” Koniec przed czasem. |
+| 0:00 |     | „To jest Kuba. 23 lata, magazyn na zmiany, w sobotę liga amatorska. U lekarza był ostatnio po L4. Kuba wie, że powinien się zbadać, ale nie pójdzie. Nie dlatego, że nie wie, tylko dlatego, że to nie jest jego świat.” + cytat z rozmowy |
+| 0:35 |     | 3 liczby, po jednej na uzależnienia, psychikę i nowotwory, ze źródłem. „Ulotka tego nie zmieni.” |
+| 1:05 |     | Zdanie projektu: „PIT STOP: przegląd techniczny faceta w telefonie, w 10 minut, z Mechanikiem, który mówi, co dalej.” |
+| 1:20 |     | **Demo (70 s):** QR → deska rozdzielcza → moduł Paliwo → żółta kontrolka → pytanie do Mechanika „co mam z tym zrobić?” → odpowiedź + miejsce na mapie Lublina → przypomnienie. Jedno zdanie: „W kryzysie Mechanik od razu daje telefon i człowieka.” |
+| 2:30 |     | Dotarcie: terenowe PIT STOP-y na boiskach, w pracy i na e-sporcie; QR w ligach amatorskich |
+| 3:00 |     | Plan realizacji: właściciel, partnerzy, Q1–Q4 2027, budżet, koszt na użytkownika |
+| 3:40 |     | Efekt i pomiar: panel Miasta, 4 wskaźniki, cel pilotażu |
+| 4:10 |     | Innowacyjność i trwałość: „Nie mówimy facetom, co mają robić. Dajemy im 10 minut i jeden konkretny krok w Lublinie. A aplikacja działa także w nocy, po zakończeniu kampanii.” |
+| 4:40 |     | Zdanie na koniec: „Kuba nie przyjdzie do zdrowia. Więc zdrowie przyjdzie do Kuby, prosto do jego telefonu.” Koniec przed czasem. |
 
-**Pytania jury (3 min, czyli 3–5 pytań; odpowiedź maks. 30 s, odpowiada właściciel danej części):**
-1. **Skąd wiecie, że z tego skorzystają?** (🔬) Rozmowy (n=5) i ankieta (n=10). Bez konta, bez instalacji, w ich języku. Pierwsze wejście robią w terenie razem z kumplami.
-2. **Ile kosztuje, kto płaci, kto utrzyma?** (📣) [kwota z U12]: [koszt jednorazowy] + [koszt roczny]. Właścicielem jest Miasto, finansowanie z programów profilaktyki `[DO SPRAWDZENIA]` + partnerzy.
-3. **Czy AI nie powie czegoś groźnego?** (🔬) Mechanik nie diagnozuje i odpowiada tylko z bazy treści zatwierdzonej przez specjalistów. Sygnały kryzysu przerywają rozmowę i dają telefon i człowieka. Dziś pokazaliśmy prototyp ze scenariuszami.
-4. **Co z danymi?** (🔬) Bez konta i nazwiska, wyniki zostają na telefonie. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA.
-5. **Czym to się różni od tego, co Miasto robi?** (🧭) [z U04]: obecne działania informują. My prowadzimy od wyniku do konkretnego kroku i przypominamy.
-6. **Jak zmierzycie efekt?** (📣) Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty, ankieta po 3 mies.
-7. **Co, jeśli nikt nie otworzy?** (🎨) Wejście przez partnerów (kluby, pracodawcy, e-sport) i ambasadorów. Po 2 miesiącach patrzymy na liczniki i zmieniamy kanał.
-8. **Kto to poprowadzi po hackathonie?** (🧭) Wydział Zdrowia i Profilaktyki jako właściciel, NGO jako operator terenowy, a zespół wspiera pilotaż.
+**Pytania jury (3 min, czyli 3–5 pytań; odpowiedź maks. 30 s, kto odpowiada – ustalamy na próbie):**
+1. **Skąd wiecie, że z tego skorzystają?** Rozmowy (n=5) i ankieta (n=10). Bez konta, bez instalacji, w ich języku. Pierwsze wejście robią w terenie razem z kumplami.
+2. **Ile kosztuje, kto płaci, kto utrzyma?** [kwota z U12]: [koszt jednorazowy] + [koszt roczny]. Właścicielem jest Miasto, finansowanie z programów profilaktyki `[DO SPRAWDZENIA]` + partnerzy.
+3. **Czy AI nie powie czegoś groźnego?** Mechanik nie diagnozuje i odpowiada tylko z bazy treści zatwierdzonej przez specjalistów. Sygnały kryzysu przerywają rozmowę i dają telefon i człowieka. Dziś pokazaliśmy prototyp ze scenariuszami.
+4. **Co z danymi?** Bez konta i nazwiska, wyniki zostają na telefonie. Miasto widzi tylko anonimowe liczniki. Przed wdrożeniem DPIA.
+5. **Czym to się różni od tego, co Miasto robi?** [z U04]: obecne działania informują. My prowadzimy od wyniku do konkretnego kroku i przypominamy.
+6. **Jak zmierzycie efekt?** Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty, ankieta po 3 mies.
+7. **Co, jeśli nikt nie otworzy?** Wejście przez partnerów (kluby, pracodawcy, e-sport) i ambasadorów. Po 2 miesiącach patrzymy na liczniki i zmieniamy kanał.
+8. **Kto to poprowadzi po hackathonie?** Wydział Zdrowia i Profilaktyki jako właściciel, NGO jako operator terenowy, a zespół wspiera pilotaż.
 
 ## 14. Czego NIE robić
 - Liczba bez źródła, program, adres lub telefon niesprawdzony.
@@ -366,4 +366,4 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 3. Pomóż oznaczyć zadanie „w toku” w `docs/ZADANIA.md`. **Osoba sama** commituje i wypycha.
 4. Utwórz gałąź `uNN-krotka-nazwa`.
 5. Pracuj małymi krokami: wynik → commit **wykonany przez osobę, pod jej nazwiskiem, bez dopisków AI** → 2–3 zdania wyjaśnienia „co powstało i jak to powiedzieć jury”.
-6. Po zakończeniu: PR do `main`, status „do przeglądu”, notatka przekazania w tablicy, propozycja następnego wolnego zadania z tego samego pasa.
+6. Po zakończeniu: PR do `main`, status „do przeglądu”, notatka przekazania w tablicy, propozycja następnego wolnego zadania.

@@ -1,7 +1,7 @@
 # Założenia, pytania i decyzje
 
 Każda niejasność trafia tutaj jako pytanie. Nie zgadujemy w ciszy (`MASTER_PROMPT.md`, zasada 8).
-Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzję wpisuje 🧭.
+Format odpowiedzi: **kto odpowiedział, kiedy**, odpowiedź. Decyzje podejmujemy wspólnie.
 
 ## 1. Pytania do organizatorów (U01)
 
@@ -45,8 +45,8 @@ Obowiązują, dopóki odpowiedź z sekcji 1–2 ich nie zmieni.
 
 | Kiedy | Decyzja | Kto | Uzasadnienie |
 |---|---|---|---|
-| | Kierunek zamrożony (U06): | 🧭 | |
-| | Nazwa projektu: | 🧭 | |
+| | Kierunek zamrożony (U06): | zespół | |
+| | Nazwa projektu: | zespół | |
 
 ## 5. Kontrola końcowa (U18)
 

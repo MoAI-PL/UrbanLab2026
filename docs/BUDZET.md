@@ -1,6 +1,6 @@
 # Budżet pilotażu 2027
 
-**Zadanie:** U12 (pas 📣). Zależy od: U11.
+**Zadanie:** U12. Zależy od: U11.
 **Kryterium gotowości:** ten plik z sumą, podziałem na koszty jednorazowe i roczne (trwałość!) oraz kosztem na 1 użytkownika; skrót w `KARTA_PROJEKTU.md`.
 
 **Zasada:** każda pozycja to `ilość × stawka` + podstawa (oferta, cennik, stawka rynkowa ze źródłem) albo `[DO SPRAWDZENIA]`.

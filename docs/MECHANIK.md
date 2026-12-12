@@ -1,6 +1,6 @@
 # Asystent AI „Mechanik”: scenariusze i granice
 
-**Zadanie:** U08b (pas 🔬). Zależy od: U08.
+**Zadanie:** U08b. Zależy od: U08.
 **Kryterium gotowości:** ten plik + `makieta/dane/mechanik.json` (pytanie → odpowiedź → przyciski akcji). Każda odpowiedź kończy się konkretnym krokiem.
 
 ## Granice asystenta (`MASTER_PROMPT.md` 9; skrót idzie na slajd 5)

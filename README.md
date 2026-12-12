@@ -23,12 +23,14 @@ Temat: **edukacja zdrowotna młodych mężczyzn**. Obszary: profilaktyka uzależ
 
 Każda osoba dopisuje się sama, swoim pierwszym commitem (zadanie **U01b**).
 
-| Osoba | Nick GitHub | Pas |
-|---|---|---|
-| | | 🧭 Rdzeń (kapitanka) |
-| | | 🔬 Wiedza i grupa docelowa |
-| | | 🎨 Produkt i makieta |
-| | | 📣 Wdrożenie i pitch |
+Nie dzielimy się na role: każdy bierze dowolne wolne zadanie z tablicy.
+
+| Osoba | Nick GitHub |
+|---|---|
+| | |
+| | |
+| | |
+| | |
 
 ## Jak pracujemy
 
