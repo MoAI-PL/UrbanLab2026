@@ -26,7 +26,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | U10 (P0) | 2 materiały kampanii | U06 | w toku | bejcior | u10-materialy | Teksty zgodne z kierunkiem z 4.4 (U06 jeszcze niezamrożone) |
 | ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | gotowe | bartektymochowicz-collab | main | `docs/PLAN.md` + wiersze w `KARTA_PROJEKTU.md`. Role i partnerzy to propozycje, nikt nie był pytany. |
 | ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | gotowe | Bianka | u12-budzet | `docs/BUDZET.md` + skrót w karcie. Kwoty to założenia zespołu (nie wyceny); liczba użytkowników (2 000) robocza do zastąpienia wartością z U13. |
-| ★U13 | Przewidywany efekt + wskaźniki | U06 | do przeglądu | bejcior | u13-wskazniki | `docs/WSKAZNIKI.md`: cel główny + 3 cele (slajd 4), 5 wskaźników W1–W5 bez danych o zdrowiu, łańcuch efektu, ograniczenia, treść slajdu 8. Skrót w `KARTA_PROJEKTU.md`, 2 000 użytkowników wpisane do `BUDZET.md`. Cele to `[ZAŁOŻENIE]`, kierunek potwierdzony w U06. Odblokowuje U09c |
+| ★U13 | Przewidywany efekt + wskaźniki | U06 | gotowe | bejcior | u13-wskazniki | `docs/WSKAZNIKI.md`: cel główny + 3 cele (slajd 4), 5 wskaźników W1–W5 bez danych o zdrowiu, łańcuch efektu, ograniczenia, treść slajdu 8. Skrót w `KARTA_PROJEKTU.md`, 2 000 użytkowników wpisane do `BUDZET.md`. Cele to `[ZAŁOŻENIE]`, kierunek potwierdzony w U06. Odblokowuje U09c |
 | U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
 | ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | wolne | | | |
 | ★U16 | Weryfikacja liczb, nazw, adresów, telefonów | U15 | wolne | | | |
