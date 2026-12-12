@@ -47,8 +47,8 @@ Trzy liczby, po jednej na obszar (źródła: `ZRODLA.md` 1.5):
 *Na pytanie jury o AI:* „To prototyp ze scenariuszami; w pilotażu podłączamy model ograniczony do zatwierdzonej bazy treści.”
 
 ## Slajd 7 · Plan realizacji
-**Nagłówek:** Miasto ma właściciela, NGO ma operatora *(propozycja)*
-- **Właściciel:** Wydział Zdrowia i Profilaktyki · **Operator:** NGO z otwartego konkursu
+**Nagłówek:** Prowadzi Urząd Miasta Lublin *(propozycja)*
+- **Właściciel i operator:** Urząd Miasta Lublin (prowadzi Wydział Zdrowia i Profilaktyki)
 - **2027:** Q1 budowa i treści · Q2 start i PIT STOP-y · Q3 Mechanik z AI po testach · Q4 ocena
 - **Pilotaż:** 11 wyjazdów, mężczyźni 18–30 w Lublinie
 *Podpis:* Propozycja zespołu, nikt jeszcze nie potwierdził udziału.
@@ -62,7 +62,7 @@ Dane anonimowe. Panel Miasta: dane przykładowe.
 ## Slajd 9 · Dlaczego innowacyjny + trwałość
 **Nagłówek:** Nie kampania. Most od wyniku do kroku
 - Kampanie i badania w terenie (Movember, Mosznowładcy) są raz w roku. Miasto i NFZ mają leczenie i bilans „Moje Zdrowie”. **Brakuje mostu:** kroku w Lublinie o 23:00 i przypomnienia.
-- **Trwałość:** aplikacja działa 24/7, w kolejnych latach tylko ok. 49 tys. zł rocznie. Treści i mapę aktualizuje operator co kwartał, PIT STOP-y wchodzą do rocznego programu Miasta *(propozycja)*.
+- **Trwałość:** aplikacja działa 24/7, w kolejnych latach tylko ok. 49 tys. zł rocznie. Treści i mapę aktualizuje Urząd Miasta co kwartał, PIT STOP-y wchodzą do rocznego programu Miasta *(propozycja)*.
 
 ## Slajd 10 · Zakończenie
 **Nagłówek:** Kuba nie przyjdzie do zdrowia. Zdrowie przyjdzie do Kuby.

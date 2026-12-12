@@ -115,7 +115,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 2. **Więcej niż kampania:** asystent AI zamienia wynik w **konkretny krok w Lublinie** i przypomnienie. Zmienia zachowanie, nie podaje informacji.
 3. **Realność dla Miasta:** składa się z tego, co Miasto już ma: programy profilaktyki, punkty pomocy, kluby sportowe, NGO, uczelnie `[DO SPRAWDZENIA – U04]`. Pilotaż mieści się w małym budżecie.
 4. **Mierzalność wbudowana:** liczba przeglądów, odsetek osób, które zrealizowały następny krok, powroty po 1 i 3 mies. (powroty po 12 mies. mierzymy w 2028).
-5. **Trwałość:** aplikacja działa 24/7 po zakończeniu kampanii. Treści i mapę aktualizuje Wydział Zdrowia i Profilaktyki albo NGO-operator. Terenowe PIT STOP-y wchodzą do corocznego programu miejskiego.
+5. **Trwałość:** aplikacja działa 24/7 po zakończeniu kampanii. Treści i mapę aktualizuje Urząd Miasta Lublin (Wydział Zdrowia i Profilaktyki) – właściciel i operator. Terenowe PIT STOP-y wchodzą do corocznego programu miejskiego.
 
 ---
 
@@ -287,7 +287,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 
 | Kryterium | Waga | Jak zdobywamy | Zadania |
 |---|---|---|---|
-| Realność | ~1/6 | operator NGO + istniejące programy i partnerzy Miasta, pilotaż z budżetem i kosztem na użytkownika | U04, U11, U12 |
+| Realność | ~1/6 | Urząd Miasta jako właściciel i operator + istniejące programy i partnerzy Miasta, pilotaż z budżetem i kosztem na użytkownika | U04, U11, U12 |
 | Innowacyjność | ~1/6 | nie kampania, tylko aplikacja-„przegląd techniczny” + asystent AI, który prowadzi od wyniku do konkretnego kroku w Lublinie + terenowe PIT STOP-y | U08b, U09, U09b, slajd 9 |
 | Wpływ społeczny | ~1/6 | zmiana zachowania: zrealizowany krok (wizyta, rozmowa, samobadanie) | U07, U13 |
 | Dostępność | ~1/6 | boiska, zakłady pracy, e-sport, godziny wieczorne/weekendy, bez rejestracji, darmowo | U07, U19 |
@@ -348,7 +348,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 5. **Czym to się różni od tego, co Miasto robi?** [z U04]: obecne działania informują. My prowadzimy od wyniku do konkretnego kroku i przypominamy.
 6. **Jak zmierzycie efekt?** Ukończone przeglądy, kliknięcia „zadzwoń / umów”, powroty po 1 i 3 mies. (anonimowy identyfikator w przeglądarce, bez konta), ankieta po 3 mies.
 7. **Co, jeśli nikt nie otworzy?** Wejście przez partnerów (kluby, pracodawcy, e-sport) i ambasadorów. Po 2 miesiącach patrzymy na liczniki i zmieniamy kanał.
-8. **Kto to poprowadzi po hackathonie?** Wydział Zdrowia i Profilaktyki jako właściciel, NGO jako operator terenowy, a zespół wspiera pilotaż.
+8. **Kto to poprowadzi po hackathonie?** Urząd Miasta Lublin jako właściciel i operator (Wydział Zdrowia i Profilaktyki), a zespół wspiera pilotaż.
 
 ## 14. Czego NIE robić
 - Liczba bez źródła, program, adres lub telefon niesprawdzony.

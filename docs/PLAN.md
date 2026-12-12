@@ -7,8 +7,8 @@
 
 ## Na slajd 7
 
-- **Właściciel:** Miasto (Wydział Zdrowia i Profilaktyki)
-- **Operator:** NGO z otwartego konkursu
+- **Właściciel:** Urząd Miasta Lublin
+- **Operator:** Urząd Miasta Lublin (Wydział Zdrowia i Profilaktyki)
 - **2027:** budowa → start i PIT STOP-y → Mechanik z AI → ocena
 
 ## Kto za co odpowiada
@@ -16,11 +16,11 @@
 | Rola | Propozycja | Co robi | Status |
 |---|---|---|---|
 | Właściciel aplikacji i treści | Wydział Zdrowia i Profilaktyki UM Lublin | zatwierdza treści, pilnuje mapy, odbiera wyniki pilotażu | propozycja, `[DO SPRAWDZENIA]` |
-| Operator | NGO wyłonione w otwartym konkursie ofert Miasta | PIT STOP-y, ambasadorzy, kontakt z partnerami, aktualizacja mapy co kwartał | `[DO SPRAWDZENIA – tryb i termin konkursu]` |
+| Operator | Urząd Miasta Lublin – Wydział Zdrowia i Profilaktyki (decyzja zespołu 12.12) | PIT STOP-y z partnerami, ambasadorzy, kontakt z partnerami, aktualizacja mapy co kwartał | propozycja, `[DO SPRAWDZENIA z Miastem]` |
 | Wykonawca techniczny | zamówienie Miasta albo uczelnia (np. Politechnika Lubelska) | buduje i utrzymuje aplikację | `[DO SPRAWDZENIA]` |
 | Weryfikacja treści | psycholog, specjalista uzależnień, urolog lub lekarz POZ | sprawdzają moduły i odpowiedzi Mechanika przed publikacją | `[DO SPRAWDZENIA – kto]` |
-| Administrator danych (RODO) | Miasto Lublin, operator jako podmiot przetwarzający | DPIA, informacja dla użytkownika | `[DO SPRAWDZENIA z prawnikiem]` |
-| Dyżur „porozmawiaj z człowiekiem” | operator razem z poradnią, w ogłoszonych godzinach | odpowiada użytkownikom; poza dyżurem aplikacja pokazuje telefony kryzysowe | `[DO SPRAWDZENIA – kto]` |
+| Administrator danych (RODO) | Miasto Lublin (właściciel i operator), wykonawca techniczny jako podmiot przetwarzający | DPIA, informacja dla użytkownika | `[DO SPRAWDZENIA z prawnikiem]` |
+| Dyżur „porozmawiaj z człowiekiem” | Urząd Miasta razem z poradnią (np. CIK), w ogłoszonych godzinach | odpowiada użytkownikom; poza dyżurem aplikacja pokazuje telefony kryzysowe | `[DO SPRAWDZENIA – kto]` |
 
 ## Partnerzy (do zaproszenia)
 
@@ -37,7 +37,7 @@
 
 | Kiedy | Co | Rezultat | Warunek przejścia dalej |
 |---|---|---|---|
-| **Przed startem** (I 2027) | decyzja Miasta i pieniądze w budżecie; ogłoszenie konkursu na operatora; wybór wykonawcy | wiadomo kto i za ile | jest finansowanie |
+| **Przed startem** (I 2027) | decyzja Miasta i pieniądze w budżecie; wyznaczenie zespołu w Wydziale Zdrowia i Profilaktyki; wybór wykonawcy | wiadomo kto i za ile | jest finansowanie |
 | **Q1** | budowa aplikacji (bez modelu AI, Mechanik odpowiada ze scenariuszy), treści i mapa, DPIA, szkolenie ambasadorów | aplikacja gotowa | treści zatwierdzone, DPIA zrobiona |
 | **Q2** | start aplikacji, pierwsze terenowe PIT STOP-y | pierwsze przeglądy | telefony kryzysowe i mapa sprawdzone |
 | **Q3** | PIT STOP-y; Mechanik z modelem AI ograniczonym do bazy treści | Mechanik z AI | testy bezpieczeństwa (w tym kryzysowe) zaliczone; inaczej zostaje wersja skryptowana |
@@ -59,7 +59,7 @@
 |---|---|---|
 | I 2027 | finansowanie i tryb realizacji | Miasto |
 | koniec Q1 | odbiór aplikacji i treści | właściciel + weryfikatorzy |
-| koniec Q2 | czy kanały dotarcia działają; jeśli nie, zmiana miejsc | operator + właściciel |
+| koniec Q2 | czy kanały dotarcia działają; jeśli nie, zmiana miejsc | Urząd Miasta (Wydział Zdrowia i Profilaktyki) |
 | Q3 | włączyć model AI albo zostać przy scenariuszach | właściciel |
 | Q4 | skalować, poprawić albo zakończyć | Miasto |
 
