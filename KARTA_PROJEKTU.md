@@ -9,7 +9,7 @@
 | **Cel** | Więcej młodych mężczyzn robi po przeglądzie jeden konkretny krok. Do XII 2027: **2 000** osób po przeglądzie · **co 4.** klika „zadzwoń / umów” · **500** przypomnień · **co 5.** wraca po miesiącu. *(cele `[ZAŁOŻENIE]`)* |
 | **Rozwiązanie** | Aplikacja webowa bez konta: 3 moduły, asystent „Mechanik”, mapa pomocy, przypomnienia, panel dla Miasta. Docieramy przez PIT STOP-y (boiska, firmy, uczelnie, e-sport) i QR w ligach. |
 | **Partnerzy** | Proponowani: Wydział Zdrowia i Profilaktyki (właściciel), NGO z konkursu (operator), kluby, uczelnie, firmy, e-sport, poradnie. |
-| **Plan realizacji 2027** | I kw. budowa i treści · II kw. start, PIT STOP-y · III kw. Mechanik z AI po testach · IV kw. ocena i decyzja. 10–12 wyjazdów. |
+| **Plan realizacji 2027** | I kw. budowa i treści · II kw. start, PIT STOP-y · III kw. Mechanik z AI po testach · IV kw. ocena i decyzja. 11 wyjazdów. |
 | **Budżet pilotażu** | Szacunek (założenia zespołu): jednorazowo 111 000 zł + rocznie 48 870 zł = **ok. 159 870 zł**, ok. 80 zł na użytkownika (przy 2 000). Kolejne lata ok. 48 870 zł. `docs/BUDZET.md` |
 | **Wskaźniki i przewidywany efekt** | Anonimowo, bez wyników zdrowia: **W1** użytkownicy z ≥1 modułem (2 000) · **W2** klik „zadzwoń / umów / mapa” (≥ 25%) · **W3** przypomnienia (500) · **W4** powroty po 1 i 3 mies. (20% / 10%) · **W5** krok zrobiony wg ankiety po 3 mies. (≥ 30%). Panel Miasta: dane przykładowe. |
 | **Innowacyjność** | Nie kampania, tylko „przegląd techniczny” w telefonie i asystent, który zamienia wynik w krok w Lublinie. |

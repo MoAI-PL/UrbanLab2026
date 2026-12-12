@@ -21,7 +21,7 @@
 
 | # | Wskaźnik | Jak liczymy | Skąd dane | Cel pilotażu (Q2–Q4 2027) | Podstawa celu |
 |---|---|---|---|---|---|
-| **W1** | Użytkownicy i ukończone moduły | liczba anonimowych identyfikatorów z ≥1 ukończonym modułem; osobno liczba ukończeń Głowa / Paliwo / Podwozie | zdarzenie „moduł ukończony” w aplikacji (**bez wyniku i bez odpowiedzi**) | **2 000 użytkowników**; każdy moduł ≥ 800 ukończeń | ok. 12 terenowych PIT STOP-ów × ok. 80 osób = ok. 1 000 + drugie tyle z QR w ligach, klubach i e-sporcie `[ZAŁOŻENIE – do potwierdzenia po 1. wyjazdach]` |
+| **W1** | Użytkownicy i ukończone moduły | liczba anonimowych identyfikatorów z ≥1 ukończonym modułem; osobno liczba ukończeń Głowa / Paliwo / Podwozie | zdarzenie „moduł ukończony” w aplikacji (**bez wyniku i bez odpowiedzi**) | **2 000 użytkowników**; każdy moduł ≥ 800 ukończeń | 11 terenowych PIT STOP-ów (jak w `BUDZET.md`) × ok. 90 osób = ok. 1 000 + drugie tyle z QR w ligach, klubach i e-sporcie `[ZAŁOŻENIE – do potwierdzenia po 1. wyjazdach]` |
 | **W2** | Kliknięcie następnego kroku | % użytkowników, którzy kliknęli co najmniej raz: „zadzwoń”, „umów”, „pokaż na mapie” albo „porozmawiaj z człowiekiem” | zdarzenie „akcja” w aplikacji i w czacie Mechanika | **≥ 25%** (co 4. użytkownik) | cel ambitny, ale realny dla krótkiej ścieżki „wynik → 1 przycisk”; weryfikacja po 2 mies. `[ZAŁOŻENIE]` |
 | **W3** | Aktywne przypomnienia | liczba aktywnych zapisów na przypomnienie (przegląd co 12 mies., samobadanie co miesiąc) | moduł przypomnień: tylko kontakt + zgoda, **bez danych o zdrowiu** | **500** (ok. 25% użytkowników) | jak W2 `[ZAŁOŻENIE]` |
 | **W4** | Powroty po 1 i 3 mies. | % identyfikatorów, które wróciły ≥ 30 dni / ≥ 90 dni po pierwszym przeglądzie | anonimowy identyfikator w przeglądarce | **20% po 1 mies.**, **10% po 3 mies.** | powrót po 12 mies. zmierzymy dopiero w 2028, bo pilotaż trwa Q2–Q4 2027 `[ZAŁOŻENIE]` |
@@ -41,7 +41,7 @@
 
 | Poziom | Co się zmienia | Jak widać |
 |---|---|---|
-| Produkt (2027) | aplikacja 24/7 + ok. 12 terenowych PIT STOP-ów | panel Miasta: wyjazdy, wejścia z QR |
+| Produkt (2027) | aplikacja 24/7 + 11 terenowych PIT STOP-ów | panel Miasta: wyjazdy, wejścia z QR |
 | Rezultat (2027) | 2 000 mężczyzn zna swój „stan kontrolek” i wie, gdzie w Lublinie zrobić następny krok | W1, W2 |
 | Zmiana zachowania (2027) | część z nich dzwoni, umawia się, rozmawia albo robi samobadanie i wraca | W3, W4, W5 |
 | Wpływ (2028+) | wcześniejsze zgłaszanie się do pomocy psychologicznej, terapii uzależnień i lekarza z objawami; mniej osób zostaje „bez nikogo” w kryzysie | długofalowo, poza pilotażem; projekt **nie obiecuje** zmian w statystykach zachorowań i samobójstw w ciągu roku |

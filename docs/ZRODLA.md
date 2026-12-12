@@ -94,6 +94,8 @@ Sprawdzone wyszukiwaniem 12.12.2026, status `kandydat`: **każdy link kliknąć 
 
 Kandydaci znalezieni na oficjalnych stronach 12.12.2026. **Do ręcznego sprawdzenia (U08, potem U16).**
 
+> **Przed pokazem: potwierdzenie przez osobę z zespołu.** Master prompt wymaga, żeby każde miejsce i numer kliknęła osoba, nie agent AI. Kliknij link w kolumnie „Źródło”, porównaj adres i telefon, a potem zmień „kandydat” na „sprawdzone (nick, godzina)”. Uwaga do M4 (OWI): adres ul. Północna 3 z audytu – wyszukiwarka OpenStreetMap wskazuje pod tym adresem budynek Komendy Miejskiej Policji, więc trzeba go potwierdzić w CIK (81 466 54 23); na mapie OWI zostaje bez pinezki.
+
 | # | Miejsce | Moduł | Adres | Telefon | Godziny | Darmowe | Źródło | Status |
 |---|---|---|---|---|---|---|---|---|
 | M1 | Centrum Interwencji Kryzysowej w Lublinie (jednostka Miasta) | Głowa | ul. Probostwo 6a | 81 466 55 46; całodobowy telefon zaufania 733 588 900 | pn–pt 7–19, sob 7–15 | tak | https://bip.lublin.eu/jednostki-organizacyjne-miasta-lublin/jednostki-budzetowe-opieki-spolecznej-i-pracy/centrum-interwencji-kryzysowej-w-lublinie,17,23660,2.html · https://cik.lublin.eu/o-nas/poznaj-nas | kandydat |

@@ -43,7 +43,8 @@ Trzy liczby, po jednej na obszar (źródła: `ZRODLA.md` 1.5):
 - **Dotarcie:** PIT STOP-y na boisku, w pracy i na e-sporcie, QR w ligach amatorskich
 
 ## Slajd 6 · Jak to wygląda (demo, maks. 70 s)
-**Nagłówek:** Zobaczcie to na telefonie Kuby
+**Nagłówek:** Wynik → Mechanik → krok
+**Na slajdzie:** 13-sekundowe nagranie z aplikacji (`prezentacja/assets/demo/mechanik.webm`: wynik Paliwo → „Zapytaj Mechanika” → odpowiedź → mapa z FENIKS). Gra samo po wejściu na slajd, bez dźwięku; w PDF widać zrzut z rozmowy.
 Ścieżka: deska rozdzielcza → moduł **Paliwo** → żółta kontrolka → **Mechanik** „co mam z tym zrobić?” → miejsce na mapie → przypomnienie.
 **Zapas, gdyby demo nie ruszyło:** zrzuty z `makieta/` (do zrobienia: 5 PNG w `prezentacja/assets/`). Plakat i post z `makieta/assets/` jako 1 materiał kampanii na slajdzie.
 *Na pytanie jury o AI:* „To prototyp ze scenariuszami; w pilotażu podłączamy model ograniczony do zatwierdzonej bazy treści.”
@@ -52,7 +53,7 @@ Trzy liczby, po jednej na obszar (źródła: `ZRODLA.md` 1.5):
 **Nagłówek:** Miasto ma właściciela, NGO ma operatora *(propozycja)*
 - **Właściciel:** Wydział Zdrowia i Profilaktyki · **Operator:** NGO z otwartego konkursu
 - **2027:** Q1 budowa i treści · Q2 start i PIT STOP-y · Q3 Mechanik z AI po testach · Q4 ocena
-- **Pilotaż:** 10–12 wyjazdów, mężczyźni 18–30 w Lublinie
+- **Pilotaż:** 11 wyjazdów, mężczyźni 18–30 w Lublinie
 *Podpis:* Propozycja zespołu, nikt jeszcze nie potwierdził udziału.
 
 ## Slajd 8 · Przewidywany efekt i budżet

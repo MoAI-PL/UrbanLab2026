@@ -27,7 +27,7 @@ Jesteś **projektantem usług publicznych i specjalistą od zdrowia publicznego*
 5. **Projektujemy pod wdrożenie przez Miasto:** kto prowadzi, z kim, za ile, od kiedy, jak mierzymy, co jest pilotażem.
 6. **Bezpieczeństwo zdrowotne:** projekt nie diagnozuje i nie zastępuje lekarza ani psychologa. Część o zdrowiu psychicznym zawsze kieruje do profesjonalnej pomocy i telefonów kryzysowych. Numery sprawdzamy na oficjalnych stronach przed wpisaniem.
 7. **RODO:** dane o zdrowiu są szczególnie chronione. PIT STOP **nie przechowuje wyników** uczestników. Zapis zbiera minimum danych, w makiecie są tylko dane fikcyjne.
-8. **Nie zgaduj w ciszy.** Każdą niejasność wpisz do `docs/ZALOZENIA.md` jako pytanie do mentora.
+8. **Nie zgaduj w ciszy.** Każdą niejasność wpisz do `docs/ZALOZENIA.md` jako pytanie otwarte (rozmowa z mentorem wykreślona z U06).
 9. **Małe kroki, własne commity.** Każdy wynik to od razu commit osoby, która go zrobiła. Agent **nigdy nie commituje pod swoją tożsamością** i nie dopisuje siebie jako współautora. `main` nie może mieć zepsutej prezentacji dłużej niż kilka minut.
 10. **Ucz po drodze:** po każdym większym kawałku wyjaśnij osobie w 2–3 zdaniach, co powstało i dlaczego, tak żeby umiała to obronić przed jury.
 
@@ -170,7 +170,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 **F. Wdrożenie**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
 |---|---|---|---|---|
-| ★U11 | Plan realizacji: kto prowadzi (operator: NGO w otwartym konkursie Miasta? `[DO SPRAWDZENIA]`), partnerzy (kluby, ligi amatorskie, uczelnie, pracodawcy, poradnie, Klaster Lubelska Medycyna), właściciel aplikacji i treści (Wydział Zdrowia i Profilaktyki?), wykonawca techniczny (zamówienie lub uczelnia, np. Politechnika Lubelska `[DO SPRAWDZENIA]`), harmonogram 2027 kwartałami: Q1 budowa aplikacji (wersja bez AI), baza treści i miejsc, szkolenie ambasadorów; Q2 start + terenowe PIT STOP-y (np. 10–12 wyjazdów); Q3 włączenie Mechanika z modelem AI ograniczonym do bazy treści; Q4 ewaluacja i decyzja o skalowaniu | U06 | 45 min | `docs/PLAN.md` + skrót w `KARTA_PROJEKTU.md`; N |
+| ★U11 | Plan realizacji: kto prowadzi (operator: NGO w otwartym konkursie Miasta? `[DO SPRAWDZENIA]`), partnerzy (kluby, ligi amatorskie, uczelnie, pracodawcy, poradnie, Klaster Lubelska Medycyna), właściciel aplikacji i treści (Wydział Zdrowia i Profilaktyki?), wykonawca techniczny (zamówienie lub uczelnia, np. Politechnika Lubelska `[DO SPRAWDZENIA]`), harmonogram 2027 kwartałami: Q1 budowa aplikacji (wersja bez AI), baza treści i miejsc, szkolenie ambasadorów; Q2 start + terenowe PIT STOP-y (11 wyjazdów, jak w budżecie); Q3 włączenie Mechanika z modelem AI ograniczonym do bazy treści; Q4 ewaluacja i decyzja o skalowaniu | U06 | 45 min | `docs/PLAN.md` + skrót w `KARTA_PROJEKTU.md`; N |
 | ★U12 | Budżet pilotażu 2027: budowa aplikacji webowej, utrzymanie i hosting, koszt modelu AI (zapytania miesięcznie × stawka), przygotowanie i weryfikacja treści przez specjalistów, DPIA i obsługa prawna RODO, dyżury konsultanta „porozmawiaj z człowiekiem”, terenowe PIT STOP-y (namiot, modele do samobadania, edukator/psycholog za wyjazd), promocja w klubach, ewaluacja; każda pozycja: ilość × stawka + podstawa lub `[DO SPRAWDZENIA]` | U11 (wcześniej: lista pozycji) | 1 h | `docs/BUDZET.md` z sumą, podziałem na jednorazowe i roczne (trwałość!) i kosztem na 1 użytkownika (użytkownik = osoba, która ukończyła min. 1 moduł; liczona po anonimowym identyfikatorze, nie po liczbie przeglądów); skrót w karcie; N |
 | ★U13 | Przewidywany efekt + mierzalność: 4–5 wskaźników zbieranych anonimowo przez aplikację (liczba ukończonych przeglądów na moduł; % użytkowników, którzy kliknęli „zadzwoń / umów / pokaż na mapie”; aktywne przypomnienia; powroty po 1 i 3 mies. (po 12 mies. dopiero w 2028, bo pilotaż trwa od Q2 do Q4);  % zrealizowanych kroków z anonimowej ankiety w aplikacji po 3 mies.), cel na pilotaż, skąd dane, bez danych zdrowotnych. **Powroty liczymy bez konta:** losowy, anonimowy identyfikator zapisany tylko w przeglądarce, bez powiązania z osobą, do skasowania jednym kliknięciem `[DO SPRAWDZENIA w DPIA]` | U06 | 40 min | lista w `KARTA_PROJEKTU.md` + slajd 8; każdy wskaźnik da się zmierzyć bez zbierania danych o zdrowiu; N |
 | U14 (P0) | Ryzyka (nikt nie otworzy aplikacji, AI powie coś szkodliwego, kryzys psychiczny w czacie, RODO, brak właściciela aplikacji, przestarzałe dane na mapie) z odpowiedziami + trwałość (aplikacja działa 24/7, roczny koszt utrzymania, kto aktualizuje mapę, terenowe PIT STOP-y w corocznym programie) + uzupełnienie całej `KARTA_PROJEKTU.md` (1 strona A4) | U11–U13 | 40 min | karta kompletna, mieści się na A4; N |
@@ -181,7 +181,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 | ★U15 | Slajdy uzupełnione treścią z zadań wg sekcji 6 | U03–U13 | 1,5 h (do 16:00) | 10 slajdów z treścią, każdy zacommitowany przez osobę, która go zrobiła; N |
 | ★U16 | Weryfikacja każdej liczby, nazwy programu, adresu i numeru telefonu na slajdach i w karcie, klikając linki | U15 | 30 min | lista „slajd / teza / źródło / OK?” w `docs/ZRODLA.md`, zero tez bez źródła; N |
 | ★U17 | Scenariusz pitchu (sekcja 13) pod czas z regulaminu, 2 próby na czas, odpowiedzi na pytania jury rozdzielone między osoby | U15 | 1 h | `docs/PITCH.md`; próba mieści się z zapasem 20 s; N |
-| ★U18 | Kontrola końcowa: GitHub Pages działa w incognito; prezentacja działa offline na laptopie do prezentacji; `prezentacja/prezentacja.pdf` + pendrive; `git log --format='%an <%ae>' \| sort \| uniq -c` = tylko zespół | U15, U16 | 20 min | wynik polecenia w `docs/ZALOZENIA.md`, zero bota i `Co-Authored-By` z AI; N |
+| ★U18 | Kontrola końcowa: (GitHub Pages – zespół zrezygnował, prezentacja otwierana z pliku); prezentacja działa offline na laptopie do prezentacji; `prezentacja/prezentacja.pdf` + pendrive; `git log --format='%an <%ae>' \| sort \| uniq -c` = tylko zespół | U15, U16 | 20 min | wynik polecenia w `docs/ZALOZENIA.md`, zero bota i `Co-Authored-By` z AI; N |
 
 **H. Rozszerzenia (tylko po zamknięciu ★)**
 | ID | Zadanie | Zależy od | Czas | Kryterium gotowości |
@@ -235,7 +235,7 @@ Diagnozowanie (ani aplikacja, ani Mechanik nie stawiają diagnoz), działający 
 
 **Repo:**
 ```
-README.md              # zdanie projektu, link do prezentacji (Pages), zespół, źródła
+README.md              # zdanie projektu, link do prezentacji (plik), źródła
 MASTER_PROMPT.md
 KARTA_PROJEKTU.md
 prezentacja/index.html, prezentacja/assets/, prezentacja/prezentacja.pdf
@@ -304,7 +304,7 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 | 13:00 | persona, ścieżka, treści modułów, lista miejsc, plan realizacji gotowe; aplikacja w połowie | U07, U08, U11 |
 | 15:00 | aplikacja klikalna, czat Mechanika przechodzi 4 rozmowy, budżet i wskaźniki gotowe, slajdy w trakcie | U09, U09b, U12, U13 |
 | **16:00** | **kompletna prezentacja z makietą, wszystko spójne** | U15 |
-| 17:30 | liczby zweryfikowane, 2 próby za nami, PDF i Pages działają | U16, U17, U18 |
+| 17:30 | liczby zweryfikowane, 2 próby za nami, PDF gotowy | U16, U17, U18 |
 | 18:00 | koniec; materiały oddane, jeśli wymagane | — |
 | nd. 13.12 | tylko jeśli wolno: 1 próba, drobne poprawki | U17 |
 | pon. 14.12, 8:30 | laptop + pendrive + PDF, test prezentacji w sali | U18 |
@@ -316,9 +316,9 @@ Organizatorzy **nie podali wag**: zakładamy równe (ok. 1/6 każde) `[ZAŁOŻEN
 ## 12. Wymagane rezultaty
 - To, czego chcą organizatorzy: projekt/prezentacja w strukturze z kartki (8 punktów), oddana w formacie i terminie `[DO SPRAWDZENIA]`.
 - Publiczne repo na GitHubie.
-- `prezentacja/index.html` (link GitHub Pages + `prezentacja/prezentacja.pdf` + pendrive).
+- `prezentacja/index.html` (otwierany z pliku) + `prezentacja/prezentacja.pdf` + pendrive. GitHub Pages: zespół zrezygnował.
 - `KARTA_PROJEKTU.md` (1 strona A4, też do wydruku).
-- Klikalna aplikacja webowa w `makieta/` (5 ekranów + czat Mechanika + panel Miasta), działa offline i z GitHub Pages.
+- Klikalna aplikacja webowa w `makieta/` (5 ekranów + czat Mechanika + panel Miasta), działa offline.
 - `docs/ZRODLA.md` (wszystkie liczby ze źródłami) i `docs/ROZMOWY.md`.
 - Historia commitów pokazuje wkład **każdej** osoby z zespołu.
 

@@ -82,10 +82,16 @@ git log --format='%an <%ae>' | sort | uniq -c
 ```
 
 ```
-[wynik]
+     41 Kamson2077 <kamilutkowski7@gmail.com>
+     29 bejcior <lukasz.konieczny0808@gmail.com>
+     20 Bianka Kalinowska <biankakkalinowska@gmail.com>
+     19 Bartek Tymochowicz <bartek.tymochowicz@gmail.com>
+     11 bianka-git <biankakkalinowska@gmail.com>
 ```
 
-- [ ] GitHub Pages działa w oknie incognito
-- [ ] Prezentacja działa offline na laptopie do prezentacji
-- [ ] `prezentacja/prezentacja.pdf` jest w repo i na pendrivie
-- [ ] W historii są tylko osoby z zespołu: zero kont botów, zero `Co-Authored-By` z AI
+Stan 12.12 (sprawdzone przy przeglądzie repo): tylko 4 osoby z zespołu (Bianka występuje pod dwoma nazwami, ten sam e-mail), zero kont botów i zero `Co-Authored-By` w historii.
+
+- [x] GitHub Pages – zespół zrezygnował, prezentację otwieramy z pliku
+- [x] Prezentacja działa offline na laptopie do prezentacji (potwierdził bartektymochowicz-collab)
+- [ ] `prezentacja/prezentacja.pdf` jest w repo (odświeżony 12.12 po poprawkach slajdów) – **pendrive: do zrobienia**
+- [x] W historii są tylko osoby z zespołu: zero kont botów, zero `Co-Authored-By` z AI

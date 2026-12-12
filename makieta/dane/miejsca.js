@@ -110,6 +110,18 @@ window.MIEJSCA = [
     "telefon": "81 454 15 00",
     "link": "https://cozl.eu/pacjent/kontakt",
     "geo": [51.25782, 22.56762]
+  },
+  {
+    "id": "mosznowladcy",
+    "modul": ["podwozie"],
+    "nazwa": "Mosznowładcy – bezpłatne USG jąder",
+    "opis": "Mobilny gabinet akcji Fundacji Nie Warto, mężczyźni 18–40 lat. W Lublinie bywa kilka razy w roku – terminy na stronie akcji.",
+    "adres": "mobilny gabinet, miejsce podane przy akcji",
+    "godziny": "w dniach akcji",
+    "darmowe": true,
+    "telefon": null,
+    "link": "https://mosznowladcy.pl",
+    "geo": null
   }
 ];
 
