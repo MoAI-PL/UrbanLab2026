@@ -1,0 +1,3 @@
+[out:json][timeout:120];
+nwr["amenity"~"^(clinic|doctors|hospital)$"](51.180,22.450,51.300,22.680);
+out center tags;

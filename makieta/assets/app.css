@@ -244,6 +244,16 @@ svg{flex:none}
 .map-ctrl button:hover{border-color:var(--orange-ink)}
 .map-ctrl .fit{width:auto;padding:0 16px;font-size:.88rem;margin-top:4px}
 .map-note{position:absolute;left:16px;top:16px;font-size:12.5px;color:var(--text-2);background:rgba(10,17,24,.88);padding:5px 12px;border-radius:8px;pointer-events:none}
+.map .clinic{fill:#5D7184;transition:fill .3s}
+.map .clinic.in{fill:#F5F5F5}
+.map .kuba-ring{fill:rgba(255,90,31,.07);stroke:var(--orange)}
+.map .kuba-pin circle{fill:var(--orange);stroke:#0D1720;stroke-width:4}
+.map .kuba-pin text{fill:#fff;font:600 20px var(--font);text-anchor:middle;dominant-baseline:central}
+.kuba-stat{position:absolute;left:16px;bottom:44px;max-width:360px;padding:16px 20px;border-radius:16px;background:rgba(10,17,24,.92);border:1px solid var(--line);display:grid;gap:4px}
+.kuba-stat > b{font-size:3rem;line-height:1;font-weight:600}
+.kuba-stat span{color:var(--text-2);font-size:1rem}
+.kuba-stat small{color:var(--text-3);font-size:.86rem}
+.kuba-replay{justify-self:start;margin-top:8px;color:var(--text-2);text-decoration:underline;text-underline-offset:3px;font-size:.92rem}
 .map-attr{position:absolute;right:12px;bottom:8px;font-size:11.5px;color:var(--text-2);background:rgba(10,17,24,.85);padding:3px 8px;border-radius:6px}
 .map-attr a{color:var(--text)}
 .places{display:grid;gap:12px}
