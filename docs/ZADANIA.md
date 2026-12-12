@@ -25,7 +25,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U09c | Panel Miasta (dane przykładowe) | U13 | wolne | | | |
 | U10 (P0) | 2 materiały kampanii | U06 | do przeglądu | bejcior | u10-materialy | Plakat namiotu, post i rolka 15 s w `makieta/assets/` (HTML + PNG), opis w `makieta/assets/KAMPANIA.md`. QR to atrapa. Teksty zgodne z U06 (nazwa PIT STOP Lublin). Zostało: `plakat-namiot.png` na slajd 6 po U02 |
 | ★U11 | Plan realizacji: operator, partnerzy, harmonogram 2027 | U06 | gotowe | bartektymochowicz-collab | main | `docs/PLAN.md` + wiersze w `KARTA_PROJEKTU.md`. Role i partnerzy to propozycje, nikt nie był pytany. |
-| ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | wolne | | | |
+| ★U12 | Budżet pilotażu (jednorazowy + roczny) + koszt na użytkownika | U11 | do przeglądu | Bianka | u12-budzet | `docs/BUDZET.md` + skrót w karcie. Kwoty to założenia zespołu (nie wyceny); liczba użytkowników (2 000) robocza do zastąpienia wartością z U13. |
 | ★U13 | Przewidywany efekt + wskaźniki | U06 | wolne | | | |
 | U14 (P0) | Ryzyka, trwałość, kompletna karta projektu A4 | U11–U13 | wolne | | | |
 | ★U15 | Slajdy uzupełnione treścią z zadań (do 16:00) | U03–U13 | wolne | | | |
@@ -33,4 +33,4 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U17 | Scenariusz pitchu + 2 próby + pytania jury | U15 | wolne | | | |
 | ★U18 | Kontrola końcowa: Pages, offline, PDF, autorzy commitów | U15, U16 | wolne | | | |
 | U19 (P1) | Mini-ankieta na miejscu (n=10) | U06 | wolne | | | |
-| U20 (P2) | Ekran „Jak działa Mechanik i co z Twoimi danymi” | U09b | wolne | | | |
+| U20 (P2) | Ekran „Jak działa Mechanik i co z Twoimi danymi” | U09b | w toku | bartektymochowicz-collab | main | |
