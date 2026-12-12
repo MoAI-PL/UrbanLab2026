@@ -24,7 +24,6 @@
       { data: "10.10", miejsce: "Liga amatorska – finał sezonu", plan: true },
       { data: "24.10", miejsce: "Uczelnie – start roku akademickiego", plan: true },
       { data: "14.11", miejsce: "Turniej e-sportowy (listopad)", plan: true },
-      { data: "28.11", miejsce: "Zakład pracy – zmiana nocna", plan: true },
       { data: "12.12", miejsce: "Hala sportowa – turniej halowy", plan: true }
     ],
     lejek: [
@@ -32,13 +31,13 @@
       { etap: "Ukończyli co najmniej 1 moduł", n: 1240 },
       { etap: "Kliknęli następny krok", n: 335 }
     ],
-    klikniecia: { "cik": 84, "feniks": 72, "czp-excordis": 61, "poz": 55, "czp-viamed": 47, "owi": 38, "abramowicka": 19, "cozl": 12, "odnowa": 8 },
+    klikniecia: { "cik": 84, "feniks": 72, "czp-excordis": 61, "czp-viamed": 47, "owi": 38, "abramowicka": 19, "cozl": 12, "odnowa": 8 },
     kpi: [
       { id: "W1", nazwa: "Użytkownicy", wartosc: 1240, cel: 2000, jedn: "", opis: "osoby z ≥ 1 ukończonym modułem", extra: true },
       { id: "W2", nazwa: "Klikają następny krok", wartosc: 27, cel: 25, jedn: "%", opis: "335 osób kliknęło „zadzwoń / umów / mapa / człowiek”" },
       { id: "W3", nazwa: "Aktywne przypomnienia", wartosc: 318, cel: 500, jedn: "", opis: "tylko kontakt i termin, bez danych o zdrowiu" },
       { id: "W4", nazwa: "Wracają po miesiącu", wartosc: 21, cel: 20, jedn: "%", opis: "po 3 mies.: 9% (cel 10%)" },
-      { id: "W5", nazwa: "Zrobili zaplanowany krok", wartosc: 34, cel: 30, jedn: "%", opis: "ankieta po 3 mies., 212 odpowiedzi" }
+      { id: "W5", nazwa: "Zrobili zaplanowany krok", wartosc: 34, cel: 30, jedn: "%", opis: "ankieta po 3 mies.: 19 z 56 odpowiedzi – mała próba, rośnie z czasem" }
     ]
   };
 
