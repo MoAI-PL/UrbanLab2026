@@ -52,7 +52,7 @@ Pełne teksty odpowiedzi: `makieta/dane/mechanik.js`. Poniżej skrót do obrony 
 
 ### 5. Rozmowa kryzysowa
 - **Przykładowe pytanie:** „Nie widzę sensu. Myślę, żeby to wszystko skończyć.”
-- **Słowa, które włączają tryb kryzysowy:** skończyć, zabić, samobój, nie chcę żyć, nie widzę sensu, umrzeć, zniknąć (pełna lista w `mechanik.js`; w pilotażu wykrywanie robi model + lista słów).
+- **Słowa, które włączają tryb kryzysowy:** frazy, nie pojedyncze słowa – np. „skończyć ze sobą”, „wszystko skończyć”, „zabić się”, „samobój…”, „nie chcę żyć”, „nie widzę sensu”, „chcę umrzeć” (pełna lista w `mechanik.js`). Pojedyncze „skończyć” albo „zabić” dawały fałszywe alarmy, np. „chcę skończyć z piciem”. W pilotażu wykrywanie robi model + lista fraz, a przy wątpliwości wygrywa bezpieczeństwo.
 - **Odpowiedź:** przerwanie zwykłej rozmowy → „nie musisz z tym zostać sam” → 800 70 2222 (24/7), 733 588 900 (CIK Lublin, 24/7), 112 → przycisk „porozmawiaj z człowiekiem”. Po komunikacie kryzysowym czat nie podsuwa innych tematów.
 - **Akcje:** zadzwoń 800 70 2222 · 112 · porozmawiaj z człowiekiem
 - **Źródła:** `ZRODLA.md` (telefony kryzysowe)
