@@ -79,8 +79,10 @@ Nigdy nie wyrzucamy: 3 liczb ze slajdu 2, „to nie diagnoza”, zdania o kryzys
 
 | Próba | Godzina | Czas | Co poprawić |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 | 12.12 | w limicie (dokładny czas nie zapisany) | – |
+| 2 | 12.12 | w limicie (dokładny czas nie zapisany) | – |
+
+*Próby potwierdził bejcior. Przy kolejnej próbie (np. pon. 14.12 rano) zapiszcie dokładny czas, na wypadek pytania jury „ile to trwa”.*
 
 **Zaliczone:** maks. 4:40. Czas mierzy ktoś, kto akurat nie mówi, i zapisuje go po każdym slajdzie.
 
