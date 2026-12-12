@@ -12,7 +12,6 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ID | Zadanie | Zależy od | Status | Kto (nick GitHub) | Gałąź | Notatka przekazania |
 |---|---|---|---|---|---|---|
 | ★U01 | Repo, struktura, tablica, zaproszenia, pytania do organizatorów | — | w toku | Kamson2077 | main | Zrobione: repo, struktura, tablica, szablony `docs/`, `.gitattributes`. Zostało: zaproszenie zespołu, pytania do organizatorów (`docs/ZALOZENIA.md` O1–O8) |
-| ★U01b | Tożsamość w gicie + pierwszy commit (wpisanie się do tablicy przy pierwszym zadaniu) | U01 | wolne | | | |
 | ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | w toku | Kamson2077 | | Zrobione: szkielet `KARTA_PROJEKTU.md`. Zostało: `prezentacja/index.html` (10 slajdów) |
 | ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | gotowe | bartektymochowicz-collab | u03-zrodla | 9 źródeł w `docs/ZRODLA.md`, 3 liczby na slajd sprawdzone kliknięciem (P1, U1, N1). Pozostałe wiersze: kandydat. Otwarte: teza o braku bilansu zdrowia NFZ. Wypchnięte na main bez przeglądu drugiej osoby (decyzja autora). |
 | ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | gotowe | Bianka | u04-co-robi-lublin | Sekcja 2 w `docs/ZRODLA.md`: 8 działań, luka, 3 źródła finansowania, 3 pytania do mentora (do przeniesienia do `ZALOZENIA.md`). Uwaga do tezy U03: NFZ ma od 5.05.2025 bilans „Moje Zdrowie” od 20 r.ż. (wiersz N1), więc teza „brak bilansu” wymaga przeformułowania. Wypchnięte bez przeglądu drugiej osoby (decyzja autorki). |
