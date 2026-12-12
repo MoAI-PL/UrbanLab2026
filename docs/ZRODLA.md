@@ -15,7 +15,7 @@ Po 2–3 źródła na obszar. Kolumna „co z tego wynika” = jedno zdanie dla 
 
 | # | Teza / liczba | Źródło (link) | Rok | Grupa | Co z tego wynika | Status |
 |---|---|---|---|---|---|---|
-| P1 | W 2025 r. samobójstwem zmarło w Polsce 3975 mężczyzn i 801 kobiet (razem 4776; 83% to mężczyźni, wyliczenie własne). W woj. lubelskim (KWP Lublin): 211 mężczyzn i 50 kobiet | Komenda Główna Policji, arkusz „zakończone zgonem – stan cywilny, wykształcenie…” (kolumny „W tym mężczyzn/kobiet”): https://statystyka.policja.pl/download/20/270617/zamachysamobojczezakonczoneZGONEMstancywilnywyksztpracanauka2017-2025.xlsx · strona: https://statystyka.policja.pl/st/wybrane-statystyki/zamachy-samobojcze/63803,Zamachy-samobojcze-od-2017-roku.html | 2025 | wszyscy (arkusze nie łączą płci z wiekiem) | Ponad 8 na 10 osób, które odebrały sobie życie, to mężczyźni, także w Lubelskiem | kandydat |
+| P1 | W 2025 r. samobójstwem zmarło w Polsce 3975 mężczyzn i 801 kobiet (razem 4776; 83% to mężczyźni, wyliczenie własne). W woj. lubelskim (KWP Lublin): 211 mężczyzn i 50 kobiet | Komenda Główna Policji, arkusz „zakończone zgonem – stan cywilny, wykształcenie…” (kolumny „W tym mężczyzn/kobiet”): https://statystyka.policja.pl/download/20/270617/zamachysamobojczezakonczoneZGONEMstancywilnywyksztpracanauka2017-2025.xlsx · strona: https://statystyka.policja.pl/st/wybrane-statystyki/zamachy-samobojcze/63803,Zamachy-samobojcze-od-2017-roku.html | 2025 | wszyscy (arkusze nie łączą płci z wiekiem) | Ponad 8 na 10 osób, które odebrały sobie życie, to mężczyźni, także w Lubelskiem | na slajd |
 | P2 | W 2023 r. samobójstwem zmarło 5 233 osób, w tym 4 404 mężczyzn (84,1%) | Demagog, analiza danych Policji: https://demagog.org.pl/analizy_i_raporty/samobojstwa-w-2023-roku-analizujemy-pelne-dane-policji | 2023 | wszyscy | Starszy punkt odniesienia; na slajd bierzemy P1 | kandydat |
 | P3 | Kobiety korzystają z pomocy psychologicznej częściej niż mężczyźni; mężczyźni są bardziej sceptyczni i częściej wolą radzić sobie sami | Instytut Psychologii PAN, „Pomoc psychologiczna z perspektywy Polek i Polaków”, s. 22 PDF: https://zdrowie.psych.pan.pl/wp-content/uploads/2026/01/Raport-Pomoc-psychologiczna-z-perspektywy-Polek-i-Polakow.pdf · uwaga: metadane pliku mówią o treściach z AI, sprawdzić | 2026 | dorośli (n=647 i 1104), bez podziału na wiek u mężczyzn | Sama informacja nie wystarczy, trzeba obniżyć próg wstydu | kandydat |
 
@@ -23,7 +23,7 @@ Po 2–3 źródła na obszar. Kolumna „co z tego wynika” = jedno zdanie dla 
 
 | # | Teza / liczba | Źródło (link) | Rok | Grupa | Co z tego wynika | Status |
 |---|---|---|---|---|---|---|
-| U1 | 18,7% mężczyzn i 5,3% kobiet użyło narkotyku w ostatnich 12 miesiącach | KCPU, Serwis Informacyjny UZALEŻNIENIA nr 4 (108) 2024, tabela 5, s. 4 PDF: https://kcpu.gov.pl/wp-content/uploads/2026/02/siu108-7.pdf | pomiar 2023/2024 | 15–34 lata | Używki to w dużej mierze sprawa młodych mężczyzn, więc Paliwo to nie tylko alkohol | kandydat |
+| U1 | 18,7% mężczyzn i 5,3% kobiet użyło narkotyku w ostatnich 12 miesiącach | KCPU, Serwis Informacyjny UZALEŻNIENIA nr 4 (108) 2024, tabela 5, s. 4 PDF: https://kcpu.gov.pl/wp-content/uploads/2026/02/siu108-7.pdf | pomiar 2023/2024 | 15–34 lata | Używki to w dużej mierze sprawa młodych mężczyzn, więc Paliwo to nie tylko alkohol | na slajd |
 | U2 | Wśród pijących ok. 20% mężczyzn wypija rocznie ponad 12 l czystego alkoholu, wśród kobiet niespełna 2% | PARPA, „Wzory konsumpcji alkoholu w Polsce”, s. 19 PDF: https://kcpu.gov.pl/wp-content/uploads/2022/11/wzory-konsumpcji-alkoholu-w-polsce.pdf | 2020 | 18+ (wszystkie grupy wieku), próba 2000 | Ryzykowne ilości alkoholu to dużo częściej sprawa mężczyzn | kandydat |
 | U3 | Co najmniej jeden wskaźnik ryzykownego picia wystąpił u 29,6% mężczyzn i 18% kobiet | PAP Zdrowie: https://zdrowie.pap.pl/uzaleznienia/ile-pije-statystyczny-polak · `[DO SPRAWDZENIA – nazwa i rok badania źródłowego]` | `[?]` | dorośli | Ryzykowne picie dotyczy częściej mężczyzn | kandydat |
 
@@ -31,7 +31,7 @@ Po 2–3 źródła na obszar. Kolumna „co z tego wynika” = jedno zdanie dla 
 
 | # | Teza / liczba | Źródło (link) | Rok | Grupa | Co z tego wynika | Status |
 |---|---|---|---|---|---|---|
-| N1 | U mężczyzn 20–44 lat nowotwory jądra to 22,8% zachorowań na nowotwory (i 6,8% zgonów nowotworowych), najczęstsze w tej grupie. Uwaga: baza wiedzy onkologia.org.pl podaje 25% bez roku, bierzemy raport | Krajowy Rejestr Nowotworów, „Nowotwory złośliwe w Polsce w 2023 roku”, s. 15 PDF: https://onkologia.org.pl/pliki/pl/publikacje/296411/0.nowotwory-krn-2025-book-20260123.pdf | 2023 | mężczyźni 20–44 | To nowotwór młodych, więc samobadanie ma sens właśnie w naszej grupie | kandydat |
+| N1 | U mężczyzn 20–44 lat nowotwory jądra to 22,8% zachorowań na nowotwory (i 6,8% zgonów nowotworowych), najczęstsze w tej grupie. Uwaga: baza wiedzy onkologia.org.pl podaje 25% bez roku, bierzemy raport | Krajowy Rejestr Nowotworów, „Nowotwory złośliwe w Polsce w 2023 roku”, s. 15 PDF: https://onkologia.org.pl/pliki/pl/publikacje/296411/0.nowotwory-krn-2025-book-20260123.pdf | 2023 | mężczyźni 20–44 | To nowotwór młodych, więc samobadanie ma sens właśnie w naszej grupie | na slajd |
 | N2 | 1321 zachorowań i 137 zgonów; zalecenie: samobadanie jąder raz w miesiącu w wieku 15–40 lat | KRN, arkusz „Nowotwór jądra (C62)”: https://onkologia.org.pl/pliki/pl/arkusze-informacyjne/2023/Jadro_2023.pdf | 2023 | mężczyźni | Mamy oficjalne zalecenie, na którym opiera się moduł Podwozie | kandydat |
 | N3 | Samobadanie raz w miesiącu od 15. roku życia; najczęstszy objaw to bezbolesne powiększenie jądra; rokowanie dobre przy wczesnym wykryciu (bez procentu) | NFZ: https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/rak-jadra-co-kazdy-mezczyzna-wiedziec-powinien,8705.html | dostęp 2026 | młodzi mężczyźni | Prosta czynność, którą można przypominać z aplikacji | kandydat |
 
@@ -53,9 +53,9 @@ Każdą tezę zamieniamy na `[ŹRÓDŁO: Px/Ux/Nx]` albo skreślamy.
 
 | Obszar | Liczba | Źródło | Status |
 |---|---|---|---|
-| Psychika | 3975 mężczyzn i 801 kobiet: samobójstwa w 2025 r. (ok. 8 na 10 to mężczyźni) | P1 | kandydat |
-| Uzależnienia | 18,7% mężczyzn 15–34 lat użyło narkotyku w ostatnim roku (kobiety 5,3%) | U1 | kandydat |
-| Nowotwory | 22,8% zachorowań na nowotwory u mężczyzn 20–44 lat to rak jądra | N1 | kandydat |
+| Psychika | 3975 mężczyzn i 801 kobiet: samobójstwa w 2025 r. (ok. 8 na 10 to mężczyźni) | P1 | na slajd |
+| Uzależnienia | 18,7% mężczyzn 15–34 lat użyło narkotyku w ostatnim roku (kobiety 5,3%) | U1 | na slajd |
+| Nowotwory | 22,8% zachorowań na nowotwory u mężczyzn 20–44 lat to rak jądra | N1 | na slajd |
 
 ---
 
