@@ -11,7 +11,7 @@ Temat: **edukacja zdrowotna młodych mężczyzn**. Obszary: profilaktyka uzależ
 
 | Co | Gdzie |
 |---|---|
-| Prezentacja (GitHub Pages) | `[DO UZUPEŁNIENIA po włączeniu Pages – U18]` |
+| Jak pokazać | otwórz `prezentacja/index.html` dwuklikiem z pobranego repo (bez internetu i bez GitHub Pages) |
 | Prezentacja (plik) | [`prezentacja/index.html`](prezentacja/index.html) · PDF: [`prezentacja/prezentacja.pdf`](prezentacja/prezentacja.pdf) |
 | Aplikacja webowa (makieta) | [`makieta/index.html`](makieta/index.html) |
 | Panel Miasta (makieta) | [`makieta/panel.html`](makieta/panel.html) |
