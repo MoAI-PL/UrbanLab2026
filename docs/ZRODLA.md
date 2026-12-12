@@ -61,25 +61,32 @@ Każdą tezę zamieniamy na `[ŹRÓDŁO: Px/Ux/Nx]` albo skreślamy.
 
 ## 2. Co już robi Lublin i inni (U04)
 
+Sprawdzone wyszukiwaniem 12.12.2026, status `kandydat`: **każdy link kliknąć przed slajdem (U16)**.
+
 | Działanie | Kto | Dla kogo | Czego brakuje młodym mężczyznom | Źródło |
 |---|---|---|---|---|
-| L1. Gminny Program Profilaktyki i Rozwiązywania Problemów Alkoholowych oraz Przeciwdziałania Narkomanii dla Miasta Lublin 2024–2026 | Miasto Lublin | mieszkańcy | | https://lublin.eu/mieszkancy/zdrowie/uzaleznienia-i-przemoc-domowa/punkty-informacyjno-konsultacyjne |
-| L2. Punkty informacyjno-konsultacyjne (alkohol, narkotyki, uzależnienia behawioralne), bezpłatne | Miasto Lublin | mieszkańcy, w tym młodzież i dorośli | | jw. |
-| | | | | |
-| | | | | |
-| | | | | |
+| L1. Gminny Program Profilaktyki i Rozwiązywania Problemów Alkoholowych oraz Przeciwdziałania Narkomanii dla Miasta Lublin 2024–2026 (uchwała 1596/LIV/2023): terapia, edukacja, streetworkerzy i partyworkerzy (np. Towarzystwo Nowa Kuźnia), konkursy dla NGO | Wydział Zdrowia i Profilaktyki UM Lublin | mieszkańcy; edukacja głównie dzieci i młodzież | Brak oferty „przed problemem” dla dorosłych 18–30 w ich miejscach i języku; konkurs 2025 dotyczył dzieci i młodzieży | https://lublin.eu/mieszkancy/zdrowie/uzaleznienia-i-przemoc-domowa/gminny-program-profilaktyki-i-rozwiazywania-problemow-alkoholowych-oraz-przeciwdzialania-narkomanii-dla-miasta-lublin · https://www.nowakuznia.org |
+| L2. Punkty informacyjno-konsultacyjne (alkohol, narkotyki, uzależnienia behawioralne), bezpłatne | Miasto Lublin | mieszkańcy, w tym młodzież i dorośli | Działają w godzinach pracy; trzeba wiedzieć, że istnieją | https://lublin.eu/mieszkancy/zdrowie/uzaleznienia-i-przemoc-domowa/punkty-informacyjno-konsultacyjne |
+| L3. Program Ochrony Zdrowia Psychicznego dla Miasta Lublin 2024–2030 (uchwała 80/IV/2024) | Miasto Lublin | mieszkańcy | Dokument kierunkowy; `[DO SPRAWDZENIA]` czy ma działanie dla mężczyzn i budżet | https://lublin.eu/mieszkancy/zdrowie/programy-zdrowotne/zdrowie-psychiczne/zdrowiepsychiczne2026 |
+| L4. Centrum Interwencji Kryzysowej: bezpłatna pomoc psychologiczna, terapeutyczna, prawna bez skierowania; od 16.04.2026 Specjalistyczny Punkt Wsparcia dla Rodzin w Kryzysie (ul. Furmańska 2) | Miasto Lublin | mieszkańcy w kryzysie | Pomoc „w kryzysie”, nie „przed”; godziny kolidują z pracą zmianową | https://cik.lublin.eu/strona-glowna/jak-mozemy-ci-pomoc/pierwsza-wizyta · http://www.lublin.eu/mieszkancy/zdrowie/aktualnosci/nowy-etap-wsparcia-w-kryzysie-centrum-interwencji-kryzysowej-w-lublinie-otwiera-specjalistyczny-punkt-wsparcia-dla-rodzin,481,464,1.html |
+| L5. Ośrodek Leczenia Uzależnień SPZOZ (jednostka nadzorowana przez Wydział) | Miasto Lublin | osoby uzależnione | Leczenie, nie wczesna reakcja; wysoki próg dla kogoś, kto „tylko pije w weekend”. Adres `[DO SPRAWDZENIA]` | https://bip.lublin.eu/urzad-miasta-lublin/struktura-organizacyjna/departament-spraw-spolecznych/wydzial-zdrowia-i-profilaktyki/2,27475,2,19,2,ver.html |
+| N1. Program „Moje Zdrowie” (od 5.05.2025): ankieta online/w POZ, badania, indywidualny plan zdrowotny; co 5 lat w wieku 20–49; m.in. nowotwory i zdrowie psychiczne | NFZ / MZ, realizują przychodnie POZ | ubezpieczeni od 20 r.ż. | Trzeba wiedzieć, że jest, i mieć czas w godzinach przychodni. **PIT STOP kieruje do niego, nie dubluje.** | https://pacjent.gov.pl/program-moje-zdrowie · https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/nie-czekaj-na-objawy-sprawdz-swoje-zdrowie-w-programie-moje-zdrowie,8775.html |
+| N2. Mosznowładcy: USG jąder 18–40 lat i PSA 40+, mobilny gabinet w galeriach i firmach; bez dokumentacji i późniejszego dostępu do wyników | Fundacja Nie Warto (Katowice) | mężczyźni | Wydarzenie jednorazowe, bez „co dalej” i przypomnień; obecność w Lublinie `[DO SPRAWDZENIA]` | https://mosznowladcy.pl · https://zdrowy.wroclaw.pl/mosznowladcy-wroclaw-dominikanska-usg-psa-listopad-2026 |
+| N3. Movember Polska (listopad: samobadanie jąder, psychika, prostata) | m.in. Fundacja Nie Warto, partnerzy | mężczyźni | Raz w roku; informuje, nie prowadzi do konkretnego miejsca w Lublinie | https://www.zwrotnikraka.pl/movember-wasopad-w-polsce |
+
+**Luka (roboczo do slajdu 9):** Lublin i NFZ mają leczenie, pomoc kryzysową i bilans zdrowia; kampanie informują raz w roku. Brakuje „mostu”: czegoś, co o 23:00 w telefonie, bez wstydu i bez konta wskaże konkretny krok i potem o nim przypomni. Nie znaleziono programu skierowanego wprost do mężczyzn 18–30 (hipoteza, nie fakt) `[DO SPRAWDZENIA u mentora]`.
 
 **Z czego Miasto mogłoby finansować projekt** `[DO SPRAWDZENIA u mentora]`:
 
-1.
-2.
-3.
+1. Opłaty za zezwolenia na alkohol → gminny program profilaktyki (art. 18² ustawy o wychowaniu w trzeźwości; treść z serwisu prawnego, `[DO SPRAWDZENIA w Dz.U.]`): moduł Paliwo i terenowe PIT STOP-y. **Obecny program kończy się w 2026, na 2027 potrzebny nowy lub przedłużony.**
+2. Program „Zdrowie dla Lublina 2026–2030” (uchwała 479/XV/2025: kampanie wczesnego wykrywania chorób, profilaktyka uzależnień, współpraca z NGO) oraz Program Ochrony Zdrowia Psychicznego 2024–2030: moduły Podwozie i Głowa. https://lublin.eu/mieszkancy/zdrowie/programy-zdrowotne/program-zdrowia-dla-lublina
+3. Otwarty konkurs ofert dla NGO (rubryka Zdrowie) jako ścieżka dla operatora; partnerzy CSR (firmy, kluby) do współfinansowania terenowych PIT STOP-ów. https://lublin.eu/mieszkancy/partycypacja/organizacje-pozarzadowe/otwarte-konkursy-ofert/zdrowie
 
 **3 pytania do mentora o finansowanie** (kopiujemy też do `ZALOZENIA.md`):
 
-1.
-2.
-3.
+1. Czy środki z opłat za zezwolenia alkoholowe (gminny program) mogą pokryć moduł Paliwo i terenowe PIT STOP-y? Program kończy się w 2026: kiedy powstaje nowy na 2027 i czy pilotaż można w nim zapisać?
+2. Czy Miasto może zlecić prowadzenie PIT STOP-u NGO w otwartym konkursie ofert (z jakiego rozdziału) i kto byłby właścicielem aplikacji i administratorem danych (DPIA)? Czy stworzenie aplikacji to wydatek dopuszczalny z tych środków, czy potrzebne osobne zamówienie lub partner (uczelnia)?
+3. Czy moduły Głowa i Podwozie mają własne źródło (Program Ochrony Zdrowia Psychicznego, „Zdrowie dla Lublina”), czy pilotaż musi mieścić się w jednym programie? Jaka kwota to dla Wydziału „mały budżet”?
 
 ---
 

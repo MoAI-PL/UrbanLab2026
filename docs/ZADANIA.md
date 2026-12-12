@@ -13,7 +13,7 @@ Szczegóły i kryteria gotowości: `MASTER_PROMPT.md`, sekcja 5.2. Każde zadani
 | ★U01b | Tożsamość w gicie + pierwszy commit (wpisanie się do tablicy przy pierwszym zadaniu) | U01 | wolne | | | |
 | ★U02 | Szkielet `prezentacja/index.html` (10 slajdów) + `KARTA_PROJEKTU.md` | — | w toku | Kamson2077 | | Zrobione: szkielet `KARTA_PROJEKTU.md`. Zostało: `prezentacja/index.html` (10 slajdów) |
 | ★U03 | 6–9 źródeł (po 2–3 na: uzależnienia, psychika, nowotwory) | — | gotowe | bartektymochowicz-collab | u03-zrodla | 9 źródeł w `docs/ZRODLA.md`, 3 liczby na slajd sprawdzone kliknięciem (P1, U1, N1). Pozostałe wiersze: kandydat. Otwarte: teza o braku bilansu zdrowia NFZ. Wypchnięte na main bez przeglądu drugiej osoby (decyzja autora). |
-| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | wolne | | | |
+| ★U04 | Co już robi Lublin i inni + z czego Miasto może finansować | — | gotowe | Bianka | u04-co-robi-lublin | Sekcja 2 w `docs/ZRODLA.md`: 8 działań, luka, 3 źródła finansowania, 3 pytania do mentora (do przeniesienia do `ZALOZENIA.md`). Uwaga do tezy U03: NFZ ma od 5.05.2025 bilans „Moje Zdrowie” od 20 r.ż. (wiersz N1), więc teza „brak bilansu” wymaga przeformułowania. Wypchnięte bez przeglądu drugiej osoby (decyzja autorki). |
 | ★U05 | 5 rozmów z mężczyznami 18–30 | — | wolne | | | |
 | ★U06 | Kierunek zamrożony, jedno zdanie, nazwa, mentor (do 10:30) | U03–U05 | wolne | | | |
 | ★U07 | Persona + ścieżka 5 kroków + bariery | U05, U06 | wolne | | | |
