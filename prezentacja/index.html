@@ -75,10 +75,11 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
 .slide.active .needle{animation:sweep 1.2s cubic-bezier(.2,.8,.2,1) .3s both}
 @keyframes sweep{0%{transform:rotate(-100deg)}55%{transform:rotate(58deg)}75%{transform:rotate(22deg)}100%{transform:rotate(-8deg)}}
 .lights{position:absolute;left:0;right:0;bottom:30px;display:flex;gap:26px}
-.light{flex:1;background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:26px 22px;text-align:center}
+.light{flex:1;background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:24px 12px;text-align:center}
 .light i{display:block;width:46px;height:46px;border-radius:50%;margin:0 auto 16px;background:var(--c);box-shadow:inset 0 -6px 10px rgba(0,0,0,.25)}
 .light.warn i{animation:none}
-.light span{font-size:28px;letter-spacing:0;color:var(--muted);font-weight:600}
+.light span{display:block;font-size:28px;letter-spacing:0;color:var(--text);font-weight:600}
+.light small{display:block;margin-top:8px;font-size:24px;line-height:1.3;color:var(--muted);white-space:nowrap}
 
 /* ---- slajd 2 ---- */
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:56px}
@@ -294,9 +295,9 @@ h2 em,h1 em{font-style:normal;color:var(--copper)}
         <text x="390" y="458" text-anchor="middle" fill="#8c97a4" font-size="28" letter-spacing="0">przegląd techniczny</text>
       </svg>
       <div class="lights">
-        <div class="light" style="--c:#2BB673"><i></i><span>Głowa</span></div>
-        <div class="light warn" style="--c:#F5B700"><i></i><span>Paliwo</span></div>
-        <div class="light" style="--c:#2BB673"><i></i><span>Podwozie</span></div>
+        <div class="light" style="--c:#2BB673"><i></i><span>Głowa</span><small>zdrowie psychiczne</small></div>
+        <div class="light warn" style="--c:#F5B700"><i></i><span>Paliwo</span><small>alkohol i używki</small></div>
+        <div class="light" style="--c:#2BB673"><i></i><span>Podwozie</span><small>samobadanie i nowotwory</small></div>
       </div>
     </div>
   </section>
