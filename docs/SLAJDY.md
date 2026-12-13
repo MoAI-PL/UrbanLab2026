@@ -8,7 +8,7 @@
 
 ## Slajd 1 · Tytuł
 **PIT STOP Lublin**
-Przegląd techniczny faceta: 10 minut, bez konta, z konkretnym krokiem w Lublinie.
+Przegląd techniczny faceta: 10 minut, anonimowo, z konkretnym krokiem w Lublinie.
 *Podpis:* Urban Lab Challenge 2026 · Edukacja zdrowotna młodych mężczyzn
 
 ## Slajd 2 · Opis problemu

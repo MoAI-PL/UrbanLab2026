@@ -27,7 +27,7 @@ Przy zmianie osoby nie mówimy „oddaję głos”. Następna osoba od razu zacz
 
 | Czas | Slajd | Ile | Kto | Co mówimy | Słów |
 |---|---|---|---|---|---|
-| 0:00 | 1 Tytuł | 15 s | Bianka | „Dzień dobry, jesteśmy zespołem MoAI. Nasz projekt to PIT STOP Lublin: przegląd zdrowia dla młodych facetów. Dziesięć minut w telefonie, bez konta. Na końcu jeden konkretny krok w Lublinie.” | 28 |
+| 0:00 | 1 Tytuł | 15 s | Bianka | „Dzień dobry, jesteśmy zespołem MoAI. Nasz projekt to PIT STOP Lublin: przegląd zdrowia dla młodych facetów. Dziesięć minut w telefonie, anonimowo. Na końcu jeden konkretny krok w Lublinie.” | 28 |
 | 0:15 | 2 Problem | 30 s | Bianka | „Trzy liczby. W 2025 roku prawie cztery tysiące mężczyzn odebrało sobie życie. To osiem na dziesięć takich śmierci. Prawie co piąty mężczyzna od 15 do 34 lat brał w ostatnim roku narkotyki. A rak jądra to więcej niż co piąty nowotwór u mężczyzn od 20 do 44 lat. Ulotki tego nie zmienią.” | 52 |
 | 0:45 | 3 Grupa docelowa | 25 s | Bianka | „To jest Kuba. To przykład, nie prawdziwa osoba. Ma 23 lata, pracuje na zmiany w magazynie, w sobotę gra w lidze, wieczorem w gry. Wie, że powinien się zbadać. Ale nie pójdzie. Wstydzi się. Przychodnia jest otwarta wtedy, kiedy on pracuje. A bez objawów nie widzi powodu. Wolny jest o dwudziestej trzeciej.” | 53 |
 | 1:10 | 4 Cel | 15 s | Bianka | „Chcemy, żeby po przeglądzie zrobił jeden krok. W 2027 roku: dwa tysiące facetów zrobi przegląd, a co czwarty zadzwoni albo się umówi.” | 22 |
